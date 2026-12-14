@@ -8,7 +8,7 @@ authors:
     family-names: "Le"
     orcid: "https://orcid.org/0009-0009-4743-5806"
     email: "vhlinhle@gmail.com"
-abstract: "Public catalogue indexing 36 open mathematical research notes (29 Lean-verified) published under the linh-math-proofs GitHub organization, with direct links to Lean formalizations, PDF notes, Zenodo Concept DOIs, Palomar Registry records, and Hexagon Math preprints."
+abstract: "Public catalogue indexing 43 open mathematical research notes (36 Lean-verified) published under the linh-math-proofs GitHub organization, with direct links to Lean formalizations, PDF notes, Zenodo Concept DOIs, Palomar Registry records, and Hexagon Math preprints."
 license: "Apache-2.0"
 url: "https://linh-math-proofs.github.io/"
 repository-code: "https://github.com/linh-math-proofs/linh-math-proofs.github.io"
