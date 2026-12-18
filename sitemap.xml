@@ -2,27 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://linh-math-proofs.github.io/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://linh-math-proofs.github.io/CATALOG.md</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://linh-math-proofs.github.io/llms.txt</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://linh-math-proofs.github.io/catalog.json</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://linh-math-proofs.github.io/CITATION.cff</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>

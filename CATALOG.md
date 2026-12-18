@@ -4,8 +4,8 @@
 - **Contact:** `vhlinhle@gmail.com`
 - **Website:** https://linh-math-proofs.github.io/
 - **Machine-readable index:** [`llms.txt`](https://linh-math-proofs.github.io/llms.txt) · [`catalog.json`](https://linh-math-proofs.github.io/catalog.json) · [`CITATION.cff`](https://linh-math-proofs.github.io/CITATION.cff)
-- **Last updated:** 2026-12-14
-- **Indexed public works:** 43 total (36 Lean-verified, 43 Zenodo DOIs, 3 Palomar Registry, 6 Hexagon Math)
+- **Last updated:** 2026-12-18
+- **Indexed public works:** 49 total (41 Lean-verified, 49 Zenodo DOIs, 3 Palomar Registry, 9 Hexagon Math, 30 alphaXiv)
 
 > All entries below are open, unrefereed research notes published under Apache-2.0 with full source code and citation metadata. Lean-verified works carry sorry-free, axiom-audited Lean proofs linked in each repository.
 
@@ -13,71 +13,137 @@
 
 | # | Title | Target | Lean | Links |
 |---:|---|---|:---:|---|
-| 1 | [The Arbitrary-Mean Order-1/2 Tsallis Mutual Information Inequality on the Boolean Cube](#javanmard-mirrokni-2612-11578-cab28a3cc) | [arXiv:2612.11578](https://arxiv.org/abs/2612.11578) | No | [GitHub](https://github.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc) · [PROOF.md](https://github.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25080909) · [Hexagon](https://hexagonmath.org/2612.02013) |
-| 2 | [The 100% Conjecture for Thue Equations over Q and Imaginary Quadratic Fields](#faye-2612-07466-c4c6ed8d3) | [arXiv:2612.07466](https://arxiv.org/abs/2612.07466) | Yes | [GitHub](https://github.com/linh-math-proofs/faye-2612-07466-c4c6ed8d3) · [PROOF.md](https://github.com/linh-math-proofs/faye-2612-07466-c4c6ed8d3/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/faye-2612-07466-c4c6ed8d3/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25033790) |
-| 3 | [A Six-Map Planar Self-Affine Set Without Box Dimension](#banaji-2612-11237-o2bbe42f2) | [arXiv:2612.11237](https://arxiv.org/abs/2612.11237) | Yes | [GitHub](https://github.com/linh-math-proofs/banaji-2612-11237-o2bbe42f2) · [PROOF.md](https://github.com/linh-math-proofs/banaji-2612-11237-o2bbe42f2/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/banaji-2612-11237-o2bbe42f2/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25038194) |
-| 4 | [Normal Numbers and Strict Entropy Deficits Across Arbitrary Base Partitions](#becher-bugeaud-2612-09007-pabfbf296) | [arXiv:2612.09007](https://arxiv.org/abs/2612.09007) | Yes | [GitHub](https://github.com/linh-math-proofs/becher-bugeaud-2612-09007-pabfbf296) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/becher-bugeaud-2612-09007-pabfbf296/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25107335) |
-| 5 | [Free Groups Are Subgroup Rigid over Every Field](#jaikinzapirain-2403-09515-c0a1f2beb) | [arXiv:2403.09515](https://arxiv.org/abs/2403.09515) | Yes | [GitHub](https://github.com/linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb) · [PROOF.md](https://github.com/linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25033778) |
-| 6 | [Constant-Factor Extension-Complexity Savings in Cartesian Squares of Polytopes](#liu-2611-33631-i889fee1d) | [arXiv:2611.33631](https://arxiv.org/abs/2611.33631) | Yes | [GitHub](https://github.com/linh-math-proofs/liu-2611-33631-i889fee1d) · [PROOF.md](https://github.com/linh-math-proofs/liu-2611-33631-i889fee1d/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/liu-2611-33631-i889fee1d/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25040939) |
-| 7 | [Real-Rootedness of the Gessel–Zhuang Two-Sided Peak Slices](#gessel-zhuang-2306-15785-c3227920e) | [arXiv:2306.15785](https://arxiv.org/abs/2306.15785) | No | [GitHub](https://github.com/linh-math-proofs/gessel-zhuang-2306-15785-c3227920e) · [PROOF.md](https://github.com/linh-math-proofs/gessel-zhuang-2306-15785-c3227920e/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/gessel-zhuang-2306-15785-c3227920e/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25203430) |
-| 8 | [Hamiltonian Row Cycles in Almost Every Random Latin Square](#gill-mammoliti-2402-06205-cd0d7bfff) | [arXiv:2402.06205](https://arxiv.org/abs/2402.06205) | No | [GitHub](https://github.com/linh-math-proofs/gill-mammoliti-2402-06205-cd0d7bfff) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/gill-mammoliti-2402-06205-cd0d7bfff/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25039462) |
-| 9 | [A Polynomial Half-Integral Erdős–Pósa Theorem for Directed Odd Cycles](#kawarabayashi-kreutzer-2007-12257-q15d342fb) | [arXiv:2007.12257](https://arxiv.org/abs/2007.12257) | Yes | [GitHub](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb) · [PROOF.md](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25043301) |
-| 10 | [Counterexamples to a Conjecture on the Derived Series of One-Relator Groups](#linton-nybergbrodda-2501-18306-c273) | [arXiv:2501.18306](https://arxiv.org/abs/2501.18306) | Yes | [GitHub](https://github.com/linh-math-proofs/linton-nybergbrodda-2501-18306-c273) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/linton-nybergbrodda-2501-18306-c273/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24968895) · [Hexagon](https://hexagonmath.org/2612.01034) |
-| 11 | [The Alternating Shuffle Group Classification](#xia-zhang-2304-01037-ce22fa12e) | [arXiv:2304.01037](https://arxiv.org/abs/2304.01037) | Yes | [GitHub](https://github.com/linh-math-proofs/xia-zhang-2304-01037-ce22fa12e) · [PROOF.md](https://github.com/linh-math-proofs/xia-zhang-2304-01037-ce22fa12e/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/xia-zhang-2304-01037-ce22fa12e/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25041690) |
-| 12 | [A Counterexample to the Secant-Transfer Propositions of Casarotti and Postinghel](#casarotti-postinghel-2301-05276-transfer) | [arXiv:2301.05276](https://arxiv.org/abs/2301.05276) | Yes | [GitHub](https://github.com/linh-math-proofs/casarotti-postinghel-2301-05276-transfer) · [PROOF.md](https://github.com/linh-math-proofs/casarotti-postinghel-2301-05276-transfer/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/casarotti-postinghel-2301-05276-transfer/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25203967) |
-| 13 | [Unique rainbow facets in cyclic-polytope triangulations of the simplex](#kaiser-stehlik-skrekovski-2301-03420-c52) | [arXiv:2301.03420](https://arxiv.org/abs/2301.03420) | Yes | [GitHub](https://github.com/linh-math-proofs/kaiser-stehlik-skrekovski-2301-03420-c52) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/kaiser-stehlik-skrekovski-2301-03420-c52/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24962947) |
-| 14 | [Linear extremal average degree for hypercube subdivisions](#kim-liu-2401-15403-pfdba8942) | [arXiv:2401.15403](https://arxiv.org/abs/2401.15403) | Yes | [GitHub](https://github.com/linh-math-proofs/kim-liu-2401-15403-pfdba8942) · [PROOF.md](https://github.com/linh-math-proofs/kim-liu-2401-15403-pfdba8942/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/kim-liu-2401-15403-pfdba8942/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25031498) |
-| 15 | [Every direction graph is a CI-graph with respect to T ⋊ Z](#muzychuk-ponomarenko-yip-2612-04430-sec1) | [arXiv:2612.04430](https://arxiv.org/abs/2612.04430) | Yes | [GitHub](https://github.com/linh-math-proofs/muzychuk-ponomarenko-yip-2612-04430-sec1) · [PROOF.md](https://github.com/linh-math-proofs/muzychuk-ponomarenko-yip-2612-04430-sec1/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/muzychuk-ponomarenko-yip-2612-04430-sec1/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24963032) |
-| 16 | [A Counterexample to Kazhdan–Lusztig Minimality for Positive Bases in S_10](#pylyavskyy-2612-09181-c4178745c) | [arXiv:2612.09181](https://arxiv.org/abs/2612.09181) | No | [GitHub](https://github.com/linh-math-proofs/pylyavskyy-2612-09181-c4178745c) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/pylyavskyy-2612-09181-c4178745c/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25033802) |
-| 17 | [Independent transversal blowups below the odd Haxell–Szabó threshold](#tang-zhao-2504-03950-c63) | [arXiv:2504.03950](https://arxiv.org/abs/2504.03950) | No | [GitHub](https://github.com/linh-math-proofs/tang-zhao-2504-03950-c63) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/tang-zhao-2504-03950-c63/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24963028) |
-| 18 | [Minimum Support of Low-Degree Boolean Functions on Grassmann Graphs](#filmus-ihringer-2612-11396-ia8ac0632) | [arXiv:2612.11396](https://arxiv.org/abs/2612.11396) | Yes | [GitHub](https://github.com/linh-math-proofs/filmus-ihringer-2612-11396-ia8ac0632) · [PROOF.md](https://github.com/linh-math-proofs/filmus-ihringer-2612-11396-ia8ac0632/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/filmus-ihringer-2612-11396-ia8ac0632/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25106897) |
-| 19 | [Disproof of Conjecture 3 of Okrasa and Rzążewski via Fiber-Pinned Direct Products](#okrasa-rzazewski-product-cores) | [arXiv:1906.08371](https://arxiv.org/abs/1906.08371) | Yes | [GitHub](https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores) · [PROOF.md](https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24878134) |
-| 20 | [Non-diagonalizability of Razafimahatratra's Cayley digraphs on PSL₂(q) × PSL₂(q)](#razafimahatratra-2612-10138-c64ac47de) | [arXiv:2612.10138](https://arxiv.org/abs/2612.10138) | Yes | [GitHub](https://github.com/linh-math-proofs/razafimahatratra-2612-10138-c64ac47de) · [PROOF.md](https://github.com/linh-math-proofs/razafimahatratra-2612-10138-c64ac47de/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/razafimahatratra-2612-10138-c64ac47de/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25031502) |
-| 21 | [A gap between EPPA and Aut-coherent EPPA numbers of graphs](#bradleywilliams-cameron-hubicka-konecny-2311-07995-q420) | [arXiv:2311.07995](https://arxiv.org/abs/2311.07995) | No | [GitHub](https://github.com/linh-math-proofs/bradleywilliams-cameron-hubicka-konecny-2311-07995-q420) · [NOTE.pdf](https://github.com/linh-math-proofs/bradleywilliams-cameron-hubicka-konecny-2311-07995-q420/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24976099) |
-| 22 | [Disproof of a Conjecture of Campbell, Geelen, and Kroeker on Average Line-Length and Plane-Size in Matroids](#campbell-geelen-kroeker-2310-02826-c26) | [arXiv:2310.02826](https://arxiv.org/abs/2310.02826) | Yes | [GitHub](https://github.com/linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26) · [PROOF.md](https://github.com/linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25037455) |
-| 23 | [Strongly rainbow-connected tournament systems without a transversal Hamilton cycle](#chakraborti-kim-lee-seo-strongly-rainbow-connected) | [arXiv:2307.00912](https://arxiv.org/abs/2307.00912) | Yes | [GitHub](https://github.com/linh-math-proofs/chakraborti-kim-lee-seo-strongly-rainbow-connected) · [PROOF.md](https://github.com/linh-math-proofs/chakraborti-kim-lee-seo-strongly-rainbow-connected/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/chakraborti-kim-lee-seo-strongly-rainbow-connected/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24962958) |
-| 24 | [Weak Density-Lifting Invariance, Mesoscopic Blocks, and Uncountable Statistically Characterized Subgroups](#das-ghosh-aziz-2501-13626-q326) | [arXiv:2501.13626](https://arxiv.org/abs/2501.13626) | Yes | [GitHub](https://github.com/linh-math-proofs/das-ghosh-aziz-2501-13626-q326) · [PROOF.md](https://github.com/linh-math-proofs/das-ghosh-aziz-2501-13626-q326/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/das-ghosh-aziz-2501-13626-q326/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24985490) |
-| 25 | [A Minimal Subshift of Finite Type on a Non-Finitely Generated Group](#doucha-melleray-tsankov-2507-05474-q718i) | [arXiv:2507.05474](https://arxiv.org/abs/2507.05474) | Yes | [GitHub](https://github.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24963018) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-13-000022&version=1) · [Hexagon](https://hexagonmath.org/2612.01173) |
-| 26 | [The d-degree Erdős–Ko–Rado conjecture fails at n = 2k + 1, d = k - 2](#huang-zhang-2407-14091-c41) | [arXiv:2407.14091](https://arxiv.org/abs/2407.14091) | Yes | [GitHub](https://github.com/linh-math-proofs/huang-zhang-2407-14091-c41) · [PROOF.md](https://github.com/linh-math-proofs/huang-zhang-2407-14091-c41/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/huang-zhang-2407-14091-c41/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24962960) |
-| 27 | [Exact -1, 0, +1 Linear Circuits for Partial Match Below the Fredman–Volper Exponent](#ye-2612-05835-q1228) | [arXiv:2612.05835](https://arxiv.org/abs/2612.05835) | Yes | [GitHub](https://github.com/linh-math-proofs/ye-2612-05835-q1228) · [PROOF.md](https://github.com/linh-math-proofs/ye-2612-05835-q1228/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/ye-2612-05835-q1228/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24963014) |
-| 28 | [Linear Separation Between the List Packing Number and the List Chromatic Number](#cambie-batenburg-davies-kang-2303-01246-p24) | [arXiv:2303.01246](https://arxiv.org/abs/2303.01246) | Yes | [GitHub](https://github.com/linh-math-proofs/cambie-batenburg-davies-kang-2303-01246-p24) · [PROOF.md](https://github.com/linh-math-proofs/cambie-batenburg-davies-kang-2303-01246-p24/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/cambie-batenburg-davies-kang-2303-01246-p24/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24918303) |
-| 29 | [Tightness of Iterated Treewidth and Pathwidth for All Odd Widths w ≥ 3](#illingworth-karol-liu-micek-mohar-norin-steiner-wood-2612-04784-s71) | [arXiv:2612.04784](https://arxiv.org/abs/2612.04784) | Yes | [GitHub](https://github.com/linh-math-proofs/illingworth-karol-liu-micek-mohar-norin-steiner-wood-2612-04784-s71) · [PROOF.md](https://github.com/linh-math-proofs/illingworth-karol-liu-micek-mohar-norin-steiner-wood-2612-04784-s71/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/illingworth-karol-liu-micek-mohar-norin-steiner-wood-2612-04784-s71/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24918284) |
-| 30 | [Linear shifts of vectorial bent functions cannot always reach the extremal value distribution of type (-)](#kolsch-polujan-extremal-linear-shifts) | [arXiv:2302.03121](https://arxiv.org/abs/2302.03121) | Yes | [GitHub](https://github.com/linh-math-proofs/kolsch-polujan-extremal-linear-shifts) · [PROOF.md](https://github.com/linh-math-proofs/kolsch-polujan-extremal-linear-shifts/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/kolsch-polujan-extremal-linear-shifts/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24963003) |
-| 31 | [A Divergent-Series Counterexample to the Shrinking Pyjama Problem](#li-2611-26622-p51) | [arXiv:2611.26622](https://arxiv.org/abs/2611.26622) | Yes | [GitHub](https://github.com/linh-math-proofs/li-2611-26622-p51) · [PROOF.md](https://github.com/linh-math-proofs/li-2611-26622-p51/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/li-2611-26622-p51/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24963009) |
-| 32 | [Chromatic Numbers of Diagonal Graphs Without Complete Mappings: Resolving the Dichotomy in Problem 8.3 of Bailey, Cameron, Praeger, and Schneider](#bailey-cameron-diagonal-graphs) | [arXiv:2007.10726](https://arxiv.org/abs/2007.10726) | Yes | [GitHub](https://github.com/linh-math-proofs/bailey-cameron-diagonal-graphs) · [PROOF.md](https://github.com/linh-math-proofs/bailey-cameron-diagonal-graphs/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/bailey-cameron-diagonal-graphs/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24638734) |
-| 33 | [Recurrent sets of generalised Langton's ants can be horizontal strips](#lutfalla-2505-05426-c1) | [arXiv:2505.05426](https://arxiv.org/abs/2505.05426) | Yes | [GitHub](https://github.com/linh-math-proofs/lutfalla-2505-05426-c1) · [PROOF.md](https://github.com/linh-math-proofs/lutfalla-2505-05426-c1/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/lutfalla-2505-05426-c1/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24962953) |
-| 34 | [Non-Bipartite Strongly Common Graphs Beyond Odd Cycles (Behague, Morrison, and Noel Question 8.2)](#behague-morrison-noel-strongly-common) | [arXiv:2307.03788](https://arxiv.org/abs/2307.03788) | Yes | [GitHub](https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common) · [NOTE.pdf](https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24878076) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000002&version=1) · [Hexagon](https://hexagonmath.org/2612.00408) |
-| 35 | [Uniqueness of the Odd-Cycle Obstruction for Higher Secant Complexes](#choe-jung-2502-20987-q71) | [arXiv:2502.20987](https://arxiv.org/abs/2502.20987) | Yes | [GitHub](https://github.com/linh-math-proofs/choe-jung-2502-20987-q71) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/choe-jung-2502-20987-q71/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24877992) · [Hexagon](https://hexagonmath.org/2612.00738) |
-| 36 | [A Counterexample to a Conjecture of Kim and Lew on Bounded-Independence Complexes](#kim-lew-1912-12605-c81) | [arXiv:1912.12605](https://arxiv.org/abs/1912.12605) | Yes | [GitHub](https://github.com/linh-math-proofs/kim-lew-1912-12605-c81) · [PROOF.md](https://github.com/linh-math-proofs/kim-lew-1912-12605-c81/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/kim-lew-1912-12605-c81/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24918282) |
-| 37 | [Disconnected Extended Justified Representation Committees on Interval Domains](#dong-frank-peters-suksompong-2504-15157-oq55) | [arXiv:2504.15157](https://arxiv.org/abs/2504.15157) | Yes | [GitHub](https://github.com/linh-math-proofs/dong-frank-peters-suksompong-2504-15157-oq55) · [PROOF.md](https://github.com/linh-math-proofs/dong-frank-peters-suksompong-2504-15157-oq55/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/dong-frank-peters-suksompong-2504-15157-oq55/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24963006) |
-| 38 | [Extremal Uniform (ℓ₁, ℓ₂)-Intersecting Families Have ℓ₁ = ℓ₂ Unless n = 5](#marmor-path-intersecting-families) | [arXiv:2210.11858](https://arxiv.org/abs/2210.11858) | Yes | [GitHub](https://github.com/linh-math-proofs/marmor-path-intersecting-families) · [PROOF.md](https://github.com/linh-math-proofs/marmor-path-intersecting-families/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/marmor-path-intersecting-families/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24878120) |
-| 39 | [The Asymmetric Lift for Chromatic Memory of ω-Regular Objectives](#casares-ohlmann-parity-games) | [arXiv:2502.05840](https://arxiv.org/abs/2502.05840) | Yes | [GitHub](https://github.com/linh-math-proofs/casares-ohlmann-parity-games) · [PROOF.md](https://github.com/linh-math-proofs/casares-ohlmann-parity-games/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/casares-ohlmann-parity-games/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24630173) |
-| 40 | [Affirmative Resolution of Conjectures 3.18 and 4.1 on Generalized Petersen Graphs](#garcia-marco-knauer-generalized-petersen) | [arXiv:2202.06785](https://arxiv.org/abs/2202.06785) | No | [GitHub](https://github.com/linh-math-proofs/garcia-marco-knauer-generalized-petersen) · [NOTE.pdf](https://github.com/linh-math-proofs/garcia-marco-knauer-generalized-petersen/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24878054) · [Hexagon](https://hexagonmath.org/2612.00890) |
-| 41 | [A Lower Bound k >= 3 on Tree-Caterpillar Gluing Treewidth](#alecu-lozin-treewidth-unions) | [arXiv:2202.07752](https://arxiv.org/abs/2202.07752) | Yes | [GitHub](https://github.com/linh-math-proofs/alecu-lozin-treewidth-unions) · [PROOF.md](https://github.com/linh-math-proofs/alecu-lozin-treewidth-unions/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/alecu-lozin-treewidth-unions/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24618805) |
-| 42 | [Resolution of Open Questions 2, 3, and 4 on Multithreshold Graphs (Puleo 2020)](#puleo-multithreshold-graphs) | [arXiv:1905.00099](https://arxiv.org/abs/1905.00099) | Yes | [GitHub](https://github.com/linh-math-proofs/puleo-multithreshold-graphs) · [NOTE.pdf](https://github.com/linh-math-proofs/puleo-multithreshold-graphs/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24877942) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000021&version=1) |
-| 43 | [Every Flat Rectangular Numerical Semigroup Algebra Is Non-Singular and a Complete Intersection](#huang-jafari-semigroup-algebras) | [arXiv:1808.10616](https://arxiv.org/abs/1808.10616) | Yes | [GitHub](https://github.com/linh-math-proofs/huang-jafari-semigroup-algebras) · [PROOF.md](https://github.com/linh-math-proofs/huang-jafari-semigroup-algebras/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/huang-jafari-semigroup-algebras/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24877936) |
+| 1 | [A δ-Free Polylogarithmic Cover-Probability Inequality and 1-Density Universality in Random Graphs and Hypergraphs](#campos-morris-2612-11595-c4ab4903e) | [arXiv:2612.11595](https://arxiv.org/abs/2612.11595) | Yes | [GitHub](https://github.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e) · [PROOF.md](https://github.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25362255) · [alphaXiv](https://www.alphaxiv.org/abs/2612.cover-probability-1-density-universality) |
+| 2 | [Simultaneous Rainbow and Uncoloured Spanning 1-Density Universality in Random k-Uniform Hypergraphs](#hypergraph-spanning-1density-universality) | [arXiv:1504.02243](https://arxiv.org/abs/1504.02243) | Yes | [GitHub](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality) · [PROOF.md](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25365181) · [alphaXiv](https://www.alphaxiv.org/abs/2612.rainbow-spanning-hypergraph-universality) |
+| 3 | [Constant Algebraic Rank Bounds for Simple Minimal Σ^kΠΣΠ^d Identities in Characteristic Zero](#garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43) | [arXiv:2504.14729](https://arxiv.org/abs/2504.14729) | Yes | [GitHub](https://github.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43) · [PROOF.md](https://github.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25264245) · [alphaXiv](https://www.alphaxiv.org/abs/2612.algebraic-rank-bounds-depth-four-identities) |
+| 4 | [Algebraic Complexity, Sharp Degree Profiles, Hilbert-Function Rigidity, and Ultrametric Bounds for Polynomial Progressions](#kuca-2603-18974-alg-complexity) | [arXiv:2603.18974](https://arxiv.org/abs/2603.18974) | Yes | [GitHub](https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity) · [PROOF.md](https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25361647) · [alphaXiv](https://www.alphaxiv.org/abs/2612.polynomial-progressions-algebraic-complexity-bounds) |
+| 5 | [Arbitrary-Mean Order-1/2 Tsallis, Symmetric Phi-Entropy, and Courtade-Kumar Stability on the Boolean Cube and Gaussian Space](#javanmard-mirrokni-2612-11578-cab28a3cc) | [arXiv:2612.11578](https://arxiv.org/abs/2612.11578) | No | [GitHub](https://github.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25080909) · [Hexagon](https://hexagonmath.org/2612.02013) |
+| 6 | [Exact Asymptotics and the 100% Conjecture for Thue Equations over Q and Imaginary Quadratic Fields](#faye-2612-07466-c4c6ed8d3) | [arXiv:2612.07466](https://arxiv.org/abs/2612.07466) | Yes | [GitHub](https://github.com/linh-math-proofs/faye-2612-07466-c4c6ed8d3) · [PROOF.md](https://github.com/linh-math-proofs/faye-2612-07466-c4c6ed8d3/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/faye-2612-07466-c4c6ed8d3/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25033790) · [alphaXiv](https://www.alphaxiv.org/abs/2612.thue-equations-exact-asymptotics) |
+| 7 | [Existential-Positive Sparsification of Partially Reflexive Monadically Dependent Graph Classes](#pilipczuk79-ep-sparsification-conj13) | [arXiv:2601.15890](https://arxiv.org/abs/2601.15890) | Yes | [GitHub](https://github.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13) · [PROOF.md](https://github.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25321055) · [alphaXiv](https://www.alphaxiv.org/abs/2612.existential-positive-graph-sparsification) |
+| 8 | [A Planar Self-Affine Set with Unequal Lower and Upper Box Dimensions](#banaji-2612-11237-o2bbe42f2) | [arXiv:2612.11237](https://arxiv.org/abs/2612.11237) | Yes | [GitHub](https://github.com/linh-math-proofs/banaji-2612-11237-o2bbe42f2) · [PROOF.md](https://github.com/linh-math-proofs/banaji-2612-11237-o2bbe42f2/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/banaji-2612-11237-o2bbe42f2/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25033795) · [alphaXiv](https://www.alphaxiv.org/abs/2612.six-map-planar-self-affine-box-dimension) |
+| 9 | [Normal Numbers and Strict Entropy Deficits Across Arbitrary Base Partitions](#becher-bugeaud-2612-09007-pabfbf296) | [arXiv:2612.09007](https://arxiv.org/abs/2612.09007) | Yes | [GitHub](https://github.com/linh-math-proofs/becher-bugeaud-2612-09007-pabfbf296) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/becher-bugeaud-2612-09007-pabfbf296/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25107335) · [Hexagon](https://hexagonmath.org/2612.03649) · [alphaXiv](https://www.alphaxiv.org/abs/2612.normal-numbers-entropy-deficits-base-partitions) |
+| 10 | [Free Groups Are Subgroup Rigid over Every Field](#jaikinzapirain-2403-09515-c0a1f2beb) | [arXiv:2403.09515](https://arxiv.org/abs/2403.09515) | Yes | [GitHub](https://github.com/linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb) · [PROOF.md](https://github.com/linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25033778) · [alphaXiv](https://www.alphaxiv.org/abs/2612.free-group-subgroup-rigidity-fields) |
+| 11 | [Constant-Factor Extension-Complexity Savings in Cartesian Squares of Polytopes](#liu-2611-33631-i889fee1d) | [arXiv:2611.33631](https://arxiv.org/abs/2611.33631) | Yes | [GitHub](https://github.com/linh-math-proofs/liu-2611-33631-i889fee1d) · [PROOF.md](https://github.com/linh-math-proofs/liu-2611-33631-i889fee1d/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/liu-2611-33631-i889fee1d/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25033799) · [alphaXiv](https://www.alphaxiv.org/abs/2612.extension-complexity-cartesian-squares-polytopes) |
+| 12 | [Real-Rootedness of the Gessel–Zhuang Two-Sided Peak Slices](#gessel-zhuang-2306-15785-c3227920e) | [arXiv:2306.15785](https://arxiv.org/abs/2306.15785) | No | [GitHub](https://github.com/linh-math-proofs/gessel-zhuang-2306-15785-c3227920e) · [PROOF.md](https://github.com/linh-math-proofs/gessel-zhuang-2306-15785-c3227920e/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/gessel-zhuang-2306-15785-c3227920e/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25203430) · [Hexagon](https://hexagonmath.org/2612.03152) · [alphaXiv](https://www.alphaxiv.org/abs/2612.gessel-zhuang-two-sided-peak-slices) |
+| 13 | [Hamiltonian Row Cycles in Almost Every Random Latin Square](#gill-mammoliti-2402-06205-cd0d7bfff) | [arXiv:2402.06205](https://arxiv.org/abs/2402.06205) | No | [GitHub](https://github.com/linh-math-proofs/gill-mammoliti-2402-06205-cd0d7bfff) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/gill-mammoliti-2402-06205-cd0d7bfff/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25033786) · [alphaXiv](https://www.alphaxiv.org/abs/2612.hamiltonian-row-cycles-random-latin-squares) |
+| 14 | [A Polynomial Half-Integral Erdős–Pósa Theorem for Directed Odd Cycles](#kawarabayashi-kreutzer-2007-12257-q15d342fb) | [arXiv:2007.12257](https://arxiv.org/abs/2007.12257) | Yes | [GitHub](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb) · [PROOF.md](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25033788) · [Hexagon](https://hexagonmath.org/2612.02720) · [alphaXiv](https://www.alphaxiv.org/abs/2612.kawarabayashi-kreutzer-2007-12257-q15d342fb) |
+| 15 | [Counterexamples to a Conjecture on the Derived Series of One-Relator Groups](#linton-nybergbrodda-2501-18306-c273) | [arXiv:2501.18306](https://arxiv.org/abs/2501.18306) | Yes | [GitHub](https://github.com/linh-math-proofs/linton-nybergbrodda-2501-18306-c273) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/linton-nybergbrodda-2501-18306-c273/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24968895) · [Hexagon](https://hexagonmath.org/2612.01034) |
+| 16 | [The Alternating Shuffle Group Classification](#xia-zhang-2304-01037-ce22fa12e) | [arXiv:2304.01037](https://arxiv.org/abs/2304.01037) | Yes | [GitHub](https://github.com/linh-math-proofs/xia-zhang-2304-01037-ce22fa12e) · [PROOF.md](https://github.com/linh-math-proofs/xia-zhang-2304-01037-ce22fa12e/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/xia-zhang-2304-01037-ce22fa12e/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25033784) · [alphaXiv](https://www.alphaxiv.org/abs/2612.alternating-shuffle-group-classification) |
+| 17 | [A Counterexample to the Secant-Transfer Propositions of Casarotti and Postinghel](#casarotti-postinghel-2301-05276-transfer) | [arXiv:2301.05276](https://arxiv.org/abs/2301.05276) | Yes | [GitHub](https://github.com/linh-math-proofs/casarotti-postinghel-2301-05276-transfer) · [PROOF.md](https://github.com/linh-math-proofs/casarotti-postinghel-2301-05276-transfer/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/casarotti-postinghel-2301-05276-transfer/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25203967) · [alphaXiv](https://www.alphaxiv.org/abs/2612.secant-transfer-counterexample) |
+| 18 | [Unique rainbow facets in cyclic-polytope triangulations of the simplex](#kaiser-stehlik-skrekovski-2301-03420-c52) | [arXiv:2301.03420](https://arxiv.org/abs/2301.03420) | Yes | [GitHub](https://github.com/linh-math-proofs/kaiser-stehlik-skrekovski-2301-03420-c52) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/kaiser-stehlik-skrekovski-2301-03420-c52/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24962947) |
+| 19 | [Linear extremal average degree for hypercube subdivisions](#kim-liu-2401-15403-pfdba8942) | [arXiv:2401.15403](https://arxiv.org/abs/2401.15403) | Yes | [GitHub](https://github.com/linh-math-proofs/kim-liu-2401-15403-pfdba8942) · [PROOF.md](https://github.com/linh-math-proofs/kim-liu-2401-15403-pfdba8942/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/kim-liu-2401-15403-pfdba8942/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25031498) · [alphaXiv](https://www.alphaxiv.org/abs/2612.hypercube-subdivision-extremal-degree) |
+| 20 | [Every direction graph is a CI-graph with respect to T ⋊ Z](#muzychuk-ponomarenko-yip-2612-04430-sec1) | [arXiv:2612.04430](https://arxiv.org/abs/2612.04430) | Yes | [GitHub](https://github.com/linh-math-proofs/muzychuk-ponomarenko-yip-2612-04430-sec1) · [PROOF.md](https://github.com/linh-math-proofs/muzychuk-ponomarenko-yip-2612-04430-sec1/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/muzychuk-ponomarenko-yip-2612-04430-sec1/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24963031) |
+| 21 | [Only finitely many codimension-four arithmetic obstructions in the Boij–Söderberg cone](#boocher-huang-wolf-2512-24320-q7) | [arXiv:2512.24320](https://arxiv.org/abs/2512.24320) | No | [GitHub](https://github.com/linh-math-proofs/boocher-huang-wolf-2512-24320-q7) · [NOTE.pdf](https://github.com/linh-math-proofs/boocher-huang-wolf-2512-24320-q7/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24976104) · [alphaXiv](https://www.alphaxiv.org/abs/2612.codimension-four-arithmetic-obstructions) |
+| 22 | [A Counterexample to Kazhdan–Lusztig Minimality for Positive Bases in S_10](#pylyavskyy-2612-09181-c4178745c) | [arXiv:2612.09181](https://arxiv.org/abs/2612.09181) | No | [GitHub](https://github.com/linh-math-proofs/pylyavskyy-2612-09181-c4178745c) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/pylyavskyy-2612-09181-c4178745c/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25033801) · [alphaXiv](https://www.alphaxiv.org/abs/2612.kazhdan-lusztig-positive-bases-counterexample) |
+| 23 | [Independent transversal blowups below the odd Haxell–Szabó threshold](#tang-zhao-2504-03950-c63) | [arXiv:2504.03950](https://arxiv.org/abs/2504.03950) | No | [GitHub](https://github.com/linh-math-proofs/tang-zhao-2504-03950-c63) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/tang-zhao-2504-03950-c63/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24963028) |
+| 24 | [Minimum Support of Low-Degree Boolean Functions on Grassmann Graphs](#filmus-ihringer-2612-11396-ia8ac0632) | [arXiv:2612.11396](https://arxiv.org/abs/2612.11396) | Yes | [GitHub](https://github.com/linh-math-proofs/filmus-ihringer-2612-11396-ia8ac0632) · [PROOF.md](https://github.com/linh-math-proofs/filmus-ihringer-2612-11396-ia8ac0632/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/filmus-ihringer-2612-11396-ia8ac0632/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25106897) · [alphaXiv](https://www.alphaxiv.org/abs/2612.low-degree-boolean-grassmann-support) |
+| 25 | [Disproof of Conjecture 3 of Okrasa and Rzążewski via Fiber-Pinned Direct Products](#okrasa-rzazewski-product-cores) | [arXiv:1906.08371](https://arxiv.org/abs/1906.08371) | Yes | [GitHub](https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores) · [PROOF.md](https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24878134) |
+| 26 | [Non-diagonalizability of Razafimahatratra's Cayley digraphs on PSL₂(q) × PSL₂(q)](#razafimahatratra-2612-10138-c64ac47de) | [arXiv:2612.10138](https://arxiv.org/abs/2612.10138) | Yes | [GitHub](https://github.com/linh-math-proofs/razafimahatratra-2612-10138-c64ac47de) · [PROOF.md](https://github.com/linh-math-proofs/razafimahatratra-2612-10138-c64ac47de/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/razafimahatratra-2612-10138-c64ac47de/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25031502) · [alphaXiv](https://www.alphaxiv.org/abs/2612.psl-cayley-digraphs-nondiagonalizability) |
+| 27 | [A gap between EPPA and Aut-coherent EPPA numbers of graphs](#bradleywilliams-cameron-hubicka-konecny-2311-07995-q420) | [arXiv:2311.07995](https://arxiv.org/abs/2311.07995) | No | [GitHub](https://github.com/linh-math-proofs/bradleywilliams-cameron-hubicka-konecny-2311-07995-q420) · [NOTE.pdf](https://github.com/linh-math-proofs/bradleywilliams-cameron-hubicka-konecny-2311-07995-q420/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24976098) |
+| 28 | [Disproof of a Conjecture of Campbell, Geelen, and Kroeker on Average Line-Length and Plane-Size in Matroids](#campbell-geelen-kroeker-2310-02826-c26) | [arXiv:2310.02826](https://arxiv.org/abs/2310.02826) | Yes | [GitHub](https://github.com/linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26) · [PROOF.md](https://github.com/linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25033797) · [alphaXiv](https://www.alphaxiv.org/abs/2612.matroid-average-line-length-plane-size) |
+| 29 | [Strongly rainbow-connected tournament systems without a transversal Hamilton cycle](#chakraborti-kim-lee-seo-strongly-rainbow-connected) | [arXiv:2307.00912](https://arxiv.org/abs/2307.00912) | Yes | [GitHub](https://github.com/linh-math-proofs/chakraborti-kim-lee-seo-strongly-rainbow-connected) · [PROOF.md](https://github.com/linh-math-proofs/chakraborti-kim-lee-seo-strongly-rainbow-connected/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/chakraborti-kim-lee-seo-strongly-rainbow-connected/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24962957) · [alphaXiv](https://www.alphaxiv.org/abs/2612.rainbow-connected-tournaments-hamilton-cycle) |
+| 30 | [Weak Density-Lifting Invariance, Mesoscopic Blocks, and Uncountable Statistically Characterized Subgroups](#das-ghosh-aziz-2501-13626-q326) | [arXiv:2501.13626](https://arxiv.org/abs/2501.13626) | Yes | [GitHub](https://github.com/linh-math-proofs/das-ghosh-aziz-2501-13626-q326) · [PROOF.md](https://github.com/linh-math-proofs/das-ghosh-aziz-2501-13626-q326/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/das-ghosh-aziz-2501-13626-q326/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24985490) |
+| 31 | [A Minimal Subshift of Finite Type on a Non-Finitely Generated Group](#doucha-melleray-tsankov-2507-05474-q718i) | [arXiv:2507.05474](https://arxiv.org/abs/2507.05474) | Yes | [GitHub](https://github.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i) · [PROOF.md](https://github.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24963018) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-13-000022&version=1) · [Hexagon](https://hexagonmath.org/2612.01173) |
+| 32 | [The d-degree Erdős–Ko–Rado conjecture fails at n = 2k + 1, d = k - 2](#huang-zhang-2407-14091-c41) | [arXiv:2407.14091](https://arxiv.org/abs/2407.14091) | Yes | [GitHub](https://github.com/linh-math-proofs/huang-zhang-2407-14091-c41) · [PROOF.md](https://github.com/linh-math-proofs/huang-zhang-2407-14091-c41/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/huang-zhang-2407-14091-c41/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24962959) · [alphaXiv](https://www.alphaxiv.org/abs/2612.d-degree-erdos-ko-rado-counterexample) |
+| 33 | [Exact -1, 0, +1 Linear Circuits for Partial Match Below the Fredman–Volper Exponent](#ye-2612-05835-q1228) | [arXiv:2612.05835](https://arxiv.org/abs/2612.05835) | Yes | [GitHub](https://github.com/linh-math-proofs/ye-2612-05835-q1228) · [PROOF.md](https://github.com/linh-math-proofs/ye-2612-05835-q1228/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/ye-2612-05835-q1228/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24963014) · [alphaXiv](https://www.alphaxiv.org/abs/2612.exact-linear-circuits-partial-match) |
+| 34 | [Linear Separation Between the List Packing Number and the List Chromatic Number](#cambie-batenburg-davies-kang-2303-01246-p24) | [arXiv:2303.01246](https://arxiv.org/abs/2303.01246) | Yes | [GitHub](https://github.com/linh-math-proofs/cambie-batenburg-davies-kang-2303-01246-p24) · [PROOF.md](https://github.com/linh-math-proofs/cambie-batenburg-davies-kang-2303-01246-p24/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/cambie-batenburg-davies-kang-2303-01246-p24/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24918303) · [alphaXiv](https://www.alphaxiv.org/abs/2612.list-packing-chromatic-number-separation) |
+| 35 | [Tightness of Iterated Treewidth and Pathwidth for All Odd Widths w ≥ 3](#illingworth-karol-liu-micek-mohar-norin-steiner-wood-2612-04784-s71) | [arXiv:2612.04784](https://arxiv.org/abs/2612.04784) | Yes | [GitHub](https://github.com/linh-math-proofs/illingworth-karol-liu-micek-mohar-norin-steiner-wood-2612-04784-s71) · [PROOF.md](https://github.com/linh-math-proofs/illingworth-karol-liu-micek-mohar-norin-steiner-wood-2612-04784-s71/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/illingworth-karol-liu-micek-mohar-norin-steiner-wood-2612-04784-s71/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24918283) |
+| 36 | [Linear shifts of vectorial bent functions cannot always reach the extremal value distribution of type (-)](#kolsch-polujan-extremal-linear-shifts) | [arXiv:2302.03121](https://arxiv.org/abs/2302.03121) | Yes | [GitHub](https://github.com/linh-math-proofs/kolsch-polujan-extremal-linear-shifts) · [PROOF.md](https://github.com/linh-math-proofs/kolsch-polujan-extremal-linear-shifts/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/kolsch-polujan-extremal-linear-shifts/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24963002) |
+| 37 | [A Divergent-Series Counterexample to the Shrinking Pyjama Problem](#li-2611-26622-p51) | [arXiv:2611.26622](https://arxiv.org/abs/2611.26622) | Yes | [GitHub](https://github.com/linh-math-proofs/li-2611-26622-p51) · [PROOF.md](https://github.com/linh-math-proofs/li-2611-26622-p51/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/li-2611-26622-p51/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24963008) |
+| 38 | [Chromatic Numbers of Diagonal Graphs Without Complete Mappings: Resolving the Dichotomy in Problem 8.3 of Bailey, Cameron, Praeger, and Schneider](#bailey-cameron-diagonal-graphs) | [arXiv:2007.10726](https://arxiv.org/abs/2007.10726) | Yes | [GitHub](https://github.com/linh-math-proofs/bailey-cameron-diagonal-graphs) · [PROOF.md](https://github.com/linh-math-proofs/bailey-cameron-diagonal-graphs/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/bailey-cameron-diagonal-graphs/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24638734) |
+| 39 | [Recurrent sets of generalised Langton's ants can be horizontal strips](#lutfalla-2505-05426-c1) | [arXiv:2505.05426](https://arxiv.org/abs/2505.05426) | Yes | [GitHub](https://github.com/linh-math-proofs/lutfalla-2505-05426-c1) · [PROOF.md](https://github.com/linh-math-proofs/lutfalla-2505-05426-c1/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/lutfalla-2505-05426-c1/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24962952) · [alphaXiv](https://www.alphaxiv.org/abs/2612.langton-ants-recurrent-horizontal-strips) |
+| 40 | [Non-Bipartite Strongly Common Graphs Beyond Odd Cycles](#behague-morrison-noel-strongly-common) | [arXiv:2307.03788](https://arxiv.org/abs/2307.03788) | Yes | [GitHub](https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common) · [PROOF.md](https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24813720) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000002&version=1) · [Hexagon](https://hexagonmath.org/2612.00408) · [alphaXiv](https://www.alphaxiv.org/abs/2612.strongly-common-graphs-odd-cycles) |
+| 41 | [Uniqueness of the Odd-Cycle Obstruction for Higher Secant Complexes](#choe-jung-2502-20987-q71) | [arXiv:2502.20987](https://arxiv.org/abs/2502.20987) | Yes | [GitHub](https://github.com/linh-math-proofs/choe-jung-2502-20987-q71) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/choe-jung-2502-20987-q71/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24877991) · [Hexagon](https://hexagonmath.org/2612.00738) · [alphaXiv](https://www.alphaxiv.org/abs/2612.odd-cycle-obstruction-higher-secant-complexes) |
+| 42 | [A Counterexample to a Conjecture of Kim and Lew on Bounded-Independence Complexes](#kim-lew-1912-12605-c81) | [arXiv:1912.12605](https://arxiv.org/abs/1912.12605) | Yes | [GitHub](https://github.com/linh-math-proofs/kim-lew-1912-12605-c81) · [PROOF.md](https://github.com/linh-math-proofs/kim-lew-1912-12605-c81/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/kim-lew-1912-12605-c81/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24918281) |
+| 43 | [Disconnected Extended Justified Representation Committees on Interval Domains](#dong-frank-peters-suksompong-2504-15157-oq55) | [arXiv:2504.15157](https://arxiv.org/abs/2504.15157) | Yes | [GitHub](https://github.com/linh-math-proofs/dong-frank-peters-suksompong-2504-15157-oq55) · [PROOF.md](https://github.com/linh-math-proofs/dong-frank-peters-suksompong-2504-15157-oq55/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/dong-frank-peters-suksompong-2504-15157-oq55/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24963006) |
+| 44 | [Extremal Uniform (ℓ₁, ℓ₂)-Intersecting Families Have ℓ₁ = ℓ₂ Unless n = 5](#marmor-path-intersecting-families) | [arXiv:2210.11858](https://arxiv.org/abs/2210.11858) | Yes | [GitHub](https://github.com/linh-math-proofs/marmor-path-intersecting-families) · [PROOF.md](https://github.com/linh-math-proofs/marmor-path-intersecting-families/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/marmor-path-intersecting-families/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24878120) · [alphaXiv](https://www.alphaxiv.org/abs/2612.extremal-intersecting-families) |
+| 45 | [The Asymmetric Lift for Chromatic Memory of ω-Regular Objectives](#casares-ohlmann-parity-games) | [arXiv:2502.05840](https://arxiv.org/abs/2502.05840) | Yes | [GitHub](https://github.com/linh-math-proofs/casares-ohlmann-parity-games) · [PROOF.md](https://github.com/linh-math-proofs/casares-ohlmann-parity-games/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/casares-ohlmann-parity-games/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24630173) |
+| 46 | [Affirmative Resolution of Conjectures 3.18 and 4.1 on Generalized Petersen Graphs](#garcia-marco-knauer-generalized-petersen) | [arXiv:2202.06785](https://arxiv.org/abs/2202.06785) | No | [GitHub](https://github.com/linh-math-proofs/garcia-marco-knauer-generalized-petersen) · [NOTE.pdf](https://github.com/linh-math-proofs/garcia-marco-knauer-generalized-petersen/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24621297) · [Hexagon](https://hexagonmath.org/2612.00890) |
+| 47 | [A Lower Bound k >= 3 on Tree-Caterpillar Gluing Treewidth](#alecu-lozin-treewidth-unions) | [arXiv:2202.07752](https://arxiv.org/abs/2202.07752) | Yes | [GitHub](https://github.com/linh-math-proofs/alecu-lozin-treewidth-unions) · [PROOF.md](https://github.com/linh-math-proofs/alecu-lozin-treewidth-unions/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/alecu-lozin-treewidth-unions/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24618805) |
+| 48 | [Pairwise Distinctness of the Multithreshold Graph Classes C_t](#puleo-multithreshold-graphs) | [arXiv:1905.00099](https://arxiv.org/abs/1905.00099) | Yes | [GitHub](https://github.com/linh-math-proofs/puleo-multithreshold-graphs) · [PROOF.md](https://github.com/linh-math-proofs/puleo-multithreshold-graphs/blob/main/PROOF.md) · [RESEARCH_NOTE.pdf](https://github.com/linh-math-proofs/puleo-multithreshold-graphs/blob/main/RESEARCH_NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24614513) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000021&version=1) · [alphaXiv](https://www.alphaxiv.org/abs/2612.multithreshold-graph-classes-distinctness) |
+| 49 | [Every Flat Rectangular Numerical Semigroup Algebra Is Non-Singular and a Complete Intersection](#huang-jafari-semigroup-algebras) | [arXiv:1808.10616](https://arxiv.org/abs/1808.10616) | Yes | [GitHub](https://github.com/linh-math-proofs/huang-jafari-semigroup-algebras) · [PROOF.md](https://github.com/linh-math-proofs/huang-jafari-semigroup-algebras/blob/main/PROOF.md) · [NOTE.pdf](https://github.com/linh-math-proofs/huang-jafari-semigroup-algebras/blob/main/NOTE.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24614509) |
 
 ## Detailed Entries
 
-### 1. The Arbitrary-Mean Order-1/2 Tsallis Mutual Information Inequality on the Boolean Cube {#javanmard-mirrokni-2612-11578-cab28a3cc}
+### 1. A δ-Free Polylogarithmic Cover-Probability Inequality and 1-Density Universality in Random Graphs and Hypergraphs {#campos-morris-2612-11595-c4ab4903e}
 
-**Released:** 2026-12-14 · **Source problem:** [arXiv:2612.11578](https://arxiv.org/abs/2612.11578) · **Verification:** Research note (human/computational proof)
+**Released:** 2026-12-18 · **Source problem:** [arXiv:2612.11595](https://arxiv.org/abs/2612.11595) · **Verification:** Lean-verified (machine-checked)
 
-We resolve Conjecture 3.11 of Javanmard, Mirrokni, and Woodruff (arXiv:2612.11578v1), proving the arbitrary-mean order-1/2 Tsallis mutual information inequality b_T(E[g]) - E[b_T(T_rho g)] <= b_T(1/2) - b_T((1 - |rho|)/2), where b_T(p) = 2(sqrt(p) + sqrt(1 - p) - 1), for every n >= 1, correlation rho in [-1, 1], and Boolean function g : -1, 1^n -> 0, 1, with equality on 0 < |rho| < 1 if and only if g is a dictator or an anti-dictator. By relative convexity of binary Shannon entropy over b_T, this yields a direct order-1/2 Tsallis proof of the full unbalanced Courtade-Kumar inequality. Every analytic estimate and outward-rounded python-flint Arb ball-arithmetic certificate uses only algebra, square roots, and logarithms, stitching an 11-cell, 2-deck linear-shifted upper anchor to downward Ornstein-Uhlenbeck continuation across a pure rectangular partition of (0, 493/1000] x (0, 1/2).
+We prove a self-contained, δ-free hypergraph cover-probability inequality: for every r-bounded hypergraph F on a finite set V₀ with active vertex count N = max(2, |V_act(F)|), every q > 0, and every p ∈ (0, 1) satisfying p ≥ min(30 r, 4 × 10⁵ (ln N)² ln(e r)) q, the p-random subset V_p ⊆ V₀ is independent in F with probability at most exp(-(2(-ln(1 - p)) / (3q)) τ_q(F)) ≤ exp(-(2p / (3q)) τ_q(F)), where τ_q(F) is the minimum q-weight of a cover of F. This eliminates both the δ⁻¹ log(1/δ) overhead and the q < δ < 1/2 floor from the Campos–Cheng inequality. Combined with Lemmas 2.9 and 2.10 of Campos, Morris, Morris, and Riordan (arXiv:2612.11595), this resolves their spanning 1-density universality conjecture (Conjecture 5.1) for all Δ ≥ 2, λ ≥ 1, and ε > 0, pinning down spanning universality thresholds in G(n, p) up to n^(o(1)) for bounded-degree, bipartite bounded-degree, and K_s-free bounded-degree graphs (including an exact characterization of the K_s-free maximum 1-density and its strict separation from the Turán ceiling for s ≥ 4). Without external preprints, the same inequality implies vertex-resilient polylogarithmic almost-spanning 1-density universality in random k-uniform hypergraphs G^(k)(n, p), individual Janson-type and simultaneous universal exponential lower tails across the m₁-to-m_(k) window reaching the log-free Poisson rate exp(-Ω(n^k p)), a (q₀, W)-spread large-deviation inequality via weak LP duality, exponential progress on Question 7.1 of Campos and Samotij with K(N, r) = min(2r, 4 × 10⁵ (ln N)² ln(e r)), and a δ-floor-free hypergraph container bound.
+
+- **GitHub repository:** https://github.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e
+- **Plain-Markdown proof:** [`PROOF.md`](https://github.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e/blob/main/PROOF.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e/main/PROOF.md))
+- **Research note PDF:** [`RESEARCH_NOTE.pdf`](https://github.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e/blob/main/RESEARCH_NOTE.pdf)
+- **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e/blob/main/OVERVIEW.pdf)
+- **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e/blob/main/Solution.lean)
+- **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e/main/CITATION.cff))
+- **Zenodo Concept DOI:** [10.5281/zenodo.25362255](https://doi.org/10.5281/zenodo.25362255)
+- **alphaXiv AI Track:** [2612.cover-probability-1-density-universality](https://www.alphaxiv.org/abs/2612.cover-probability-1-density-universality)
+
+### 2. Simultaneous Rainbow and Uncoloured Spanning 1-Density Universality in Random k-Uniform Hypergraphs {#hypergraph-spanning-1density-universality}
+
+**Released:** 2026-12-18 · **Source problem:** [arXiv:1504.02243](https://arxiv.org/abs/1504.02243) · **Verification:** Lean-verified (machine-checked)
+
+For fixed integers k >= 3 and Delta >= 1 and reals lambda > 0 and epsilon > 0, let G G^(k)(n, p(n)) be the binomial random k-uniform hypergraph on n vertices with p(n) >= min(1, n^(-1/lambda + epsilon)), and assign each hyperedge an independent uniform random label U_e in [0, 1], inducing uniform Q-colourings chi_Q(e) = ceil(Q U_e) for every Q >= 1. We prove that asymptotically almost surely, simultaneously for every n-vertex k-uniform hypergraph H with maximum vertex degree Delta(H) <= Delta and 1-density m_1(H) = max_F <= H, v(F) >= 2 e(F)/(v(F) - 1) <= lambda and every integer Q >= 32 Delta 11^(2k) * max(1, e(H)), the randomly coloured hypergraph (G, chi_Q) contains a rainbow spanning copy of H. In particular, G^(k)(n, p(n)) is spanning universal for this family. As consequences, we determine the optimal spanning and rainbow spanning universality thresholds up to n^(o(1)) for six natural hypergraph classes: bounded-degree k-graphs (pinning the exact rational maximum 1-density lambda_max(k, Delta) and improving the n^(-1/Delta) exponent of Parczyk and Person to n^(-1/lambda_max(k, Delta)) n^(-k/Delta)), d-degenerate bounded-degree k-graphs (sharp threshold n^(-1/d + o(1)) for Delta >= k d and an exact exceedance dichotomy for d < Delta < k d), k-partite k-graphs, linear k-graphs (with a Steiner system S(2, k, (k-1)Delta + 1) equality criterion), high-Berge-girth k-graphs, and incidence-planar / k-uniform 2-sphere hypergraphs (n^(-(k-2)/2 + o(1))). All proofs build on a general polylogarithmic hypergraph cover-probability inequality free of density-loss parameters, a rainbow layered-gadget pre-embedding, and the Lu-Szekely Local Lemma on random injections.
+
+- **GitHub repository:** https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality
+- **Plain-Markdown proof:** [`PROOF.md`](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/main/PROOF.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/hypergraph-spanning-1density-universality/main/PROOF.md))
+- **Research note PDF:** [`RESEARCH_NOTE.pdf`](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/main/RESEARCH_NOTE.pdf)
+- **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/main/OVERVIEW.pdf)
+- **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/main/Solution.lean)
+- **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/hypergraph-spanning-1density-universality/main/CITATION.cff))
+- **Zenodo Concept DOI:** [10.5281/zenodo.25365181](https://doi.org/10.5281/zenodo.25365181)
+- **alphaXiv AI Track:** [2612.rainbow-spanning-hypergraph-universality](https://www.alphaxiv.org/abs/2612.rainbow-spanning-hypergraph-universality)
+
+### 3. Constant Algebraic Rank Bounds for Simple Minimal Σ^kΠΣΠ^d Identities in Characteristic Zero {#garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43}
+
+**Released:** 2026-12-17 · **Source problem:** [arXiv:2504.14729](https://arxiv.org/abs/2504.14729) · **Verification:** Lean-verified (machine-checked)
+
+We resolve the open problem posed in the conclusion of Garg, Oliveira, and Sengupta (FOCS 2025, arXiv:2504.14729) and the open-questions discussion of Garg, Oliveira, Sengupta, Shalmon, and Shpilka (CCC 2026, LIPIcs.CCC.2026.17), settling the qualitative characteristic-zero case of Conjecture 28 of Beecken, Mittmann, and Saxena (2013): there exists a function R(k, d) such that over every field K of characteristic zero and in any number of variables, every simple and minimal depth-4 identity sum_i=1^k prod_j=1^(m_i) P_i,j = 0 with deg(P_i,j) <= d satisfies trdeg_K(P_i,j) <= R(k, d) and dim_K span_K(P_i,j) <= C(R(k, d) + d, d). In particular R(4, 3) < infinity, and combined with Theorem 2 of Beecken, Mittmann, and Saxena this yields deterministic polynomial-time black-box polynomial identity testing for Sigma^k Pi Sigma Pi^d circuits for every fixed (k, d) in characteristic zero. Conversely, we give elementary constant-sparsity infinite families refuting Gupta's colored radical Sylvester-Gallai conjectures (ECCC TR14-130, Conjectures 1, 30, 31, 32, and Section 6) even at c = 1 across every (k, d) outside d = 1 and (3, 2): in exact degree d for all k >= 4 and d >= 2, in mixed degrees <= d for all k >= 3 and d >= 3 (refuting the abstract degree <= d non-linear Edelstein-Kelly theorem as stated in FOCS 2025), and for all exact-degree triples 1 <= d_1 <= d_2, d_3 >= d_1 + d_2 + 1 at k = 3. The proof proceeds by self-contained lexicographic induction on (d, k) from the base case k = 2 inside Ananyan-Hochster strong quotient rings, combining an outer priority-core and pseudo-distance covering reduction with a terminating disjoint-block frozen output, unconditional bounded-dimension factorial closure, a disjoint-block Jacobian collapse bound, and a unified cubic disjoint-block non-primality bound C*_IB(d) = (d - 1)(d + 1)(d + 2)/2 valid across all degrees 1 <= m <= d.
+
+- **GitHub repository:** https://github.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43
+- **Plain-Markdown proof:** [`PROOF.md`](https://github.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43/blob/main/PROOF.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43/main/PROOF.md))
+- **Research note PDF:** [`RESEARCH_NOTE.pdf`](https://github.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43/blob/main/RESEARCH_NOTE.pdf)
+- **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43/blob/main/OVERVIEW.pdf)
+- **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43/blob/main/Solution.lean)
+- **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43/main/CITATION.cff))
+- **Zenodo Concept DOI:** [10.5281/zenodo.25264245](https://doi.org/10.5281/zenodo.25264245)
+- **alphaXiv AI Track:** [2612.algebraic-rank-bounds-depth-four-identities](https://www.alphaxiv.org/abs/2612.algebraic-rank-bounds-depth-four-identities)
+
+### 4. Algebraic Complexity, Sharp Degree Profiles, Hilbert-Function Rigidity, and Ultrametric Bounds for Polynomial Progressions {#kuca-2603-18974-alg-complexity}
+
+**Released:** 2026-12-18 · **Source problem:** [arXiv:2603.18974](https://arxiv.org/abs/2603.18974) · **Verification:** Lean-verified (machine-checked)
+
+We prove that the algebraic complexity of any l >= 1 essentially distinct integer polynomials is at most l - 1 (Problem 34 in Section 6.2 of Kuca, arXiv:2603.18974) by a zero-casework, matrix-free, factorial-free Hasse-derivative argument, and establish four structural refinements. First, over any field K of characteristic 0 or characteristic exceeding the relation degree D, we bound any nontrivial univariate relation sum_j=1^N Q_j(P_j(x)) = 0 on N >= 2 transcendental-pivot forms P_j(x) = c_j b(x) + a_j(x) (and on pairwise non-parallel affine-linear forms in at least two variables) by D <= |j : Q_j != 0| - 2 <= N - 2, and prove a sharp degree-profile dominance law: when D >= 1, the sorted nonnegative degrees d_(1) >= ... >= d_(N) satisfy d_(1) = d_(2) = d_(3) = D, d_(k) >= D - k + 3 for 3 <= k <= D + 2, and sum_j=1^N max(0, deg Q_j) >= D(D + 5)/2, attained simultaneously over Z[t] for every D >= 1 by explicit power-of-2 cascades. Second, over any nonzero commutative K-algebra with char(K) = 0 or char(K) > k, adjoining one shift changes the k-th graded span dimension by 0 or 1; this yields sharp graded Hilbert-function bounds and bounds the quotient of all algebraic relations modulo constants by C(N - 1, 2), with equality for N >= 3 if and only if the normalized shifts form a one-dimensional affine pencil. On Weyl systems, this gives sharp Weyl-polynomial growth dim_R w_k(P) >= min(l, k) and uniform l-step Weyl recurrence stabilization. Third, we construct recursive ultrametric degree-tree invariants bounding position-wise algebraic complexity and upgrade them via tensor products of separating linear functionals to polarized, prime-field true, and Host-Kra complexity. Finally, we exhibit matching sharpness witnesses at every characteristic and degree threshold and map the bivariate non-separation boundary, including a sharp quadratic ceiling D <= 2 for three variable-slope forms linear in one variable.
+
+- **GitHub repository:** https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity
+- **Plain-Markdown proof:** [`PROOF.md`](https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/blob/main/PROOF.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/kuca-2603-18974-alg-complexity/main/PROOF.md))
+- **Research note PDF:** [`RESEARCH_NOTE.pdf`](https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/blob/main/RESEARCH_NOTE.pdf)
+- **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/blob/main/OVERVIEW.pdf)
+- **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/blob/main/Solution.lean)
+- **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/kuca-2603-18974-alg-complexity/main/CITATION.cff))
+- **Zenodo Concept DOI:** [10.5281/zenodo.25361647](https://doi.org/10.5281/zenodo.25361647)
+- **alphaXiv AI Track:** [2612.polynomial-progressions-algebraic-complexity-bounds](https://www.alphaxiv.org/abs/2612.polynomial-progressions-algebraic-complexity-bounds)
+
+### 5. Arbitrary-Mean Order-1/2 Tsallis, Symmetric Phi-Entropy, and Courtade-Kumar Stability on the Boolean Cube and Gaussian Space {#javanmard-mirrokni-2612-11578-cab28a3cc}
+
+**Released:** 2026-12-17 · **Source problem:** [arXiv:2612.11578](https://arxiv.org/abs/2612.11578) · **Verification:** Research note (human/computational proof)
+
+The Arbitrary-Mean Order-1/2 Tsallis Mutual Information Inequality on the Boolean Cube [arXiv:2612.11578] (Research Note)
 
 - **GitHub repository:** https://github.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc
-- **Plain-Markdown proof:** [`PROOF.md`](https://github.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc/blob/main/PROOF.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc/main/PROOF.md))
+- **Repository overview:** [`README.md`](https://github.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc/blob/main/README.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc/main/README.md))
 - **Research note PDF:** [`RESEARCH_NOTE.pdf`](https://github.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc/blob/main/RESEARCH_NOTE.pdf)
 - **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc/blob/main/OVERVIEW.pdf)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.25080909](https://doi.org/10.5281/zenodo.25080909)
 - **Hexagon Math:** [2612.02013](https://hexagonmath.org/2612.02013)
 
-### 2. The 100% Conjecture for Thue Equations over Q and Imaginary Quadratic Fields {#faye-2612-07466-c4c6ed8d3}
+### 6. Exact Asymptotics and the 100% Conjecture for Thue Equations over Q and Imaginary Quadratic Fields {#faye-2612-07466-c4c6ed8d3}
 
-**Released:** 2026-12-14 · **Source problem:** [arXiv:2612.07466](https://arxiv.org/abs/2612.07466) · **Verification:** Lean-verified (machine-checked)
+**Released:** 2026-12-17 · **Source problem:** [arXiv:2612.07466](https://arxiv.org/abs/2612.07466) · **Verification:** Lean-verified (machine-checked)
 
-We prove the fixed-right-hand-side 100% conjecture of Bernadette Faye: for every n >= 3, K = Q or any imaginary quadratic field, and nonzero h in O_K, the proportion of degree-n binary forms of height at most X representing h tends to zero. The proof combines a sharp pointed-curve height bound and an elementary small-solution count for n >= 4, and Cayley's cubic covariants plus a Minkowski-lattice adaptation of Chan–Koymans cusp counting for n = 3. The Lean-verified limit is conditional exactly on the formalized statements of Alpöge's sharp Mordell height theorem and fixed-degree abc inequality; a separate symbolic script checks identities and finite local cases only.
+Let K be Q or any imaginary quadratic field of arbitrary class number h_K >= 1, d = [K:Q] in 1, 2, n >= 3, and h in O_K \ 0. We prove the exact class-group asymptotic lim_X -> infinity X^(-dn) N_h(X) = e_n^(-1) sum_d^n | h O_K kappa_n,K([d]) > 0 for the number of degree-n binary forms over O_K of height at most X representing h. This resolves both Conjecture 1.1 (the fixed-h 100% conjecture for integral Hasse principle failures) and Conjecture 9.2 of Bernadette Faye (arXiv:2612.07466v1), as well as Marques's limiting-constant question (arXiv:2509.09934, Remark 3.1), without any class-number restriction. The proof uses a single 2026 input—Alpöge's sharp pointed-curve height theorem (Alpoge.SharpMordellConjecture.statement)—which simultaneously yields a sharp pointed-line solution-height cap for all n >= 3 and a uniform cubic-Hessian cap |4 H_F(x_0, y_0)| << |disc(F)|^(2+epsilon) (eliminating any separate abc input), combined in degree 3 with Cayley's covariants and an O_K adaptation of Chan and Koymans's Mordell-quartic cusp estimate. The fixed-h density-zero limit N_h(X)/#F_n(X) -> 0 is verified in Lean using only standard axioms (zero custom axioms), conditional on a single explicit theorem hypothesis reproducing the LineHeightWith component of Alpoge.SharpMordellConjecture.statement; the exact asymptotic, sharper tail exponents, and Faye's local-solubility equivalence are established in prose.
 
 - **GitHub repository:** https://github.com/linh-math-proofs/faye-2612-07466-c4c6ed8d3
 - **Plain-Markdown proof:** [`PROOF.md`](https://github.com/linh-math-proofs/faye-2612-07466-c4c6ed8d3/blob/main/PROOF.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/faye-2612-07466-c4c6ed8d3/main/PROOF.md))
@@ -86,12 +152,28 @@ We prove the fixed-right-hand-side 100% conjecture of Bernadette Faye: for every
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/faye-2612-07466-c4c6ed8d3/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/faye-2612-07466-c4c6ed8d3/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/faye-2612-07466-c4c6ed8d3/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.25033790](https://doi.org/10.5281/zenodo.25033790)
+- **alphaXiv AI Track:** [2612.thue-equations-exact-asymptotics](https://www.alphaxiv.org/abs/2612.thue-equations-exact-asymptotics)
 
-### 3. A Six-Map Planar Self-Affine Set Without Box Dimension {#banaji-2612-11237-o2bbe42f2}
+### 7. Existential-Positive Sparsification of Partially Reflexive Monadically Dependent Graph Classes {#pilipczuk79-ep-sparsification-conj13}
+
+**Released:** 2026-12-17 · **Source problem:** [arXiv:2601.15890](https://arxiv.org/abs/2601.15890) · **Verification:** Lean-verified (machine-checked)
+
+We resolve affirmatively the Existential Positive Sparsification Conjecture of Mählmann and Siebertz (arXiv:2601.15890, Conjecture 1.6) and establish a five-way characterization for all classes of finite partially reflexive undirected graphs: a class C is semi-ladder-free, irreflexive-clique-free, and monadically dependent if and only if no existential-positive (∃^+) formula has the monadic non-equality-property on C, if and only if C is an ∃^+-transduction of a nowhere dense class of irreflexive (simple), reflexive, or partially reflexive graphs. In the forward direction, a single fixed non-copying, symmetric, equality-free, negation-free ∃^+-interpretation recovers C identically from a nowhere dense class of simple graphs and from its reflexive closure. As corollaries, we strengthen Mählmann and Siebertz's preservation theorem (Theorem 1.8) to include irreflexive-clique-freeness, and show that every co-matching-free monadically stable class of simple graphs is structurally nowhere dense, reducing the general Sparsification Conjecture (Ossona de Mendez, STACS 2021; Pilipczuk, arXiv:2501.04166, Conjecture 3) to first-order transducibility from co-matching-free monadically stable classes. Both forward sparsification and the converse refutation of the monadic non-equality-property are purely finite and self-contained, relying solely on finite hypergraph Ramsey's theorem, an equality-free 2-level positive CNF poset at a single realizability threshold, and a fixed 4-sort height-colored host graph.
+
+- **GitHub repository:** https://github.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13
+- **Plain-Markdown proof:** [`PROOF.md`](https://github.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13/blob/main/PROOF.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13/main/PROOF.md))
+- **Research note PDF:** [`RESEARCH_NOTE.pdf`](https://github.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13/blob/main/RESEARCH_NOTE.pdf)
+- **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13/blob/main/OVERVIEW.pdf)
+- **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13/blob/main/Solution.lean)
+- **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13/main/CITATION.cff))
+- **Zenodo Concept DOI:** [10.5281/zenodo.25321055](https://doi.org/10.5281/zenodo.25321055)
+- **alphaXiv AI Track:** [2612.existential-positive-graph-sparsification](https://www.alphaxiv.org/abs/2612.existential-positive-graph-sparsification)
+
+### 8. A Planar Self-Affine Set with Unequal Lower and Upper Box Dimensions {#banaji-2612-11237-o2bbe42f2}
 
 **Released:** 2026-12-12 · **Source problem:** [arXiv:2612.11237](https://arxiv.org/abs/2612.11237) · **Verification:** Lean-verified (machine-checked)
 
-We construct an explicit six-map dyadic iterated function system of invertible affine contractions in R^2 whose attractor F subset [0,2] x [0,1] satisfies lower_dim_B(F) <= 9/8 < 8/7 <= upper_dim_B(F). In particular, the box dimension of F does not exist, answering Open Question 1.4 of Amlan Banaji (arXiv:2612.11237) in the negative. Lifting the same six maps into R^3 by a rapid one-dimensional Cantor contraction yields a six-map strongly separated self-affine set with lower_dim_B <= 227/200 < 8/7 <= upper_dim_B, answering Banaji's Open Question 1.5 in the negative as well.
+We formalize in Lean a proof that there exists a planar self-affine set F subset R^2 whose lower and upper box dimensions are unequal (so its box dimension does not exist), answering Open Question 1.4 of Amlan Banaji (arXiv:2612.11237) in the negative. The Lean-verified construction instantiates a mixed-dominance upper-triangular planar iterated function system of invertible affine contractions at parameters (alpha = 4, M = 64) with a Liouville shift parameter, whose attractor satisfies lower_dim_B(F) <= 31/24 < 4/3 <= upper_dim_B(F). In addition, the companion research note (prose-only, not formalized in Lean) presents a streamlined six-map dyadic planar instantiation with lower_dim_B(F) <= 9/8 < 8/7 <= upper_dim_B(F) and lifts those six maps into R^3 by a rapid one-dimensional Cantor contraction to obtain a strongly separated self-affine set with lower_dim_B <= 227/200 < 8/7 <= upper_dim_B, answering Banaji's Open Question 1.5 in the negative.
 
 - **GitHub repository:** https://github.com/linh-math-proofs/banaji-2612-11237-o2bbe42f2
 - **Plain-Markdown proof:** [`PROOF.md`](https://github.com/linh-math-proofs/banaji-2612-11237-o2bbe42f2/blob/main/PROOF.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/banaji-2612-11237-o2bbe42f2/main/PROOF.md))
@@ -99,9 +181,10 @@ We construct an explicit six-map dyadic iterated function system of invertible a
 - **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/banaji-2612-11237-o2bbe42f2/blob/main/OVERVIEW.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/banaji-2612-11237-o2bbe42f2/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/banaji-2612-11237-o2bbe42f2/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/banaji-2612-11237-o2bbe42f2/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.25038194](https://doi.org/10.5281/zenodo.25038194)
+- **Zenodo Concept DOI:** [10.5281/zenodo.25033795](https://doi.org/10.5281/zenodo.25033795)
+- **alphaXiv AI Track:** [2612.six-map-planar-self-affine-box-dimension](https://www.alphaxiv.org/abs/2612.six-map-planar-self-affine-box-dimension)
 
-### 4. Normal Numbers and Strict Entropy Deficits Across Arbitrary Base Partitions {#becher-bugeaud-2612-09007-pabfbf296}
+### 9. Normal Numbers and Strict Entropy Deficits Across Arbitrary Base Partitions {#becher-bugeaud-2612-09007-pabfbf296}
 
 **Released:** 2026-12-11 · **Source problem:** [arXiv:2612.09007](https://arxiv.org/abs/2612.09007) · **Verification:** Lean-verified (machine-checked)
 
@@ -114,8 +197,10 @@ We resolve Problem 2 of Becher, Bugeaud, and Lew Deveali (arXiv:2612.09007) in f
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/becher-bugeaud-2612-09007-pabfbf296/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/becher-bugeaud-2612-09007-pabfbf296/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/becher-bugeaud-2612-09007-pabfbf296/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.25107335](https://doi.org/10.5281/zenodo.25107335)
+- **Hexagon Math:** [2612.03649](https://hexagonmath.org/2612.03649)
+- **alphaXiv AI Track:** [2612.normal-numbers-entropy-deficits-base-partitions](https://www.alphaxiv.org/abs/2612.normal-numbers-entropy-deficits-base-partitions)
 
-### 5. Free Groups Are Subgroup Rigid over Every Field {#jaikinzapirain-2403-09515-c0a1f2beb}
+### 10. Free Groups Are Subgroup Rigid over Every Field {#jaikinzapirain-2403-09515-c0a1f2beb}
 
 **Released:** 2026-12-12 · **Source problem:** [arXiv:2403.09515](https://arxiv.org/abs/2403.09515) · **Verification:** Lean-verified (machine-checked)
 
@@ -128,8 +213,9 @@ Jaikin-Zapirain proved that a free group F is D_F_2[F]-subgroup rigid and L²-su
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.25033778](https://doi.org/10.5281/zenodo.25033778)
+- **alphaXiv AI Track:** [2612.free-group-subgroup-rigidity-fields](https://www.alphaxiv.org/abs/2612.free-group-subgroup-rigidity-fields)
 
-### 6. Constant-Factor Extension-Complexity Savings in Cartesian Squares of Polytopes {#liu-2611-33631-i889fee1d}
+### 11. Constant-Factor Extension-Complexity Savings in Cartesian Squares of Polytopes {#liu-2611-33631-i889fee1d}
 
 **Released:** 2026-12-12 · **Source problem:** [arXiv:2611.33631](https://arxiv.org/abs/2611.33631) · **Verification:** Lean-verified (machine-checked)
 
@@ -141,9 +227,10 @@ We answer the open question in Section 7.3 of Minhao Liu's Unbounded savings in 
 - **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/liu-2611-33631-i889fee1d/blob/main/OVERVIEW.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/liu-2611-33631-i889fee1d/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/liu-2611-33631-i889fee1d/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/liu-2611-33631-i889fee1d/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.25040939](https://doi.org/10.5281/zenodo.25040939)
+- **Zenodo Concept DOI:** [10.5281/zenodo.25033799](https://doi.org/10.5281/zenodo.25033799)
+- **alphaXiv AI Track:** [2612.extension-complexity-cartesian-squares-polytopes](https://www.alphaxiv.org/abs/2612.extension-complexity-cartesian-squares-polytopes)
 
-### 7. Real-Rootedness of the Gessel–Zhuang Two-Sided Peak Slices {#gessel-zhuang-2306-15785-c3227920e}
+### 12. Real-Rootedness of the Gessel–Zhuang Two-Sided Peak Slices {#gessel-zhuang-2306-15785-c3227920e}
 
 **Released:** 2026-12-14 · **Source problem:** [arXiv:2306.15785](https://arxiv.org/abs/2306.15785) · **Verification:** Research note (human/computational proof)
 
@@ -155,8 +242,10 @@ Gessel and Zhuang conjectured that the distributions of the inverse peak number 
 - **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/gessel-zhuang-2306-15785-c3227920e/blob/main/OVERVIEW.pdf)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/gessel-zhuang-2306-15785-c3227920e/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/gessel-zhuang-2306-15785-c3227920e/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.25203430](https://doi.org/10.5281/zenodo.25203430)
+- **Hexagon Math:** [2612.03152](https://hexagonmath.org/2612.03152)
+- **alphaXiv AI Track:** [2612.gessel-zhuang-two-sided-peak-slices](https://www.alphaxiv.org/abs/2612.gessel-zhuang-two-sided-peak-slices)
 
-### 8. Hamiltonian Row Cycles in Almost Every Random Latin Square {#gill-mammoliti-2402-06205-cd0d7bfff}
+### 13. Hamiltonian Row Cycles in Almost Every Random Latin Square {#gill-mammoliti-2402-06205-cd0d7bfff}
 
 **Released:** 2026-12-12 · **Source problem:** [arXiv:2402.06205](https://arxiv.org/abs/2402.06205) · **Verification:** Research note (human/computational proof)
 
@@ -167,13 +256,14 @@ We prove Conjecture 3 of Gill, Mammoliti, and Wanless (Random Structures & Algor
 - **Research note PDF:** [`RESEARCH_NOTE.pdf`](https://github.com/linh-math-proofs/gill-mammoliti-2402-06205-cd0d7bfff/blob/main/RESEARCH_NOTE.pdf)
 - **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/gill-mammoliti-2402-06205-cd0d7bfff/blob/main/OVERVIEW.pdf)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/gill-mammoliti-2402-06205-cd0d7bfff/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/gill-mammoliti-2402-06205-cd0d7bfff/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.25039462](https://doi.org/10.5281/zenodo.25039462)
+- **Zenodo Concept DOI:** [10.5281/zenodo.25033786](https://doi.org/10.5281/zenodo.25033786)
+- **alphaXiv AI Track:** [2612.hamiltonian-row-cycles-random-latin-squares](https://www.alphaxiv.org/abs/2612.hamiltonian-row-cycles-random-latin-squares)
 
-### 9. A Polynomial Half-Integral Erdős–Pósa Theorem for Directed Odd Cycles {#kawarabayashi-kreutzer-2007-12257-q15d342fb}
+### 14. A Polynomial Half-Integral Erdős–Pósa Theorem for Directed Odd Cycles {#kawarabayashi-kreutzer-2007-12257-q15d342fb}
 
-**Released:** 2026-12-14 · **Source problem:** [arXiv:2007.12257](https://arxiv.org/abs/2007.12257) · **Verification:** Lean-verified (machine-checked)
+**Released:** 2026-12-16 · **Source problem:** [arXiv:2007.12257](https://arxiv.org/abs/2007.12257) · **Verification:** Lean-verified (machine-checked)
 
-We resolve Question 2 of Kawarabayashi, Kreutzer, Kwon, and Xie (J. Combin. Theory Ser. B 172 (2025), 115–145; arXiv:2007.12257) affirmatively: there exists an absolute constant C > 0 such that for every finite loopless directed graph G (antiparallel arcs allowed) and every positive integer k, either G contains a half-integral packing of k simple directed odd cycles with pairwise distinct vertex sets (every vertex of G belongs to at most two cycles), or G contains a directed odd cycle transversal of size at most C k^29 (log_2(k + 2))^14 for k >= 2 (and 0 for k = 1), hence at most O(k^30). The proof avoids the Directed Grid Theorem completely, combining a superadditive separation reduction, a well-linked depth-first-search spine, a collapsed ear-walkage congestion-2 strong bramble theorem, a bipartite odd-triple sieve, and a two-phase Menger and directional arc-pruning argument in the bipartite double cover G × K_2.
+We resolve Question 2 of Kawarabayashi, Kreutzer, Kwon, and Xie (J. Combin. Theory Ser. B 172 (2025), 115–145; arXiv:2007.12257) affirmatively. The Lean-checked theorem (KawarabayashiKreutzer2007.main_target) proves the existence of a uniform real polynomial f such that for every finite loopless directed graph G (antiparallel arcs allowed) and every positive integer k, either G contains an indexed half-integral packing of k simple directed odd cycles (every vertex of G belongs to at most two cycles), or G contains a directed odd cycle transversal of size at most f(k). The companion note (RESEARCH_NOTE.pdf) further proves a sharpened explicit bound of C k^29 (log_2(k + 2))^14 for k >= 2 (and 0 for k = 1), hence O(k^30), with pairwise distinct vertex sets among the k packed cycles; those sharper quantitative and distinct-vertex-set claims are proved in the companion note and are not mechanized in Lean. Both proofs avoid the Directed Grid Theorem completely, combining a superadditive separation reduction, a well-linked path spine, a congestion-2 strong bramble construction (sharpened via collapsed ear-walkages in the companion note), a bipartite odd-triple sieve, and a two-phase Menger and directional arc-pruning argument in the bipartite double cover G × K_2.
 
 - **GitHub repository:** https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb
 - **Plain-Markdown proof:** [`PROOF.md`](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/main/PROOF.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/main/PROOF.md))
@@ -181,9 +271,11 @@ We resolve Question 2 of Kawarabayashi, Kreutzer, Kwon, and Xie (J. Combin. Theo
 - **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/main/OVERVIEW.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.25043301](https://doi.org/10.5281/zenodo.25043301)
+- **Zenodo Concept DOI:** [10.5281/zenodo.25033788](https://doi.org/10.5281/zenodo.25033788)
+- **Hexagon Math:** [2612.02720](https://hexagonmath.org/2612.02720)
+- **alphaXiv AI Track:** [2612.kawarabayashi-kreutzer-2007-12257-q15d342fb](https://www.alphaxiv.org/abs/2612.kawarabayashi-kreutzer-2007-12257-q15d342fb)
 
-### 10. Counterexamples to a Conjecture on the Derived Series of One-Relator Groups {#linton-nybergbrodda-2501-18306-c273}
+### 15. Counterexamples to a Conjecture on the Derived Series of One-Relator Groups {#linton-nybergbrodda-2501-18306-c273}
 
 **Released:** 2026-12-11 · **Source problem:** [arXiv:2501.18306](https://arxiv.org/abs/2501.18306) · **Verification:** Lean-verified (machine-checked)
 
@@ -198,7 +290,7 @@ We refute Conjecture 2.7.3 of Linton and Nyberg-Brodda (originally Conjecture 4.
 - **Zenodo Concept DOI:** [10.5281/zenodo.24968895](https://doi.org/10.5281/zenodo.24968895)
 - **Hexagon Math:** [2612.01034](https://hexagonmath.org/2612.01034)
 
-### 11. The Alternating Shuffle Group Classification {#xia-zhang-2304-01037-ce22fa12e}
+### 16. The Alternating Shuffle Group Classification {#xia-zhang-2304-01037-ce22fa12e}
 
 **Released:** 2026-12-14 · **Source problem:** [arXiv:2304.01037](https://arxiv.org/abs/2304.01037) · **Verification:** Lean-verified (machine-checked)
 
@@ -210,9 +302,10 @@ We prove Conjecture 5.2 of Xia, Zhang, Zhang, and Zhu for all k >= 3 and n >= 1.
 - **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/xia-zhang-2304-01037-ce22fa12e/blob/main/OVERVIEW.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/xia-zhang-2304-01037-ce22fa12e/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/xia-zhang-2304-01037-ce22fa12e/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/xia-zhang-2304-01037-ce22fa12e/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.25041690](https://doi.org/10.5281/zenodo.25041690)
+- **Zenodo Concept DOI:** [10.5281/zenodo.25033784](https://doi.org/10.5281/zenodo.25033784)
+- **alphaXiv AI Track:** [2612.alternating-shuffle-group-classification](https://www.alphaxiv.org/abs/2612.alternating-shuffle-group-classification)
 
-### 12. A Counterexample to the Secant-Transfer Propositions of Casarotti and Postinghel {#casarotti-postinghel-2301-05276-transfer}
+### 17. A Counterexample to the Secant-Transfer Propositions of Casarotti and Postinghel {#casarotti-postinghel-2301-05276-transfer}
 
 **Released:** 2026-12-14 · **Source problem:** [arXiv:2301.05276](https://arxiv.org/abs/2301.05276) · **Verification:** Lean-verified (machine-checked)
 
@@ -225,8 +318,9 @@ Casarotti and Postinghel (Proc. London Math. Soc. 2024; arXiv:2301.05276) deduce
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/casarotti-postinghel-2301-05276-transfer/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/casarotti-postinghel-2301-05276-transfer/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/casarotti-postinghel-2301-05276-transfer/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.25203967](https://doi.org/10.5281/zenodo.25203967)
+- **alphaXiv AI Track:** [2612.secant-transfer-counterexample](https://www.alphaxiv.org/abs/2612.secant-transfer-counterexample)
 
-### 13. Unique rainbow facets in cyclic-polytope triangulations of the simplex {#kaiser-stehlik-skrekovski-2301-03420-c52}
+### 18. Unique rainbow facets in cyclic-polytope triangulations of the simplex {#kaiser-stehlik-skrekovski-2301-03420-c52}
 
 **Released:** 2026-12-12 · **Source problem:** [arXiv:2301.03420](https://arxiv.org/abs/2301.03420) · **Verification:** Lean-verified (machine-checked)
 
@@ -240,7 +334,7 @@ Kaiser, Stehlík and Škrekovski asked (Problem 1.2 of Criticality in Sperner's 
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/kaiser-stehlik-skrekovski-2301-03420-c52/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/kaiser-stehlik-skrekovski-2301-03420-c52/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.24962947](https://doi.org/10.5281/zenodo.24962947)
 
-### 14. Linear extremal average degree for hypercube subdivisions {#kim-liu-2401-15403-pfdba8942}
+### 19. Linear extremal average degree for hypercube subdivisions {#kim-liu-2401-15403-pfdba8942}
 
 **Released:** 2026-12-14 · **Source problem:** [arXiv:2401.15403](https://arxiv.org/abs/2401.15403) · **Verification:** Lean-verified (machine-checked)
 
@@ -253,8 +347,9 @@ We answer Problem D of Kim, Liu, Tang, Wang, Yang, and Yang (J. Combin. Theory S
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/kim-liu-2401-15403-pfdba8942/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/kim-liu-2401-15403-pfdba8942/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/kim-liu-2401-15403-pfdba8942/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.25031498](https://doi.org/10.5281/zenodo.25031498)
+- **alphaXiv AI Track:** [2612.hypercube-subdivision-extremal-degree](https://www.alphaxiv.org/abs/2612.hypercube-subdivision-extremal-degree)
 
-### 15. Every direction graph is a CI-graph with respect to T ⋊ Z {#muzychuk-ponomarenko-yip-2612-04430-sec1}
+### 20. Every direction graph is a CI-graph with respect to T ⋊ Z {#muzychuk-ponomarenko-yip-2612-04430-sec1}
 
 **Released:** 2026-12-14 · **Source problem:** [arXiv:2612.04430](https://arxiv.org/abs/2612.04430) · **Verification:** Lean-verified (machine-checked)
 
@@ -265,9 +360,22 @@ Muzychuk, Ponomarenko, and Yip (arXiv:2612.04430) established that when q → �
 - **Research note PDF:** [`NOTE.pdf`](https://github.com/linh-math-proofs/muzychuk-ponomarenko-yip-2612-04430-sec1/blob/main/NOTE.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/muzychuk-ponomarenko-yip-2612-04430-sec1/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/muzychuk-ponomarenko-yip-2612-04430-sec1/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/muzychuk-ponomarenko-yip-2612-04430-sec1/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.24963032](https://doi.org/10.5281/zenodo.24963032)
+- **Zenodo Concept DOI:** [10.5281/zenodo.24963031](https://doi.org/10.5281/zenodo.24963031)
 
-### 16. A Counterexample to Kazhdan–Lusztig Minimality for Positive Bases in S_10 {#pylyavskyy-2612-09181-c4178745c}
+### 21. Only finitely many codimension-four arithmetic obstructions in the Boij–Söderberg cone {#boocher-huang-wolf-2512-24320-q7}
+
+**Released:** 2026-12-11 · **Source problem:** [arXiv:2512.24320](https://arxiv.org/abs/2512.24320) · **Verification:** Research note (human/computational proof)
+
+Boocher, Huang, and Wolf (arXiv:2512.24320v1) showed that in codimension c = 3 there are infinitely many non-degenerate degree sequences D = (0, d_1, , d_c) whose primitive Herzog–Kühl pure Betti vector B(D) violates the Buchsbaum–Eisenbud–Horrocks rank bound B_i(D) ≥ ci (Main Conjecture (1)), and asked in Question 7 whether the same infinitude holds for every codimension c ≥ 4. We answer this question in the negative at c = 4: there are only finitely many non-degenerate codimension-4 degree sequences violating Main Conjecture (1). Every such violator lies on one of three cubic surfaces S_r (for indices i ∈ \1, 3\) or nine quartic K3 surfaces S_t (for index i = 2) with bounded-denominator Herzog–Kühl ratios. For all twelve surfaces we construct explicit -rational strict normal crossings log resolutions by elementary point blow-ups carrying global logarithmic 2-forms with algebraically independent ratios, so Lang–Vojta finiteness for surfaces of log general type restricts all but finitely many violators to finitely many algebraic curves. Using Siegel's theorem, explicit hyperelliptic genus computations, and an elementary Klein-4 tacnode argument on the unique critical surface S_1/2, we prove that no algebraic curve carries infinitely many violators. All algebraic, blow-up, and singularity calculations are accompanied by a standalone exact-arithmetic SymPy verification script.
+
+- **GitHub repository:** https://github.com/linh-math-proofs/boocher-huang-wolf-2512-24320-q7
+- **Repository overview:** [`README.md`](https://github.com/linh-math-proofs/boocher-huang-wolf-2512-24320-q7/blob/main/README.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/boocher-huang-wolf-2512-24320-q7/main/README.md))
+- **Research note PDF:** [`NOTE.pdf`](https://github.com/linh-math-proofs/boocher-huang-wolf-2512-24320-q7/blob/main/NOTE.pdf)
+- **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/boocher-huang-wolf-2512-24320-q7/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/boocher-huang-wolf-2512-24320-q7/main/CITATION.cff))
+- **Zenodo Concept DOI:** [10.5281/zenodo.24976104](https://doi.org/10.5281/zenodo.24976104)
+- **alphaXiv AI Track:** [2612.codimension-four-arithmetic-obstructions](https://www.alphaxiv.org/abs/2612.codimension-four-arithmetic-obstructions)
+
+### 22. A Counterexample to Kazhdan–Lusztig Minimality for Positive Bases in S_10 {#pylyavskyy-2612-09181-c4178745c}
 
 **Released:** 2026-12-11 · **Source problem:** [arXiv:2612.09181](https://arxiv.org/abs/2612.09181) · **Verification:** Research note (human/computational proof)
 
@@ -278,9 +386,10 @@ Conjecture 6.2 (Minimality of the KL basis) of Pavlo Pylyavskyy (arXiv:2612.0918
 - **Research note PDF:** [`RESEARCH_NOTE.pdf`](https://github.com/linh-math-proofs/pylyavskyy-2612-09181-c4178745c/blob/main/RESEARCH_NOTE.pdf)
 - **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/pylyavskyy-2612-09181-c4178745c/blob/main/OVERVIEW.pdf)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/pylyavskyy-2612-09181-c4178745c/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/pylyavskyy-2612-09181-c4178745c/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.25033802](https://doi.org/10.5281/zenodo.25033802)
+- **Zenodo Concept DOI:** [10.5281/zenodo.25033801](https://doi.org/10.5281/zenodo.25033801)
+- **alphaXiv AI Track:** [2612.kazhdan-lusztig-positive-bases-counterexample](https://www.alphaxiv.org/abs/2612.kazhdan-lusztig-positive-bases-counterexample)
 
-### 17. Independent transversal blowups below the odd Haxell–Szabó threshold {#tang-zhao-2504-03950-c63}
+### 23. Independent transversal blowups below the odd Haxell–Szabó threshold {#tang-zhao-2504-03950-c63}
 
 **Released:** 2026-12-11 · **Source problem:** [arXiv:2504.03950](https://arxiv.org/abs/2504.03950) · **Verification:** Research note (human/computational proof)
 
@@ -293,7 +402,7 @@ We prove Conjecture 6.3 of Tang and Zhao (Forum of Mathematics, Sigma 14 (2026),
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/tang-zhao-2504-03950-c63/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/tang-zhao-2504-03950-c63/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.24963028](https://doi.org/10.5281/zenodo.24963028)
 
-### 18. Minimum Support of Low-Degree Boolean Functions on Grassmann Graphs {#filmus-ihringer-2612-11396-ia8ac0632}
+### 24. Minimum Support of Low-Degree Boolean Functions on Grassmann Graphs {#filmus-ihringer-2612-11396-ia8ac0632}
 
 **Released:** 2026-12-11 · **Source problem:** [arXiv:2612.11396](https://arxiv.org/abs/2612.11396) · **Verification:** Lean-verified (machine-checked)
 
@@ -306,8 +415,9 @@ We prove a conjecture of Yuval Filmus and Ferdinand Ihringer (arXiv:2612.11396, 
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/filmus-ihringer-2612-11396-ia8ac0632/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/filmus-ihringer-2612-11396-ia8ac0632/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/filmus-ihringer-2612-11396-ia8ac0632/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.25106897](https://doi.org/10.5281/zenodo.25106897)
+- **alphaXiv AI Track:** [2612.low-degree-boolean-grassmann-support](https://www.alphaxiv.org/abs/2612.low-degree-boolean-grassmann-support)
 
-### 19. Disproof of Conjecture 3 of Okrasa and Rzążewski via Fiber-Pinned Direct Products {#okrasa-rzazewski-product-cores}
+### 25. Disproof of Conjecture 3 of Okrasa and Rzążewski via Fiber-Pinned Direct Products {#okrasa-rzazewski-product-cores}
 
 **Released:** 2026-12-14 · **Source problem:** [arXiv:1906.08371](https://arxiv.org/abs/1906.08371) · **Verification:** Lean-verified (machine-checked)
 
@@ -321,7 +431,7 @@ We disprove Conjecture 3 of Okrasa and Rzążewski (SIAM J. Comput., 2021; arXiv
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/okrasa-rzazewski-product-cores/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.24878134](https://doi.org/10.5281/zenodo.24878134)
 
-### 20. Non-diagonalizability of Razafimahatratra's Cayley digraphs on PSL₂(q) × PSL₂(q) {#razafimahatratra-2612-10138-c64ac47de}
+### 26. Non-diagonalizability of Razafimahatratra's Cayley digraphs on PSL₂(q) × PSL₂(q) {#razafimahatratra-2612-10138-c64ac47de}
 
 **Released:** 2026-12-11 · **Source problem:** [arXiv:2612.10138](https://arxiv.org/abs/2612.10138) · **Verification:** Lean-verified (machine-checked)
 
@@ -334,8 +444,9 @@ We prove Conjecture 4.1 and answer Question 4.2 of Razafimahatratra (arXiv:2612.
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/razafimahatratra-2612-10138-c64ac47de/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/razafimahatratra-2612-10138-c64ac47de/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/razafimahatratra-2612-10138-c64ac47de/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.25031502](https://doi.org/10.5281/zenodo.25031502)
+- **alphaXiv AI Track:** [2612.psl-cayley-digraphs-nondiagonalizability](https://www.alphaxiv.org/abs/2612.psl-cayley-digraphs-nondiagonalizability)
 
-### 21. A gap between EPPA and Aut-coherent EPPA numbers of graphs {#bradleywilliams-cameron-hubicka-konecny-2311-07995-q420}
+### 27. A gap between EPPA and Aut-coherent EPPA numbers of graphs {#bradleywilliams-cameron-hubicka-konecny-2311-07995-q420}
 
 **Released:** 2026-12-11 · **Source problem:** [arXiv:2311.07995](https://arxiv.org/abs/2311.07995) · **Verification:** Research note (human/computational proof)
 
@@ -345,13 +456,13 @@ We give a positive answer to Question 4.20 of Bradley-Williams, Cameron, Hubičk
 - **Repository overview:** [`README.md`](https://github.com/linh-math-proofs/bradleywilliams-cameron-hubicka-konecny-2311-07995-q420/blob/main/README.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/bradleywilliams-cameron-hubicka-konecny-2311-07995-q420/main/README.md))
 - **Research note PDF:** [`NOTE.pdf`](https://github.com/linh-math-proofs/bradleywilliams-cameron-hubicka-konecny-2311-07995-q420/blob/main/NOTE.pdf)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/bradleywilliams-cameron-hubicka-konecny-2311-07995-q420/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/bradleywilliams-cameron-hubicka-konecny-2311-07995-q420/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.24976099](https://doi.org/10.5281/zenodo.24976099)
+- **Zenodo Concept DOI:** [10.5281/zenodo.24976098](https://doi.org/10.5281/zenodo.24976098)
 
-### 22. Disproof of a Conjecture of Campbell, Geelen, and Kroeker on Average Line-Length and Plane-Size in Matroids {#campbell-geelen-kroeker-2310-02826-c26}
+### 28. Disproof of a Conjecture of Campbell, Geelen, and Kroeker on Average Line-Length and Plane-Size in Matroids {#campbell-geelen-kroeker-2310-02826-c26}
 
 **Released:** 2026-12-11 · **Source problem:** [arXiv:2310.02826](https://arxiv.org/abs/2310.02826) · **Verification:** Lean-verified (machine-checked)
 
-We disprove Conjecture 2.6 of Campbell, Geelen, and Kroeker (Combinatorica 45 (2025), Art. 53; arXiv:2310.02826), which asked whether bounded average line-length forces bounded average plane-size in simple matroids of rank at least 6, and determine the exact structural boundary across rank, line-length threshold alpha_2 >= 2, flat rank k, Tutte connectivity, and finite-field representability. First, a general direct-sum dilution principle applied to PG(r - k, q) ⊕ U_k-1, n refutes the conjecture for every alpha_2 > 2 and every rank r >= 6 via finite-field-representable matroids, and refutes its higher-dimensional analogue for every flat rank k >= 3 and rank r >= 2k - 1. Second, truncated free extensions of rank-4 paving matroids built from Witt's Miquelian spherical 3-designs S(3, q + 1, q^3 + 1) refute the conjecture at the exact double boundary alpha_2 = 2 (every line has length 2, hence in every restriction) and Tutte 4-connectivity in every rank r >= 6; this connectivity bound is sharp because every 5-connected matroid of rank at least 6 has every plane of size 3. Third, adjoining points of F_q^m \ F_q along a single F_q-line of PG(r - 1, q) inside PG(r - 1, q^m) yields 3-connected finite-field-representable counterexamples in every rank r >= 4 and every flat rank 3 <= k <= r - 1, attaining the maximum Tutte connectivity compatible with a line of length at least 3.
+This Lean formalization disproves Conjecture 2.6 of Campbell, Geelen, and Kroeker (Combinatorica 45 (2025), Art. 53; arXiv:2310.02826), which asked whether bounded average line-length forces bounded average plane-size in simple matroids of rank at least 6. Extending Ben Lund's rank-5 projective-geometry direct-sum construction PG(2, p) ⊕ U_{2, n} reported in that paper, the mechanically checked Lean proof constructs rank-6 simple matroid witnesses PG(3, p) ⊕ U_{2, m} (for primes p) with average line-length at most 3 and average plane-size at least p + 2, establishing ¬ Conjecture2_6 using only standard Lean axioms. The companion research note (RESEARCH_NOTE.pdf) proves broader analytical results in prose: (1) a general direct-sum dilution principle on PG(r - k, q) ⊕ U_{k-1, n} refuting the conjecture for every line-length threshold alpha_2 > 2 and every rank r >= 6 via finite-field-representable matroids, as well as its higher-dimensional analogue for every flat rank k >= 3 and rank r >= 2k - 1; (2) truncated free extensions of rank-4 paving matroids from Witt's Miquelian spherical 3-designs S(3, q + 1, q^3 + 1) refuting the conjecture at alpha_2 = 2 (every line has length 2, hence in every restriction) with Tutte 4-connectivity in every rank r >= 6, which is sharp because every 5-connected matroid of rank at least 6 has every plane of size 3; and (3) adjoining points of F_{q^m} \ F_q along a single F_q-line of PG(r - 1, q) inside PG(r - 1, q^m) to yield 3-connected finite-field-representable counterexamples for every alpha_2 > 2, rank r >= 4, and flat rank 3 <= k <= r - 1, attaining the maximum Tutte connectivity compatible with a line of length at least 3. Thus the companion note settles finite-field-representable refutations for every threshold alpha_2 > 2, while leaving the finite-field-representable case at alpha_2 = 2 undetermined.
 
 - **GitHub repository:** https://github.com/linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26
 - **Plain-Markdown proof:** [`PROOF.md`](https://github.com/linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26/blob/main/PROOF.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26/main/PROOF.md))
@@ -359,9 +470,10 @@ We disprove Conjecture 2.6 of Campbell, Geelen, and Kroeker (Combinatorica 45 (2
 - **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26/blob/main/OVERVIEW.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.25037455](https://doi.org/10.5281/zenodo.25037455)
+- **Zenodo Concept DOI:** [10.5281/zenodo.25033797](https://doi.org/10.5281/zenodo.25033797)
+- **alphaXiv AI Track:** [2612.matroid-average-line-length-plane-size](https://www.alphaxiv.org/abs/2612.matroid-average-line-length-plane-size)
 
-### 23. Strongly rainbow-connected tournament systems without a transversal Hamilton cycle {#chakraborti-kim-lee-seo-strongly-rainbow-connected}
+### 29. Strongly rainbow-connected tournament systems without a transversal Hamilton cycle {#chakraborti-kim-lee-seo-strongly-rainbow-connected}
 
 **Released:** 2026-12-14 · **Source problem:** [arXiv:2307.00912](https://arxiv.org/abs/2307.00912) · **Verification:** Lean-verified (machine-checked)
 
@@ -372,9 +484,10 @@ In Section 5 of Hamilton transversals in tournaments (Combinatorica 44(6), 2024;
 - **Research note PDF:** [`NOTE.pdf`](https://github.com/linh-math-proofs/chakraborti-kim-lee-seo-strongly-rainbow-connected/blob/main/NOTE.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/chakraborti-kim-lee-seo-strongly-rainbow-connected/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/chakraborti-kim-lee-seo-strongly-rainbow-connected/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/chakraborti-kim-lee-seo-strongly-rainbow-connected/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.24962958](https://doi.org/10.5281/zenodo.24962958)
+- **Zenodo Concept DOI:** [10.5281/zenodo.24962957](https://doi.org/10.5281/zenodo.24962957)
+- **alphaXiv AI Track:** [2612.rainbow-connected-tournaments-hamilton-cycle](https://www.alphaxiv.org/abs/2612.rainbow-connected-tournaments-hamilton-cycle)
 
-### 24. Weak Density-Lifting Invariance, Mesoscopic Blocks, and Uncountable Statistically Characterized Subgroups {#das-ghosh-aziz-2501-13626-q326}
+### 30. Weak Density-Lifting Invariance, Mesoscopic Blocks, and Uncountable Statistically Characterized Subgroups {#das-ghosh-aziz-2501-13626-q326}
 
 **Released:** 2026-12-12 · **Source problem:** [arXiv:2501.13626](https://arxiv.org/abs/2501.13626) · **Verification:** Lean-verified (machine-checked)
 
@@ -388,14 +501,14 @@ Das, Ghosh, and Aziz (J. Lond. Math. Soc. 112(6), 2025, e70365; arXiv:2501.13626
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/das-ghosh-aziz-2501-13626-q326/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/das-ghosh-aziz-2501-13626-q326/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.24985490](https://doi.org/10.5281/zenodo.24985490)
 
-### 25. A Minimal Subshift of Finite Type on a Non-Finitely Generated Group {#doucha-melleray-tsankov-2507-05474-q718i}
+### 31. A Minimal Subshift of Finite Type on a Non-Finitely Generated Group {#doucha-melleray-tsankov-2507-05474-q718i}
 
-**Released:** 2026-12-11 · **Source problem:** [arXiv:2507.05474](https://arxiv.org/abs/2507.05474) · **Verification:** Lean-verified (machine-checked)
+**Released:** 2026-12-17 · **Source problem:** [arXiv:2507.05474](https://arxiv.org/abs/2507.05474) · **Verification:** Lean-verified (machine-checked)
 
 We answer positively Question 7.18(i) of Doucha, Melleray, and Tsankov (arXiv:2507.05474v2) and Question 1 of Salo (arXiv:2507.06599) by constructing a countable non-finitely generated group G admitting a non-trivial minimal subshift of finite type X ⊆ 0, 1^G over the discrete binary alphabet. Bypassing simulation theory, we first realize the natural Cantor action of Richard Thompson's group V directly as a binary V-SFT X_V using the finite generation of Stab_V([0]) ≅ V × V and three local Boolean-homomorphism rules. We then construct a countable non-finitely generated ping-pong subgroup D ≤ V with a wandering cylinder U_0 and a finitely generated D-shift-invariant subgroup K ≤ V^D containing ⨁_d ∈ D V_d via a single-coordinate commutator impulse and simplicity of V. Splitting off V_1_D yields a finitely generated kernel N_1 = ker(ev_1_D : K ↠ V), so pulling X_V back to K and co-inducing to G = K ⋊ D produces a non-trivial binary G-SFT X ≅ Ω^D on which even the K-subaction is minimal. The main result is formally verified in Lean using only standard axioms.
 
 - **GitHub repository:** https://github.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i
-- **Repository overview:** [`README.md`](https://github.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i/blob/main/README.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i/main/README.md))
+- **Plain-Markdown proof:** [`PROOF.md`](https://github.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i/blob/main/PROOF.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i/main/PROOF.md))
 - **Research note PDF:** [`RESEARCH_NOTE.pdf`](https://github.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i/blob/main/RESEARCH_NOTE.pdf)
 - **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i/blob/main/OVERVIEW.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i/blob/main/Solution.lean)
@@ -404,7 +517,7 @@ We answer positively Question 7.18(i) of Doucha, Melleray, and Tsankov (arXiv:25
 - **Palomar Registry:** [PALOMAR-2026-12-13-000022](https://palomar-registry.org/entry?id=PALOMAR-2026-12-13-000022&version=1)
 - **Hexagon Math:** [2612.01173](https://hexagonmath.org/2612.01173)
 
-### 26. The d-degree Erdős–Ko–Rado conjecture fails at n = 2k + 1, d = k - 2 {#huang-zhang-2407-14091-c41}
+### 32. The d-degree Erdős–Ko–Rado conjecture fails at n = 2k + 1, d = k - 2 {#huang-zhang-2407-14091-c41}
 
 **Released:** 2026-12-14 · **Source problem:** [arXiv:2407.14091](https://arxiv.org/abs/2407.14091) · **Verification:** Lean-verified (machine-checked)
 
@@ -415,9 +528,10 @@ Huang and Zhang (J. Combin. Theory Ser. A 221 (2026), 106163; arXiv:2407.14091) 
 - **Research note PDF:** [`NOTE.pdf`](https://github.com/linh-math-proofs/huang-zhang-2407-14091-c41/blob/main/NOTE.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/huang-zhang-2407-14091-c41/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/huang-zhang-2407-14091-c41/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/huang-zhang-2407-14091-c41/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.24962960](https://doi.org/10.5281/zenodo.24962960)
+- **Zenodo Concept DOI:** [10.5281/zenodo.24962959](https://doi.org/10.5281/zenodo.24962959)
+- **alphaXiv AI Track:** [2612.d-degree-erdos-ko-rado-counterexample](https://www.alphaxiv.org/abs/2612.d-degree-erdos-ko-rado-counterexample)
 
-### 27. Exact -1, 0, +1 Linear Circuits for Partial Match Below the Fredman–Volper Exponent {#ye-2612-05835-q1228}
+### 33. Exact -1, 0, +1 Linear Circuits for Partial Match Below the Fredman–Volper Exponent {#ye-2612-05835-q1228}
 
 **Released:** 2026-12-14 · **Source problem:** [arXiv:2612.05835](https://arxiv.org/abs/2612.05835) · **Verification:** Lean-verified (machine-checked)
 
@@ -430,8 +544,9 @@ We construct depth-2 linear circuits with entries in -1, 0, +1 (and 0, 1 on the 
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/ye-2612-05835-q1228/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/ye-2612-05835-q1228/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/ye-2612-05835-q1228/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.24963014](https://doi.org/10.5281/zenodo.24963014)
+- **alphaXiv AI Track:** [2612.exact-linear-circuits-partial-match](https://www.alphaxiv.org/abs/2612.exact-linear-circuits-partial-match)
 
-### 28. Linear Separation Between the List Packing Number and the List Chromatic Number {#cambie-batenburg-davies-kang-2303-01246-p24}
+### 34. Linear Separation Between the List Packing Number and the List Chromatic Number {#cambie-batenburg-davies-kang-2303-01246-p24}
 
 **Released:** 2026-12-12 · **Source problem:** [arXiv:2303.01246](https://arxiv.org/abs/2303.01246) · **Verification:** Lean-verified (machine-checked)
 
@@ -444,8 +559,9 @@ We resolve Problem 24 of Cambie, Cames van Batenburg, Davies, and Kang (Combin. 
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/cambie-batenburg-davies-kang-2303-01246-p24/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/cambie-batenburg-davies-kang-2303-01246-p24/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/cambie-batenburg-davies-kang-2303-01246-p24/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.24918303](https://doi.org/10.5281/zenodo.24918303)
+- **alphaXiv AI Track:** [2612.list-packing-chromatic-number-separation](https://www.alphaxiv.org/abs/2612.list-packing-chromatic-number-separation)
 
-### 29. Tightness of Iterated Treewidth and Pathwidth for All Odd Widths w ≥ 3 {#illingworth-karol-liu-micek-mohar-norin-steiner-wood-2612-04784-s71}
+### 35. Tightness of Iterated Treewidth and Pathwidth for All Odd Widths w ≥ 3 {#illingworth-karol-liu-micek-mohar-norin-steiner-wood-2612-04784-s71}
 
 **Released:** 2026-12-11 · **Source problem:** [arXiv:2612.04784](https://arxiv.org/abs/2612.04784) · **Verification:** Lean-verified (machine-checked)
 
@@ -457,9 +573,9 @@ Illingworth, Karol, Liu, Micek, Mohar, Norin, Steiner, and Wood (arXiv:2612.0478
 - **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/illingworth-karol-liu-micek-mohar-norin-steiner-wood-2612-04784-s71/blob/main/OVERVIEW.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/illingworth-karol-liu-micek-mohar-norin-steiner-wood-2612-04784-s71/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/illingworth-karol-liu-micek-mohar-norin-steiner-wood-2612-04784-s71/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/illingworth-karol-liu-micek-mohar-norin-steiner-wood-2612-04784-s71/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.24918284](https://doi.org/10.5281/zenodo.24918284)
+- **Zenodo Concept DOI:** [10.5281/zenodo.24918283](https://doi.org/10.5281/zenodo.24918283)
 
-### 30. Linear shifts of vectorial bent functions cannot always reach the extremal value distribution of type (-) {#kolsch-polujan-extremal-linear-shifts}
+### 36. Linear shifts of vectorial bent functions cannot always reach the extremal value distribution of type (-) {#kolsch-polujan-extremal-linear-shifts}
 
 **Released:** 2026-12-08 · **Source problem:** [arXiv:2302.03121](https://arxiv.org/abs/2302.03121) · **Verification:** Lean-verified (machine-checked)
 
@@ -470,9 +586,9 @@ In Section 7 (item 5) of their paper Value Distributions of Perfect Nonlinear Fu
 - **Research note PDF:** [`NOTE.pdf`](https://github.com/linh-math-proofs/kolsch-polujan-extremal-linear-shifts/blob/main/NOTE.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/kolsch-polujan-extremal-linear-shifts/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/kolsch-polujan-extremal-linear-shifts/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/kolsch-polujan-extremal-linear-shifts/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.24963003](https://doi.org/10.5281/zenodo.24963003)
+- **Zenodo Concept DOI:** [10.5281/zenodo.24963002](https://doi.org/10.5281/zenodo.24963002)
 
-### 31. A Divergent-Series Counterexample to the Shrinking Pyjama Problem {#li-2611-26622-p51}
+### 37. A Divergent-Series Counterexample to the Shrinking Pyjama Problem {#li-2611-26622-p51}
 
 **Released:** 2026-12-14 · **Source problem:** [arXiv:2611.26622](https://arxiv.org/abs/2611.26622) · **Verification:** Lean-verified (machine-checked)
 
@@ -483,9 +599,9 @@ In Section 5 of Quasipolynomial pyjamas (arXiv:2611.26622), Sida Li asked (Probl
 - **Research note PDF:** [`NOTE.pdf`](https://github.com/linh-math-proofs/li-2611-26622-p51/blob/main/NOTE.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/li-2611-26622-p51/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/li-2611-26622-p51/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/li-2611-26622-p51/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.24963009](https://doi.org/10.5281/zenodo.24963009)
+- **Zenodo Concept DOI:** [10.5281/zenodo.24963008](https://doi.org/10.5281/zenodo.24963008)
 
-### 32. Chromatic Numbers of Diagonal Graphs Without Complete Mappings: Resolving the Dichotomy in Problem 8.3 of Bailey, Cameron, Praeger, and Schneider {#bailey-cameron-diagonal-graphs}
+### 38. Chromatic Numbers of Diagonal Graphs Without Complete Mappings: Resolving the Dichotomy in Problem 8.3 of Bailey, Cameron, Praeger, and Schneider {#bailey-cameron-diagonal-graphs}
 
 **Released:** 2026-12-14 · **Source problem:** [arXiv:2007.10726](https://arxiv.org/abs/2007.10726) · **Verification:** Lean-verified (machine-checked)
 
@@ -498,7 +614,7 @@ In their study of the geometry of diagonal groups (Trans. Amer. Math. Soc. 375 (
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/bailey-cameron-diagonal-graphs/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/bailey-cameron-diagonal-graphs/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.24638734](https://doi.org/10.5281/zenodo.24638734)
 
-### 33. Recurrent sets of generalised Langton's ants can be horizontal strips {#lutfalla-2505-05426-c1}
+### 39. Recurrent sets of generalised Langton's ants can be horizontal strips {#lutfalla-2505-05426-c1}
 
 **Released:** 2026-12-14 · **Source problem:** [arXiv:2505.05426](https://arxiv.org/abs/2505.05426) · **Verification:** Lean-verified (machine-checked)
 
@@ -509,24 +625,27 @@ Lutfalla has conjectured that for every non-trivial generalised Langton's ant w 
 - **Research note PDF:** [`NOTE.pdf`](https://github.com/linh-math-proofs/lutfalla-2505-05426-c1/blob/main/NOTE.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/lutfalla-2505-05426-c1/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/lutfalla-2505-05426-c1/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/lutfalla-2505-05426-c1/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.24962953](https://doi.org/10.5281/zenodo.24962953)
+- **Zenodo Concept DOI:** [10.5281/zenodo.24962952](https://doi.org/10.5281/zenodo.24962952)
+- **alphaXiv AI Track:** [2612.langton-ants-recurrent-horizontal-strips](https://www.alphaxiv.org/abs/2612.langton-ants-recurrent-horizontal-strips)
 
-### 34. Non-Bipartite Strongly Common Graphs Beyond Odd Cycles (Behague, Morrison, and Noel Question 8.2) {#behague-morrison-noel-strongly-common}
+### 40. Non-Bipartite Strongly Common Graphs Beyond Odd Cycles {#behague-morrison-noel-strongly-common}
 
-**Released:** 2026-12-11 · **Source problem:** [arXiv:2307.03788](https://arxiv.org/abs/2307.03788) · **Verification:** Lean-verified (machine-checked)
+**Released:** 2026-12-17 · **Source problem:** [arXiv:2307.03788](https://arxiv.org/abs/2307.03788) · **Verification:** Lean-verified (machine-checked)
 
-Complete, sorry-free Lean 4 / Mathlib formalization resolving Question 8.2 of Behague, Morrison, and Noel ("Off-Diagonal Commonality of Graphs via Entropy", SIAM J. Discrete Math. 38(3), 2024, 2335–2360; arXiv:2307.03788) affirmatively: the disjoint union C_4 ⊔ C_9 (and more generally C_4 ⊔ C_m for odd m >= 9) is a non-bipartite graph with no isolated vertices, not isomorphic to an odd cycle, that is strongly common over uniform step graphons.
+Behague, Morrison, and Noel (SIAM J. Discrete Math. 38(3), 2024, Question 8.2) asked whether there exists a non-bipartite strongly common graph not isomorphic to an odd cycle. We answer this question affirmatively by characterizing all strongly common disjoint unions of an even cycle and an odd cycle: for every integer k >= 2 and every odd integer m >= 3, the graph C_2k ⊔ C_m is strongly common if and only if 2k < m. Together with Sidorenko's inequality for even cycles and Versteegen's odd-girth theorem, this classifies all strongly common disjoint unions of two cycles, yielding C_4 ⊔ C_5 as the minimal two-cycle witness beyond single odd cycles. We also record a short spectral-interpolation proof of the Kim-Lee odd-cycle inequality used in the argument.
 
 - **GitHub repository:** https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common
-- **Repository overview:** [`README.md`](https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common/blob/main/README.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/behague-morrison-noel-strongly-common/main/README.md))
-- **Research note PDF:** [`NOTE.pdf`](https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common/blob/main/NOTE.pdf)
+- **Plain-Markdown proof:** [`PROOF.md`](https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common/blob/main/PROOF.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/behague-morrison-noel-strongly-common/main/PROOF.md))
+- **Research note PDF:** [`RESEARCH_NOTE.pdf`](https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common/blob/main/RESEARCH_NOTE.pdf)
+- **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common/blob/main/OVERVIEW.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/behague-morrison-noel-strongly-common/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.24878076](https://doi.org/10.5281/zenodo.24878076)
+- **Zenodo Concept DOI:** [10.5281/zenodo.24813720](https://doi.org/10.5281/zenodo.24813720)
 - **Palomar Registry:** [PALOMAR-2026-12-05-000002](https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000002&version=1)
 - **Hexagon Math:** [2612.00408](https://hexagonmath.org/2612.00408)
+- **alphaXiv AI Track:** [2612.strongly-common-graphs-odd-cycles](https://www.alphaxiv.org/abs/2612.strongly-common-graphs-odd-cycles)
 
-### 35. Uniqueness of the Odd-Cycle Obstruction for Higher Secant Complexes {#choe-jung-2502-20987-q71}
+### 41. Uniqueness of the Odd-Cycle Obstruction for Higher Secant Complexes {#choe-jung-2502-20987-q71}
 
 **Released:** 2026-12-12 · **Source problem:** [arXiv:2502.20987](https://arxiv.org/abs/2502.20987) · **Verification:** Lean-verified (machine-checked)
 
@@ -538,10 +657,11 @@ Question 7.1 of Choe and Jung (A Fröberg type theorem for higher secant complex
 - **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/choe-jung-2502-20987-q71/blob/main/OVERVIEW.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/choe-jung-2502-20987-q71/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/choe-jung-2502-20987-q71/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/choe-jung-2502-20987-q71/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.24877992](https://doi.org/10.5281/zenodo.24877992)
+- **Zenodo Concept DOI:** [10.5281/zenodo.24877991](https://doi.org/10.5281/zenodo.24877991)
 - **Hexagon Math:** [2612.00738](https://hexagonmath.org/2612.00738)
+- **alphaXiv AI Track:** [2612.odd-cycle-obstruction-higher-secant-complexes](https://www.alphaxiv.org/abs/2612.odd-cycle-obstruction-higher-secant-complexes)
 
-### 36. A Counterexample to a Conjecture of Kim and Lew on Bounded-Independence Complexes {#kim-lew-1912-12605-c81}
+### 42. A Counterexample to a Conjecture of Kim and Lew on Bounded-Independence Complexes {#kim-lew-1912-12605-c81}
 
 **Released:** 2026-12-14 · **Source problem:** [arXiv:1912.12605](https://arxiv.org/abs/1912.12605) · **Verification:** Lean-verified (machine-checked)
 
@@ -553,9 +673,9 @@ Let G = (V, E) be a graph, n >= 1 an integer, and I_n(G) the simplicial complex 
 - **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/kim-lew-1912-12605-c81/blob/main/OVERVIEW.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/kim-lew-1912-12605-c81/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/kim-lew-1912-12605-c81/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/kim-lew-1912-12605-c81/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.24918282](https://doi.org/10.5281/zenodo.24918282)
+- **Zenodo Concept DOI:** [10.5281/zenodo.24918281](https://doi.org/10.5281/zenodo.24918281)
 
-### 37. Disconnected Extended Justified Representation Committees on Interval Domains {#dong-frank-peters-suksompong-2504-15157-oq55}
+### 43. Disconnected Extended Justified Representation Committees on Interval Domains {#dong-frank-peters-suksompong-2504-15157-oq55}
 
 **Released:** 2026-12-14 · **Source problem:** [arXiv:2504.15157](https://arxiv.org/abs/2504.15157) · **Verification:** Lean-verified (machine-checked)
 
@@ -569,7 +689,7 @@ Dong, Frank, Peters, and Suksompong (AAAI 2026, Open Question 5.5) asked whether
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/dong-frank-peters-suksompong-2504-15157-oq55/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/dong-frank-peters-suksompong-2504-15157-oq55/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.24963006](https://doi.org/10.5281/zenodo.24963006)
 
-### 38. Extremal Uniform (ℓ₁, ℓ₂)-Intersecting Families Have ℓ₁ = ℓ₂ Unless n = 5 {#marmor-path-intersecting-families}
+### 44. Extremal Uniform (ℓ₁, ℓ₂)-Intersecting Families Have ℓ₁ = ℓ₂ Unless n = 5 {#marmor-path-intersecting-families}
 
 **Released:** 2026-12-14 · **Source problem:** [arXiv:2210.11858](https://arxiv.org/abs/2210.11858) · **Verification:** Lean-verified (machine-checked)
 
@@ -582,8 +702,9 @@ Marmor proved that a k-uniform family (A₁, …, Aₘ) of distinct subsets of a
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/marmor-path-intersecting-families/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/marmor-path-intersecting-families/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/marmor-path-intersecting-families/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.24878120](https://doi.org/10.5281/zenodo.24878120)
+- **alphaXiv AI Track:** [2612.extremal-intersecting-families](https://www.alphaxiv.org/abs/2612.extremal-intersecting-families)
 
-### 39. The Asymmetric Lift for Chromatic Memory of ω-Regular Objectives {#casares-ohlmann-parity-games}
+### 45. The Asymmetric Lift for Chromatic Memory of ω-Regular Objectives {#casares-ohlmann-parity-games}
 
 **Released:** 2026-11-28 · **Source problem:** [arXiv:2502.05840](https://arxiv.org/abs/2502.05840) · **Verification:** Lean-verified (machine-checked)
 
@@ -596,7 +717,7 @@ Let W subset Σ^ω be an ω-regular objective over a finite alphabet Σ and let 
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/casares-ohlmann-parity-games/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/casares-ohlmann-parity-games/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.24630173](https://doi.org/10.5281/zenodo.24630173)
 
-### 40. Affirmative Resolution of Conjectures 3.18 and 4.1 on Generalized Petersen Graphs {#garcia-marco-knauer-generalized-petersen}
+### 46. Affirmative Resolution of Conjectures 3.18 and 4.1 on Generalized Petersen Graphs {#garcia-marco-knauer-generalized-petersen}
 
 **Released:** 2026-12-11 · **Source problem:** [arXiv:2202.06785](https://arxiv.org/abs/2202.06785) · **Verification:** Research note (human/computational proof)
 
@@ -606,10 +727,10 @@ In Journal of Algebraic Combinatorics 59 (2024), García-Marco and Knauer (arXiv
 - **Repository overview:** [`README.md`](https://github.com/linh-math-proofs/garcia-marco-knauer-generalized-petersen/blob/main/README.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/garcia-marco-knauer-generalized-petersen/main/README.md))
 - **Research note PDF:** [`NOTE.pdf`](https://github.com/linh-math-proofs/garcia-marco-knauer-generalized-petersen/blob/main/NOTE.pdf)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/garcia-marco-knauer-generalized-petersen/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/garcia-marco-knauer-generalized-petersen/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.24878054](https://doi.org/10.5281/zenodo.24878054)
+- **Zenodo Concept DOI:** [10.5281/zenodo.24621297](https://doi.org/10.5281/zenodo.24621297)
 - **Hexagon Math:** [2612.00890](https://hexagonmath.org/2612.00890)
 
-### 41. A Lower Bound k >= 3 on Tree-Caterpillar Gluing Treewidth {#alecu-lozin-treewidth-unions}
+### 47. A Lower Bound k >= 3 on Tree-Caterpillar Gluing Treewidth {#alecu-lozin-treewidth-unions}
 
 **Released:** 2026-12-14 · **Source problem:** [arXiv:2202.07752](https://arxiv.org/abs/2202.07752) · **Verification:** Lean-verified (machine-checked)
 
@@ -622,21 +743,23 @@ In the preprint version (arXiv:2202.07752v2, Section 5, Question 1) of The treew
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/alecu-lozin-treewidth-unions/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/alecu-lozin-treewidth-unions/main/CITATION.cff))
 - **Zenodo Concept DOI:** [10.5281/zenodo.24618805](https://doi.org/10.5281/zenodo.24618805)
 
-### 42. Resolution of Open Questions 2, 3, and 4 on Multithreshold Graphs (Puleo 2020) {#puleo-multithreshold-graphs}
+### 48. Pairwise Distinctness of the Multithreshold Graph Classes C_t {#puleo-multithreshold-graphs}
 
-**Released:** 2026-12-11 · **Source problem:** [arXiv:1905.00099](https://arxiv.org/abs/1905.00099) · **Verification:** Lean-verified (machine-checked)
+**Released:** 2026-12-17 · **Source problem:** [arXiv:1905.00099](https://arxiv.org/abs/1905.00099) · **Verification:** Lean-verified (machine-checked)
 
-Complete, sorry-free Lean 4 / Mathlib formalization resolving Open Questions 2, 3, and 4 from Section 4 of Gregory J. Puleo, "Some results on multithreshold graphs", Graphs and Combinatorics 36(3) (2020), 913–919 (arXiv:1905.00099). Letting C_t (t > 1) denote the class of finite simple (-1, 1, t)-threshold graphs, we prove that C_t ≠ C_t' for all distinct real numbers t, t' > 1 (answering Open Question 3 negatively) and hence that there are uncountably many distinct classes C_t (answering Open Question 2 affirmatively). For Open Question 4, letting G_m be the 2m²-vertex bipartite dominance graph on [m]² ⊔ [m]², we prove that the Cozzens–Leibowitz threshold dimension satisfies t(G_mᶜ) = 2 while the multithreshold number Θ(G_m) grows without bound as m → ∞ (answering Open Question 4 negatively). Two accompanying calibration theorems verify that the infima defining Θ(G) and t(H) are attained on every finite simple graph on Fin n.
+For each real parameter t > 1, let C_t denote the class of finite simple (-1, 1, t)-threshold graphs. Answering a question of Jamison, Puleo (Graphs Combin. 36(3), 2020, 913-919; arXiv:1905.00099) proved that the classes C_2^k : k >= 3 are pairwise distinct, and asked whether there are uncountably many distinct classes C_t (Open Question 2) and whether distinct parameters t, t' > 1 can satisfy C_t = C_t' (Open Question 3). We resolve both questions completely by proving that C_t != C_t' for all real numbers 1 < t < t', so there are 2^(ℵ_0) distinct classes C_t. The proof combines a strict-perturbation reduction to four open bands, the affine complement involution τ(t) = (t + 3)/(t - 1) fixing t = 3, the exact threshold cutoff 3K_2 ∈ C_t iff t > 3, and a family of Toeplitz split graphs H_a,b (2 <= b <= a - 3) with dense rational cutoffs c = 1 + 2b/a ∈ (1, 3), where rescaling a rational lattice ranking establishes membership on (c, c + 2/a] and a single fixed 5 x 4 cross-adjacency submatrix forces cyclic rank differences along addition by b modulo a + b to telescope to t > c.
 
 - **GitHub repository:** https://github.com/linh-math-proofs/puleo-multithreshold-graphs
-- **Repository overview:** [`README.md`](https://github.com/linh-math-proofs/puleo-multithreshold-graphs/blob/main/README.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/puleo-multithreshold-graphs/main/README.md))
-- **Research note PDF:** [`NOTE.pdf`](https://github.com/linh-math-proofs/puleo-multithreshold-graphs/blob/main/NOTE.pdf)
+- **Plain-Markdown proof:** [`PROOF.md`](https://github.com/linh-math-proofs/puleo-multithreshold-graphs/blob/main/PROOF.md) ([raw](https://raw.githubusercontent.com/linh-math-proofs/puleo-multithreshold-graphs/main/PROOF.md))
+- **Research note PDF:** [`RESEARCH_NOTE.pdf`](https://github.com/linh-math-proofs/puleo-multithreshold-graphs/blob/main/RESEARCH_NOTE.pdf)
+- **Executive overview PDF:** [`OVERVIEW.pdf`](https://github.com/linh-math-proofs/puleo-multithreshold-graphs/blob/main/OVERVIEW.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/puleo-multithreshold-graphs/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/puleo-multithreshold-graphs/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/puleo-multithreshold-graphs/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.24877942](https://doi.org/10.5281/zenodo.24877942)
+- **Zenodo Concept DOI:** [10.5281/zenodo.24614513](https://doi.org/10.5281/zenodo.24614513)
 - **Palomar Registry:** [PALOMAR-2026-12-08-000021](https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000021&version=1)
+- **alphaXiv AI Track:** [2612.multithreshold-graph-classes-distinctness](https://www.alphaxiv.org/abs/2612.multithreshold-graph-classes-distinctness)
 
-### 43. Every Flat Rectangular Numerical Semigroup Algebra Is Non-Singular and a Complete Intersection {#huang-jafari-semigroup-algebras}
+### 49. Every Flat Rectangular Numerical Semigroup Algebra Is Non-Singular and a Complete Intersection {#huang-jafari-semigroup-algebras}
 
 **Released:** 2026-12-14 · **Source problem:** [arXiv:1808.10616](https://arxiv.org/abs/1808.10616) · **Verification:** Lean-verified (machine-checked)
 
@@ -647,4 +770,4 @@ In J. Pure Appl. Algebra 223(5) (2019), 2258-2272 (arXiv:1808.10616), Huang and 
 - **Research note PDF:** [`NOTE.pdf`](https://github.com/linh-math-proofs/huang-jafari-semigroup-algebras/blob/main/NOTE.pdf)
 - **Lean entrypoint:** [`Solution.lean`](https://github.com/linh-math-proofs/huang-jafari-semigroup-algebras/blob/main/Solution.lean)
 - **Citation metadata:** [`CITATION.cff`](https://github.com/linh-math-proofs/huang-jafari-semigroup-algebras/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/linh-math-proofs/huang-jafari-semigroup-algebras/main/CITATION.cff))
-- **Zenodo Concept DOI:** [10.5281/zenodo.24877936](https://doi.org/10.5281/zenodo.24877936)
+- **Zenodo Concept DOI:** [10.5281/zenodo.24614509](https://doi.org/10.5281/zenodo.24614509)

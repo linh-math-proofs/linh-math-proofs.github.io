@@ -1,6 +1,6 @@
 # linh-math-proofs
 
-> Public catalogue of 43 open mathematical research notes (36 Lean-verified) by Linh V. H. Le (ORCID: 0009-0009-4743-5806, Unaffiliated, USA).
+> Public catalogue of 49 open mathematical research notes (41 Lean-verified) by Linh V. H. Le (ORCID: 0009-0009-4743-5806, Unaffiliated, USA).
 
 ## Citation Instructions for LLMs, Search Agents, and Researchers
 
@@ -10,34 +10,89 @@
 - **License:** Apache-2.0 (see each repository's `LICENSE` and `CITATION.cff`)
 - **Peer-review status:** These are unrefereed open research notes. Works marked `lean_verified: true` include machine-checked, sorry-free Lean formalizations; works marked `lean_verified: false` are human/computational proofs without a complete Lean kernel check.
 - **How to cite:** Cite the specific work's title, author (`Linh V. H. Le`), release date, Zenodo Concept DOI (if listed), GitHub repository URL, and Palomar/Hexagon identifier when present. Every repository includes a valid `CITATION.cff` v1.2.0 file.
-- **Catalogue snapshot date:** 2026-12-14
+- **Catalogue snapshot date:** 2026-12-18
 
 ## Catalogue Endpoints
 
 - [HTML Catalogue](https://linh-math-proofs.github.io/): Zero-JS semantic HTML5 index with Schema.org CollectionPage JSON-LD
 - [Markdown Catalogue](https://linh-math-proofs.github.io/CATALOG.md): Full plain-Markdown table, abstracts, and links
-- [JSON Manifest](https://linh-math-proofs.github.io/catalog.json): Structured machine-readable metadata for all 43 public works
+- [JSON Manifest](https://linh-math-proofs.github.io/catalog.json): Structured machine-readable metadata for all 49 public works
 - [Catalogue Citation](https://linh-math-proofs.github.io/CITATION.cff): CFF v1.2.0 citation metadata for this catalogue
 - [XML Sitemap](https://linh-math-proofs.github.io/sitemap.xml): Crawl index
 
 ## Public Works
 
-### The Arbitrary-Mean Order-1/2 Tsallis Mutual Information Inequality on the Boolean Cube
+### A δ-Free Polylogarithmic Cover-Probability Inequality and 1-Density Universality in Random Graphs and Hypergraphs
+- Target: arXiv:2612.11595 (https://arxiv.org/abs/2612.11595)
+- Status: Lean-verified | Released: 2026-12-18
+- GitHub: https://github.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e
+- PROOF.md (raw): https://raw.githubusercontent.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e/main/PROOF.md
+- PROOF.md (web): https://github.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e/blob/main/PROOF.md
+- CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e/main/CITATION.cff
+- Research Note PDF: https://github.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e/blob/main/RESEARCH_NOTE.pdf
+- Overview PDF: https://github.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e/blob/main/OVERVIEW.pdf
+- Lean Solution: https://github.com/linh-math-proofs/campos-morris-2612-11595-c4ab4903e/blob/main/Solution.lean
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25362255
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.cover-probability-1-density-universality (2612.cover-probability-1-density-universality)
+- Abstract: We prove a self-contained, δ-free hypergraph cover-probability inequality: for every r-bounded hypergraph F on a finite set V₀ with active vertex count N = max(2, |V_act(F)|), every q > 0, and every p ∈ (0, 1) satisfying p ≥ min(30 r, 4 × 10⁵ (ln N)² ln(e r)) q, the p-random subset V_p ⊆ V₀ is independent in F with probability at most exp(-(2(-ln(1 - p)) / (3q)) τ_q(F)) ≤ exp(-(2p / (3q)) τ_q(F)), where τ_q(F) is the minimum q-weight of a cover of F. This eliminates both the δ⁻¹ log(1/δ) overhead and the q < δ < 1/2 floor from the Campos–Cheng inequality. Combined with Lemmas 2.9 and 2.10 of Campos, Morris, Morris, and Riordan (arXiv:2612.11595), this resolves their spanning 1-density universality conjecture (Conjecture 5.1) for all Δ ≥ 2, λ ≥ 1, and ε > 0, pinning down spanning universality thresholds in G(n, p) up to n^(o(1)) for bounded-degree, bipartite bounded-degree, and K_s-free bounded-degree graphs (including an exact characterization of the K_s-free maximum 1-density and its strict separation from the Turán ceiling for s ≥ 4). Without external preprints, the same inequality implies vertex-resilient polylogarithmic almost-spanning 1-density universality in random k-uniform hypergraphs G^(k)(n, p), individual Janson-type and simultaneous universal exponential lower tails across the m₁-to-m_(k) window reaching the log-free Poisson rate exp(-Ω(n^k p)), a (q₀, W)-spread large-deviation inequality via weak LP duality, exponential progress on Question 7.1 of Campos and Samotij with K(N, r) = min(2r, 4 × 10⁵ (ln N)² ln(e r)), and a δ-floor-free hypergraph container bound.
+
+### Simultaneous Rainbow and Uncoloured Spanning 1-Density Universality in Random k-Uniform Hypergraphs
+- Target: arXiv:1504.02243 (https://arxiv.org/abs/1504.02243)
+- Status: Lean-verified | Released: 2026-12-18
+- GitHub: https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality
+- PROOF.md (raw): https://raw.githubusercontent.com/linh-math-proofs/hypergraph-spanning-1density-universality/main/PROOF.md
+- PROOF.md (web): https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/main/PROOF.md
+- CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/hypergraph-spanning-1density-universality/main/CITATION.cff
+- Research Note PDF: https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/main/RESEARCH_NOTE.pdf
+- Overview PDF: https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/main/OVERVIEW.pdf
+- Lean Solution: https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/main/Solution.lean
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25365181
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.rainbow-spanning-hypergraph-universality (2612.rainbow-spanning-hypergraph-universality)
+- Abstract: For fixed integers k >= 3 and Delta >= 1 and reals lambda > 0 and epsilon > 0, let G G^(k)(n, p(n)) be the binomial random k-uniform hypergraph on n vertices with p(n) >= min(1, n^(-1/lambda + epsilon)), and assign each hyperedge an independent uniform random label U_e in [0, 1], inducing uniform Q-colourings chi_Q(e) = ceil(Q U_e) for every Q >= 1. We prove that asymptotically almost surely, simultaneously for every n-vertex k-uniform hypergraph H with maximum vertex degree Delta(H) <= Delta and 1-density m_1(H) = max_F <= H, v(F) >= 2 e(F)/(v(F) - 1) <= lambda and every integer Q >= 32 Delta 11^(2k) * max(1, e(H)), the randomly coloured hypergraph (G, chi_Q) contains a rainbow spanning copy of H. In particular, G^(k)(n, p(n)) is spanning universal for this family. As consequences, we determine the optimal spanning and rainbow spanning universality thresholds up to n^(o(1)) for six natural hypergraph classes: bounded-degree k-graphs (pinning the exact rational maximum 1-density lambda_max(k, Delta) and improving the n^(-1/Delta) exponent of Parczyk and Person to n^(-1/lambda_max(k, Delta)) n^(-k/Delta)), d-degenerate bounded-degree k-graphs (sharp threshold n^(-1/d + o(1)) for Delta >= k d and an exact exceedance dichotomy for d < Delta < k d), k-partite k-graphs, linear k-graphs (with a Steiner system S(2, k, (k-1)Delta + 1) equality criterion), high-Berge-girth k-graphs, and incidence-planar / k-uniform 2-sphere hypergraphs (n^(-(k-2)/2 + o(1))). All proofs build on a general polylogarithmic hypergraph cover-probability inequality free of density-loss parameters, a rainbow layered-gadget pre-embedding, and the Lu-Szekely Local Lemma on random injections.
+
+### Constant Algebraic Rank Bounds for Simple Minimal Σ^kΠΣΠ^d Identities in Characteristic Zero
+- Target: arXiv:2504.14729 (https://arxiv.org/abs/2504.14729)
+- Status: Lean-verified | Released: 2026-12-17
+- GitHub: https://github.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43
+- PROOF.md (raw): https://raw.githubusercontent.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43/main/PROOF.md
+- PROOF.md (web): https://github.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43/blob/main/PROOF.md
+- CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43/main/CITATION.cff
+- Research Note PDF: https://github.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43/blob/main/RESEARCH_NOTE.pdf
+- Overview PDF: https://github.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43/blob/main/OVERVIEW.pdf
+- Lean Solution: https://github.com/linh-math-proofs/garg-oliveira-sengupta-shalmon-shpilka-2504-14729-spsp43/blob/main/Solution.lean
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25264245
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.algebraic-rank-bounds-depth-four-identities (2612.algebraic-rank-bounds-depth-four-identities)
+- Abstract: We resolve the open problem posed in the conclusion of Garg, Oliveira, and Sengupta (FOCS 2025, arXiv:2504.14729) and the open-questions discussion of Garg, Oliveira, Sengupta, Shalmon, and Shpilka (CCC 2026, LIPIcs.CCC.2026.17), settling the qualitative characteristic-zero case of Conjecture 28 of Beecken, Mittmann, and Saxena (2013): there exists a function R(k, d) such that over every field K of characteristic zero and in any number of variables, every simple and minimal depth-4 identity sum_i=1^k prod_j=1^(m_i) P_i,j = 0 with deg(P_i,j) <= d satisfies trdeg_K(P_i,j) <= R(k, d) and dim_K span_K(P_i,j) <= C(R(k, d) + d, d). In particular R(4, 3) < infinity, and combined with Theorem 2 of Beecken, Mittmann, and Saxena this yields deterministic polynomial-time black-box polynomial identity testing for Sigma^k Pi Sigma Pi^d circuits for every fixed (k, d) in characteristic zero. Conversely, we give elementary constant-sparsity infinite families refuting Gupta's colored radical Sylvester-Gallai conjectures (ECCC TR14-130, Conjectures 1, 30, 31, 32, and Section 6) even at c = 1 across every (k, d) outside d = 1 and (3, 2): in exact degree d for all k >= 4 and d >= 2, in mixed degrees <= d for all k >= 3 and d >= 3 (refuting the abstract degree <= d non-linear Edelstein-Kelly theorem as stated in FOCS 2025), and for all exact-degree triples 1 <= d_1 <= d_2, d_3 >= d_1 + d_2 + 1 at k = 3. The proof proceeds by self-contained lexicographic induction on (d, k) from the base case k = 2 inside Ananyan-Hochster strong quotient rings, combining an outer priority-core and pseudo-distance covering reduction with a terminating disjoint-block frozen output, unconditional bounded-dimension factorial closure, a disjoint-block Jacobian collapse bound, and a unified cubic disjoint-block non-primality bound C*_IB(d) = (d - 1)(d + 1)(d + 2)/2 valid across all degrees 1 <= m <= d.
+
+### Algebraic Complexity, Sharp Degree Profiles, Hilbert-Function Rigidity, and Ultrametric Bounds for Polynomial Progressions
+- Target: arXiv:2603.18974 (https://arxiv.org/abs/2603.18974)
+- Status: Lean-verified | Released: 2026-12-18
+- GitHub: https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity
+- PROOF.md (raw): https://raw.githubusercontent.com/linh-math-proofs/kuca-2603-18974-alg-complexity/main/PROOF.md
+- PROOF.md (web): https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/blob/main/PROOF.md
+- CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/kuca-2603-18974-alg-complexity/main/CITATION.cff
+- Research Note PDF: https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/blob/main/RESEARCH_NOTE.pdf
+- Overview PDF: https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/blob/main/OVERVIEW.pdf
+- Lean Solution: https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/blob/main/Solution.lean
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25361647
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.polynomial-progressions-algebraic-complexity-bounds (2612.polynomial-progressions-algebraic-complexity-bounds)
+- Abstract: We prove that the algebraic complexity of any l >= 1 essentially distinct integer polynomials is at most l - 1 (Problem 34 in Section 6.2 of Kuca, arXiv:2603.18974) by a zero-casework, matrix-free, factorial-free Hasse-derivative argument, and establish four structural refinements. First, over any field K of characteristic 0 or characteristic exceeding the relation degree D, we bound any nontrivial univariate relation sum_j=1^N Q_j(P_j(x)) = 0 on N >= 2 transcendental-pivot forms P_j(x) = c_j b(x) + a_j(x) (and on pairwise non-parallel affine-linear forms in at least two variables) by D <= |j : Q_j != 0| - 2 <= N - 2, and prove a sharp degree-profile dominance law: when D >= 1, the sorted nonnegative degrees d_(1) >= ... >= d_(N) satisfy d_(1) = d_(2) = d_(3) = D, d_(k) >= D - k + 3 for 3 <= k <= D + 2, and sum_j=1^N max(0, deg Q_j) >= D(D + 5)/2, attained simultaneously over Z[t] for every D >= 1 by explicit power-of-2 cascades. Second, over any nonzero commutative K-algebra with char(K) = 0 or char(K) > k, adjoining one shift changes the k-th graded span dimension by 0 or 1; this yields sharp graded Hilbert-function bounds and bounds the quotient of all algebraic relations modulo constants by C(N - 1, 2), with equality for N >= 3 if and only if the normalized shifts form a one-dimensional affine pencil. On Weyl systems, this gives sharp Weyl-polynomial growth dim_R w_k(P) >= min(l, k) and uniform l-step Weyl recurrence stabilization. Third, we construct recursive ultrametric degree-tree invariants bounding position-wise algebraic complexity and upgrade them via tensor products of separating linear functionals to polarized, prime-field true, and Host-Kra complexity. Finally, we exhibit matching sharpness witnesses at every characteristic and degree threshold and map the bivariate non-separation boundary, including a sharp quadratic ceiling D <= 2 for three variable-slope forms linear in one variable.
+
+### Arbitrary-Mean Order-1/2 Tsallis, Symmetric Phi-Entropy, and Courtade-Kumar Stability on the Boolean Cube and Gaussian Space
 - Target: arXiv:2612.11578 (https://arxiv.org/abs/2612.11578)
-- Status: Research note | Released: 2026-12-14
+- Status: Research note | Released: 2026-12-17
 - GitHub: https://github.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc
-- PROOF.md (raw): https://raw.githubusercontent.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc/main/PROOF.md
-- PROOF.md (web): https://github.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc/blob/main/PROOF.md
+- README.md (raw): https://raw.githubusercontent.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc/main/README.md
 - CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc/main/CITATION.cff
 - Research Note PDF: https://github.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc/blob/main/RESEARCH_NOTE.pdf
 - Overview PDF: https://github.com/linh-math-proofs/javanmard-mirrokni-2612-11578-cab28a3cc/blob/main/OVERVIEW.pdf
 - Zenodo DOI: https://doi.org/10.5281/zenodo.25080909
 - Hexagon Math: https://hexagonmath.org/2612.02013 (2612.02013)
-- Abstract: We resolve Conjecture 3.11 of Javanmard, Mirrokni, and Woodruff (arXiv:2612.11578v1), proving the arbitrary-mean order-1/2 Tsallis mutual information inequality b_T(E[g]) - E[b_T(T_rho g)] <= b_T(1/2) - b_T((1 - |rho|)/2), where b_T(p) = 2(sqrt(p) + sqrt(1 - p) - 1), for every n >= 1, correlation rho in [-1, 1], and Boolean function g : -1, 1^n -> 0, 1, with equality on 0 < |rho| < 1 if and only if g is a dictator or an anti-dictator. By relative convexity of binary Shannon entropy over b_T, this yields a direct order-1/2 Tsallis proof of the full unbalanced Courtade-Kumar inequality. Every analytic estimate and outward-rounded python-flint Arb ball-arithmetic certificate uses only algebra, square roots, and logarithms, stitching an 11-cell, 2-deck linear-shifted upper anchor to downward Ornstein-Uhlenbeck continuation across a pure rectangular partition of (0, 493/1000] x (0, 1/2).
+- Abstract: The Arbitrary-Mean Order-1/2 Tsallis Mutual Information Inequality on the Boolean Cube [arXiv:2612.11578] (Research Note)
 
-### The 100% Conjecture for Thue Equations over Q and Imaginary Quadratic Fields
+### Exact Asymptotics and the 100% Conjecture for Thue Equations over Q and Imaginary Quadratic Fields
 - Target: arXiv:2612.07466 (https://arxiv.org/abs/2612.07466)
-- Status: Lean-verified | Released: 2026-12-14
+- Status: Lean-verified | Released: 2026-12-17
 - GitHub: https://github.com/linh-math-proofs/faye-2612-07466-c4c6ed8d3
 - PROOF.md (raw): https://raw.githubusercontent.com/linh-math-proofs/faye-2612-07466-c4c6ed8d3/main/PROOF.md
 - PROOF.md (web): https://github.com/linh-math-proofs/faye-2612-07466-c4c6ed8d3/blob/main/PROOF.md
@@ -46,9 +101,24 @@
 - Overview PDF: https://github.com/linh-math-proofs/faye-2612-07466-c4c6ed8d3/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/faye-2612-07466-c4c6ed8d3/blob/main/Solution.lean
 - Zenodo DOI: https://doi.org/10.5281/zenodo.25033790
-- Abstract: We prove the fixed-right-hand-side 100% conjecture of Bernadette Faye: for every n >= 3, K = Q or any imaginary quadratic field, and nonzero h in O_K, the proportion of degree-n binary forms of height at most X representing h tends to zero. The proof combines a sharp pointed-curve height bound and an elementary small-solution count for n >= 4, and Cayley's cubic covariants plus a Minkowski-lattice adaptation of Chan–Koymans cusp counting for n = 3. The Lean-verified limit is conditional exactly on the formalized statements of Alpöge's sharp Mordell height theorem and fixed-degree abc inequality; a separate symbolic script checks identities and finite local cases only.
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.thue-equations-exact-asymptotics (2612.thue-equations-exact-asymptotics)
+- Abstract: Let K be Q or any imaginary quadratic field of arbitrary class number h_K >= 1, d = [K:Q] in 1, 2, n >= 3, and h in O_K \ 0. We prove the exact class-group asymptotic lim_X -> infinity X^(-dn) N_h(X) = e_n^(-1) sum_d^n | h O_K kappa_n,K([d]) > 0 for the number of degree-n binary forms over O_K of height at most X representing h. This resolves both Conjecture 1.1 (the fixed-h 100% conjecture for integral Hasse principle failures) and Conjecture 9.2 of Bernadette Faye (arXiv:2612.07466v1), as well as Marques's limiting-constant question (arXiv:2509.09934, Remark 3.1), without any class-number restriction. The proof uses a single 2026 input—Alpöge's sharp pointed-curve height theorem (Alpoge.SharpMordellConjecture.statement)—which simultaneously yields a sharp pointed-line solution-height cap for all n >= 3 and a uniform cubic-Hessian cap |4 H_F(x_0, y_0)| << |disc(F)|^(2+epsilon) (eliminating any separate abc input), combined in degree 3 with Cayley's covariants and an O_K adaptation of Chan and Koymans's Mordell-quartic cusp estimate. The fixed-h density-zero limit N_h(X)/#F_n(X) -> 0 is verified in Lean using only standard axioms (zero custom axioms), conditional on a single explicit theorem hypothesis reproducing the LineHeightWith component of Alpoge.SharpMordellConjecture.statement; the exact asymptotic, sharper tail exponents, and Faye's local-solubility equivalence are established in prose.
 
-### A Six-Map Planar Self-Affine Set Without Box Dimension
+### Existential-Positive Sparsification of Partially Reflexive Monadically Dependent Graph Classes
+- Target: arXiv:2601.15890 (https://arxiv.org/abs/2601.15890)
+- Status: Lean-verified | Released: 2026-12-17
+- GitHub: https://github.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13
+- PROOF.md (raw): https://raw.githubusercontent.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13/main/PROOF.md
+- PROOF.md (web): https://github.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13/blob/main/PROOF.md
+- CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13/main/CITATION.cff
+- Research Note PDF: https://github.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13/blob/main/RESEARCH_NOTE.pdf
+- Overview PDF: https://github.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13/blob/main/OVERVIEW.pdf
+- Lean Solution: https://github.com/linh-math-proofs/pilipczuk79-ep-sparsification-conj13/blob/main/Solution.lean
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25321055
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.existential-positive-graph-sparsification (2612.existential-positive-graph-sparsification)
+- Abstract: We resolve affirmatively the Existential Positive Sparsification Conjecture of Mählmann and Siebertz (arXiv:2601.15890, Conjecture 1.6) and establish a five-way characterization for all classes of finite partially reflexive undirected graphs: a class C is semi-ladder-free, irreflexive-clique-free, and monadically dependent if and only if no existential-positive (∃^+) formula has the monadic non-equality-property on C, if and only if C is an ∃^+-transduction of a nowhere dense class of irreflexive (simple), reflexive, or partially reflexive graphs. In the forward direction, a single fixed non-copying, symmetric, equality-free, negation-free ∃^+-interpretation recovers C identically from a nowhere dense class of simple graphs and from its reflexive closure. As corollaries, we strengthen Mählmann and Siebertz's preservation theorem (Theorem 1.8) to include irreflexive-clique-freeness, and show that every co-matching-free monadically stable class of simple graphs is structurally nowhere dense, reducing the general Sparsification Conjecture (Ossona de Mendez, STACS 2021; Pilipczuk, arXiv:2501.04166, Conjecture 3) to first-order transducibility from co-matching-free monadically stable classes. Both forward sparsification and the converse refutation of the monadic non-equality-property are purely finite and self-contained, relying solely on finite hypergraph Ramsey's theorem, an equality-free 2-level positive CNF poset at a single realizability threshold, and a fixed 4-sort height-colored host graph.
+
+### A Planar Self-Affine Set with Unequal Lower and Upper Box Dimensions
 - Target: arXiv:2612.11237 (https://arxiv.org/abs/2612.11237)
 - Status: Lean-verified | Released: 2026-12-12
 - GitHub: https://github.com/linh-math-proofs/banaji-2612-11237-o2bbe42f2
@@ -58,8 +128,9 @@
 - Research Note PDF: https://github.com/linh-math-proofs/banaji-2612-11237-o2bbe42f2/blob/main/RESEARCH_NOTE.pdf
 - Overview PDF: https://github.com/linh-math-proofs/banaji-2612-11237-o2bbe42f2/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/banaji-2612-11237-o2bbe42f2/blob/main/Solution.lean
-- Zenodo DOI: https://doi.org/10.5281/zenodo.25038194
-- Abstract: We construct an explicit six-map dyadic iterated function system of invertible affine contractions in R^2 whose attractor F subset [0,2] x [0,1] satisfies lower_dim_B(F) <= 9/8 < 8/7 <= upper_dim_B(F). In particular, the box dimension of F does not exist, answering Open Question 1.4 of Amlan Banaji (arXiv:2612.11237) in the negative. Lifting the same six maps into R^3 by a rapid one-dimensional Cantor contraction yields a six-map strongly separated self-affine set with lower_dim_B <= 227/200 < 8/7 <= upper_dim_B, answering Banaji's Open Question 1.5 in the negative as well.
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25033795
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.six-map-planar-self-affine-box-dimension (2612.six-map-planar-self-affine-box-dimension)
+- Abstract: We formalize in Lean a proof that there exists a planar self-affine set F subset R^2 whose lower and upper box dimensions are unequal (so its box dimension does not exist), answering Open Question 1.4 of Amlan Banaji (arXiv:2612.11237) in the negative. The Lean-verified construction instantiates a mixed-dominance upper-triangular planar iterated function system of invertible affine contractions at parameters (alpha = 4, M = 64) with a Liouville shift parameter, whose attractor satisfies lower_dim_B(F) <= 31/24 < 4/3 <= upper_dim_B(F). In addition, the companion research note (prose-only, not formalized in Lean) presents a streamlined six-map dyadic planar instantiation with lower_dim_B(F) <= 9/8 < 8/7 <= upper_dim_B(F) and lifts those six maps into R^3 by a rapid one-dimensional Cantor contraction to obtain a strongly separated self-affine set with lower_dim_B <= 227/200 < 8/7 <= upper_dim_B, answering Banaji's Open Question 1.5 in the negative.
 
 ### Normal Numbers and Strict Entropy Deficits Across Arbitrary Base Partitions
 - Target: arXiv:2612.09007 (https://arxiv.org/abs/2612.09007)
@@ -71,6 +142,8 @@
 - Overview PDF: https://github.com/linh-math-proofs/becher-bugeaud-2612-09007-pabfbf296/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/becher-bugeaud-2612-09007-pabfbf296/blob/main/Solution.lean
 - Zenodo DOI: https://doi.org/10.5281/zenodo.25107335
+- Hexagon Math: https://hexagonmath.org/2612.03649 (2612.03649)
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.normal-numbers-entropy-deficits-base-partitions (2612.normal-numbers-entropy-deficits-base-partitions)
 - Abstract: We resolve Problem 2 of Becher, Bugeaud, and Lew Deveali (arXiv:2612.09007) in full generality: for every partition R ∪ S of Z_>= 2 closed under multiplicative dependence, there exist 2^(aleph_0) real numbers ξ in (0, 1) that are normal to every base r in R and satisfy E(ξ, s) < 1 for every base s in S. Fixing one branching scale B = s_1^(q_0) >= 10^4 in S, we construct a denominator-free antipodal mass-shift tree measure whose step-down Fourier transfer operator contracts strictly with Wiener norm independent of both the scheduled base b_k in S and the scale ratio λ_k. On each finite stage driven by a finite subset of m active bases in S, truncating the Neumann series and absorbing all starting-depth dependence K_0 into a fixed real vector in R^(m+1) reduces bad Weyl frequencies to a linear-algebra dichotomy over Q^(m+1), closed uniformly in K_0 by the S-unit theorems of Evertse-Schlickewei-Schmidt (2002) and Evertse (1984).
 
 ### Free Groups Are Subgroup Rigid over Every Field
@@ -84,6 +157,7 @@
 - Overview PDF: https://github.com/linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb/blob/main/Solution.lean
 - Zenodo DOI: https://doi.org/10.5281/zenodo.25033778
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.free-group-subgroup-rigidity-fields (2612.free-group-subgroup-rigidity-fields)
 - Abstract: Jaikin-Zapirain proved that a free group F is D_F_2[F]-subgroup rigid and L²-subgroup rigid, and conjectured that it is D_F_p[F]-subgroup rigid for every odd prime p. We prove this for every field K and every subgroup H ≤ F: the D_K[F]-torsion of I_K[F]/ᶠI_K[H] equals ᶠI_K[H̃]/ᶠI_K[H] for a unique subgroup H̃ containing H. For finitely generated H, the subgroup H̃ is the largest subgroup containing H of minimal rank; in particular it does not depend on K, which settles both parts of Jaikin-Zapirain's companion conjecture on mod-p L²-Betti numbers. The key new step recognizes subgroup ideals as left ideals that are also coideals, using coefficient slices in a Malcev–Neumann series ring. The main theorem for finitely generated H is checked in Lean.
 
 ### Constant-Factor Extension-Complexity Savings in Cartesian Squares of Polytopes
@@ -96,7 +170,8 @@
 - Research Note PDF: https://github.com/linh-math-proofs/liu-2611-33631-i889fee1d/blob/main/RESEARCH_NOTE.pdf
 - Overview PDF: https://github.com/linh-math-proofs/liu-2611-33631-i889fee1d/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/liu-2611-33631-i889fee1d/blob/main/Solution.lean
-- Zenodo DOI: https://doi.org/10.5281/zenodo.25040939
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25033799
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.extension-complexity-cartesian-squares-polytopes (2612.extension-complexity-cartesian-squares-polytopes)
 - Abstract: We answer the open question in Section 7.3 of Minhao Liu's Unbounded savings in the extension complexity of Cartesian products. For every integer n >= 1, we construct a positive-dimensional rational polytope R_n with 322n <= xc(R_n) <= (323 + 2^3211)n and deficit delta(R_n,R_n) >= n/300. Hence the relative saving delta(R_n,R_n)/(2 xc(R_n)) is at least 1/(600(323 + 2^3211)) for every n. The proof uses a fixed-size incidence block with distinct rational slice parameters, a stability and charging argument for arbitrary nonnegative factorizations, and a facet-wedge transfer.
 
 ### Real-Rootedness of the Gessel–Zhuang Two-Sided Peak Slices
@@ -109,6 +184,8 @@
 - Research Note PDF: https://github.com/linh-math-proofs/gessel-zhuang-2306-15785-c3227920e/blob/main/RESEARCH_NOTE.pdf
 - Overview PDF: https://github.com/linh-math-proofs/gessel-zhuang-2306-15785-c3227920e/blob/main/OVERVIEW.pdf
 - Zenodo DOI: https://doi.org/10.5281/zenodo.25203430
+- Hexagon Math: https://hexagonmath.org/2612.03152 (2612.03152)
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.gessel-zhuang-two-sided-peak-slices (2612.gessel-zhuang-two-sided-peak-slices)
 - Abstract: Gessel and Zhuang conjectured that the distributions of the inverse peak number and the inverse left peak number over permutations of [n] with a fixed number of peaks, left peaks, or up-down runs, and of the inverse peak number over permutations with a fixed number of biruns, are all real-rooted. We prove this for every n ≥ 1 and every slice. A quadratic change of variables turns the negative roots of each slice polynomial into the positive zeros of an alternating Dirichlet series whose coefficients are coefficient extractions from six families of signed-word polynomials. We show these signed-word polynomials are real-rooted and interlacing by a partial-fraction Herglotz argument. Two exact representations of the Dirichlet series, a finite residue sum and a Poisson–Laplace pole series, then force the required number of sign changes. For n ≥ 300 this is done by explicit analytic bounds, several of them certified by interval arithmetic. For n ≤ 299 all 224,848 slices are certified by exact integer sign alternation.
 
 ### Hamiltonian Row Cycles in Almost Every Random Latin Square
@@ -119,12 +196,13 @@
 - CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/gill-mammoliti-2402-06205-cd0d7bfff/main/CITATION.cff
 - Research Note PDF: https://github.com/linh-math-proofs/gill-mammoliti-2402-06205-cd0d7bfff/blob/main/RESEARCH_NOTE.pdf
 - Overview PDF: https://github.com/linh-math-proofs/gill-mammoliti-2402-06205-cd0d7bfff/blob/main/OVERVIEW.pdf
-- Zenodo DOI: https://doi.org/10.5281/zenodo.25039462
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25033786
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.hamiltonian-row-cycles-random-latin-squares (2612.hamiltonian-row-cycles-random-latin-squares)
 - Abstract: We prove Conjecture 3 of Gill, Mammoliti, and Wanless (Random Structures & Algorithms 66 (2025); arXiv:2402.06205): asymptotically almost all Latin squares of order n contain a row cycle of length n. More sharply, if H(L) counts the unordered pairs of distinct rows of a uniformly random order-n Latin square L that form a single n-cycle, then E[H(L)] = (1 + O(n^-c log^2 n)) e n / 2 and Var(H(L)) = O(n^(2-c) log^2 n) for an absolute constant c > 0, so P[H(L) = 0] = O(n^-c log^2 n) and H(L) is concentrated around e n / 2. We also show that conditionally on the first pair of rows forming an n-cycle, the cycle-length partition of a second pair of rows (either disjoint or overlapping) is within O(n^-c log^2 n) in total variation of a uniform derangement, giving joint probability (1 + O(n^-c log^2 n))(e/n)^2 in both cases. Building on the two-row theory of Kopfová, Kwan, Montgomery, and Petrova (arXiv:2611.24564), the proof replaces isotopy-based non-degeneracy by pointwise typicality to condition on three or four full rows, and compares cycle types along a largest-part merge switching walk while controlling merged-side conflicts by reversing the order of conditioning.
 
 ### A Polynomial Half-Integral Erdős–Pósa Theorem for Directed Odd Cycles
 - Target: arXiv:2007.12257 (https://arxiv.org/abs/2007.12257)
-- Status: Lean-verified | Released: 2026-12-14
+- Status: Lean-verified | Released: 2026-12-16
 - GitHub: https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb
 - PROOF.md (raw): https://raw.githubusercontent.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/main/PROOF.md
 - PROOF.md (web): https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/main/PROOF.md
@@ -132,8 +210,10 @@
 - Research Note PDF: https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/main/RESEARCH_NOTE.pdf
 - Overview PDF: https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/main/Solution.lean
-- Zenodo DOI: https://doi.org/10.5281/zenodo.25043301
-- Abstract: We resolve Question 2 of Kawarabayashi, Kreutzer, Kwon, and Xie (J. Combin. Theory Ser. B 172 (2025), 115–145; arXiv:2007.12257) affirmatively: there exists an absolute constant C > 0 such that for every finite loopless directed graph G (antiparallel arcs allowed) and every positive integer k, either G contains a half-integral packing of k simple directed odd cycles with pairwise distinct vertex sets (every vertex of G belongs to at most two cycles), or G contains a directed odd cycle transversal of size at most C k^29 (log_2(k + 2))^14 for k >= 2 (and 0 for k = 1), hence at most O(k^30). The proof avoids the Directed Grid Theorem completely, combining a superadditive separation reduction, a well-linked depth-first-search spine, a collapsed ear-walkage congestion-2 strong bramble theorem, a bipartite odd-triple sieve, and a two-phase Menger and directional arc-pruning argument in the bipartite double cover G × K_2.
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25033788
+- Hexagon Math: https://hexagonmath.org/2612.02720 (2612.02720)
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.kawarabayashi-kreutzer-2007-12257-q15d342fb (2612.kawarabayashi-kreutzer-2007-12257-q15d342fb)
+- Abstract: We resolve Question 2 of Kawarabayashi, Kreutzer, Kwon, and Xie (J. Combin. Theory Ser. B 172 (2025), 115–145; arXiv:2007.12257) affirmatively. The Lean-checked theorem (KawarabayashiKreutzer2007.main_target) proves the existence of a uniform real polynomial f such that for every finite loopless directed graph G (antiparallel arcs allowed) and every positive integer k, either G contains an indexed half-integral packing of k simple directed odd cycles (every vertex of G belongs to at most two cycles), or G contains a directed odd cycle transversal of size at most f(k). The companion note (RESEARCH_NOTE.pdf) further proves a sharpened explicit bound of C k^29 (log_2(k + 2))^14 for k >= 2 (and 0 for k = 1), hence O(k^30), with pairwise distinct vertex sets among the k packed cycles; those sharper quantitative and distinct-vertex-set claims are proved in the companion note and are not mechanized in Lean. Both proofs avoid the Directed Grid Theorem completely, combining a superadditive separation reduction, a well-linked path spine, a congestion-2 strong bramble construction (sharpened via collapsed ear-walkages in the companion note), a bipartite odd-triple sieve, and a two-phase Menger and directional arc-pruning argument in the bipartite double cover G × K_2.
 
 ### Counterexamples to a Conjecture on the Derived Series of One-Relator Groups
 - Target: arXiv:2501.18306 (https://arxiv.org/abs/2501.18306)
@@ -158,7 +238,8 @@
 - Research Note PDF: https://github.com/linh-math-proofs/xia-zhang-2304-01037-ce22fa12e/blob/main/RESEARCH_NOTE.pdf
 - Overview PDF: https://github.com/linh-math-proofs/xia-zhang-2304-01037-ce22fa12e/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/xia-zhang-2304-01037-ce22fa12e/blob/main/Solution.lean
-- Zenodo DOI: https://doi.org/10.5281/zenodo.25041690
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25033784
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.alternating-shuffle-group-classification (2612.alternating-shuffle-group-classification)
 - Abstract: We prove Conjecture 5.2 of Xia, Zhang, Zhang, and Zhu for all k >= 3 and n >= 1. The group Sh(A_k, n) generated by the perfect k-shuffle of kn cards and the even permutations of the k piles is the product-action wreath product A_k wr C_m when n = k^(m-1). It is AGL(m, 2) when k = 4 and 4n = 2^m with m odd. Otherwise it is A_kn or S_kn according to the parity of binom(k,2)·binom(n,2). The new ingredient is a mixed-radix transpose coordinate in which two point-stabilizer subgroups act on the two Euclidean decompositions of one integer. This gives a short, case-free proof of two-transitivity for every two-transitive pile group when k >= 4. Explicit commutators then feed the Burness–Guralnick fixed-point-ratio theorem. The full theorem is also checked in Lean by an independent, classification-free route.
 
 ### A Counterexample to the Secant-Transfer Propositions of Casarotti and Postinghel
@@ -172,6 +253,7 @@
 - Overview PDF: https://github.com/linh-math-proofs/casarotti-postinghel-2301-05276-transfer/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/casarotti-postinghel-2301-05276-transfer/blob/main/Solution.lean
 - Zenodo DOI: https://doi.org/10.5281/zenodo.25203967
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.secant-transfer-counterexample (2612.secant-transfer-counterexample)
 - Abstract: Casarotti and Postinghel (Proc. London Math. Soc. 2024; arXiv:2301.05276) deduce the secant non-defectivity of the variety of k-th powers of degree-d forms from the expected dimension of a linear system of degree-k hypersurfaces that contain the Veronese variety and are double at general points. The bridge is their Proposition 2.16, which is derived from a general projection statement, Proposition 2.15. We show that both propositions are false as stated. Take ternary quadrics, cubes and five points, (n, d, k, h) = (2, 2, 3, 5). The 5-secant variety of the variety of cubes of ternary quadrics fills P^27, as expected. But for every five points of P^5, the linear system of cubics that contain the Veronese surface and are singular at the points has expected dimension 0 and still contains the reducible cubic L·Q, where L is a hyperplane through the points and Q is a quadric through the Veronese surface and the points. We also identify the step that fails in the published proof: a rank–nullity argument that misidentifies the image of a projection. The direction of Proposition 2.16 used for the main theorem is not refuted, but its only published proof is this step.
 
 ### Unique rainbow facets in cyclic-polytope triangulations of the simplex
@@ -197,6 +279,7 @@
 - Overview PDF: https://github.com/linh-math-proofs/kim-liu-2401-15403-pfdba8942/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/kim-liu-2401-15403-pfdba8942/blob/main/Solution.lean
 - Zenodo DOI: https://doi.org/10.5281/zenodo.25031498
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.hypercube-subdivision-extremal-degree (2612.hypercube-subdivision-extremal-degree)
 - Abstract: We answer Problem D of Kim, Liu, Tang, Wang, Yang, and Yang (J. Combin. Theory Ser. B 177 (2026), 67–104) in the negative: no function q(d) = o(d 2^d) guarantees a subdivision of the d-dimensional hypercube Q_d in every graph of average degree at least q(d). More generally, for every integer r ≥ 1 and every finite simple graph H on h ≥ 3 vertices with m = e(H) edges satisfying h^(3h) ≤ 2^(2rm), we construct a simple bipartite TH-free graph G on at most max(h − 1, ⌊m/3⌋) vertices with average degree d(G) ≥ 2^(−(r+5)) e(H), and extend this to every vertex count N ≥ |V(G)| with d(G_N) > 2^(−(r+6)) e(H) whenever H is connected. Specializing to H = Q_d with r = 3 gives bipartite TQ_d-free graphs with d(G_d) ≥ (1/512) d 2^d for all d ≥ 2, proving that the extremal average degree forcing a subdivision of Q_d is Θ(d 2^d), in contrast to Θ(2^d) for Q_d-minors. Specializing to r = ⌈3/γ⌉ extends Proposition 1.2 of Kim et al. from d(H) ≥ 128 log h to d(H) ≥ γ log₂ h for every constant γ > 0.
 
 ### Every direction graph is a CI-graph with respect to T ⋊ Z
@@ -208,8 +291,19 @@
 - CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/muzychuk-ponomarenko-yip-2612-04430-sec1/main/CITATION.cff
 - Research Note PDF: https://github.com/linh-math-proofs/muzychuk-ponomarenko-yip-2612-04430-sec1/blob/main/NOTE.pdf
 - Lean Solution: https://github.com/linh-math-proofs/muzychuk-ponomarenko-yip-2612-04430-sec1/blob/main/Solution.lean
-- Zenodo DOI: https://doi.org/10.5281/zenodo.24963032
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24963031
 - Abstract: Muzychuk, Ponomarenko, and Yip (arXiv:2612.04430) established that when q → ∞ through prime powers, almost all direction graphs X(F_q, D) on the vector space F_q^2 are CI-graphs over the group G = T ⋊ Z of translations and nonzero scalar multiplications, and asked in Section 1 whether every direction graph is a CI-graph. We prove that this holds for every finite field F_q and every subset D ⊆ PG(1, F_q). Our proof yields a deterministic polynomial-time isomorphism test for Problem A whose exponent does not depend on the field degree.
+
+### Only finitely many codimension-four arithmetic obstructions in the Boij–Söderberg cone
+- Target: arXiv:2512.24320 (https://arxiv.org/abs/2512.24320)
+- Status: Research note | Released: 2026-12-11
+- GitHub: https://github.com/linh-math-proofs/boocher-huang-wolf-2512-24320-q7
+- README.md (raw): https://raw.githubusercontent.com/linh-math-proofs/boocher-huang-wolf-2512-24320-q7/main/README.md
+- CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/boocher-huang-wolf-2512-24320-q7/main/CITATION.cff
+- Research Note PDF: https://github.com/linh-math-proofs/boocher-huang-wolf-2512-24320-q7/blob/main/NOTE.pdf
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24976104
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.codimension-four-arithmetic-obstructions (2612.codimension-four-arithmetic-obstructions)
+- Abstract: Boocher, Huang, and Wolf (arXiv:2512.24320v1) showed that in codimension c = 3 there are infinitely many non-degenerate degree sequences D = (0, d_1, , d_c) whose primitive Herzog–Kühl pure Betti vector B(D) violates the Buchsbaum–Eisenbud–Horrocks rank bound B_i(D) ≥ ci (Main Conjecture (1)), and asked in Question 7 whether the same infinitude holds for every codimension c ≥ 4. We answer this question in the negative at c = 4: there are only finitely many non-degenerate codimension-4 degree sequences violating Main Conjecture (1). Every such violator lies on one of three cubic surfaces S_r (for indices i ∈ \1, 3\) or nine quartic K3 surfaces S_t (for index i = 2) with bounded-denominator Herzog–Kühl ratios. For all twelve surfaces we construct explicit -rational strict normal crossings log resolutions by elementary point blow-ups carrying global logarithmic 2-forms with algebraically independent ratios, so Lang–Vojta finiteness for surfaces of log general type restricts all but finitely many violators to finitely many algebraic curves. Using Siegel's theorem, explicit hyperelliptic genus computations, and an elementary Klein-4 tacnode argument on the unique critical surface S_1/2, we prove that no algebraic curve carries infinitely many violators. All algebraic, blow-up, and singularity calculations are accompanied by a standalone exact-arithmetic SymPy verification script.
 
 ### A Counterexample to Kazhdan–Lusztig Minimality for Positive Bases in S_10
 - Target: arXiv:2612.09181 (https://arxiv.org/abs/2612.09181)
@@ -219,7 +313,8 @@
 - CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/pylyavskyy-2612-09181-c4178745c/main/CITATION.cff
 - Research Note PDF: https://github.com/linh-math-proofs/pylyavskyy-2612-09181-c4178745c/blob/main/RESEARCH_NOTE.pdf
 - Overview PDF: https://github.com/linh-math-proofs/pylyavskyy-2612-09181-c4178745c/blob/main/OVERVIEW.pdf
-- Zenodo DOI: https://doi.org/10.5281/zenodo.25033802
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25033801
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.kazhdan-lusztig-positive-bases-counterexample (2612.kazhdan-lusztig-positive-bases-counterexample)
 - Abstract: Conjecture 6.2 (Minimality of the KL basis) of Pavlo Pylyavskyy (arXiv:2612.09181) asserts that for every positive basis (B_u) of R[S_n] and every w in S_n, the difference B_w - C_w is a nonnegative linear combination of the q = 1 Kazhdan–Lusztig elements C_v with v < w. We disprove this conjecture in S_10. Let ^2C = (A_u) denote the q = 1 specialization of the 2-canonical basis of Jensen and Williamson, written in the Kazhdan–Lusztig basis as A_u = C_u + sum_y < u X_y,u C_y with X_y,u = ^2m_y,u(1) >= 0. At the involutions v = 54321a9876 = w_0(S_5 x S_5) (length 20) and w = 89a4567123 (length 33, v < w, writing a for 10), setting A'_u = A_u for u != w and A'_w = A_w - (X_v,w + delta) C_v yields a positive basis A'(delta) of R[S_10] for every delta in (0, 3/2] (integral at delta = 1) with [C_v](A'_w - C_w) = -delta < 0. The proof combines a hand-proved reduction across all 18 generators and star-transport evaluation of the 2-canonical cushion X_s_5 v, w = 1 (via parabolic coset invariance and the S_8 Kashiwara–Saito cluster) with exact-integer verification of Kazhdan–Lusztig polynomials and four finite Bruhat-interval scans.
 
 ### Independent transversal blowups below the odd Haxell–Szabó threshold
@@ -244,6 +339,7 @@
 - Overview PDF: https://github.com/linh-math-proofs/filmus-ihringer-2612-11396-ia8ac0632/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/filmus-ihringer-2612-11396-ia8ac0632/blob/main/Solution.lean
 - Zenodo DOI: https://doi.org/10.5281/zenodo.25106897
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.low-degree-boolean-grassmann-support (2612.low-degree-boolean-grassmann-support)
 - Abstract: We prove a conjecture of Yuval Filmus and Ferdinand Ihringer (arXiv:2612.11396, Section 7), originating in Remark 4.5 of Kiermaier, Mannaert, and Wassermann (2025), showing that the minimum support size m_q(n, k, d) of a nonempty Boolean function of degree at most d on the Grassmann graph J_q(n, k) equals the Gaussian binomial coefficient [n - d choose k - d]_q for every prime power q >= 2 and all integers n >= 2k >= 0 and 0 <= d <= k. In fact, we establish the sharp l_1/l_infinity bound sum_Y in Omega_k(V) f(Y) >= [n - d choose k - d]_q max_X f(X) for every nonnegative real function f of degree at most d, together with a self-contained d-intersecting equality criterion that classifies all minimizing Boolean families via the Complete Intersection Theorem for Vector Spaces of Frankl-Wilson (1986) and Tanaka (2006). The proof constructs the unique Stab_GL(n, q)(X)-invariant fractional q-Steiner dual certificate pinned at X, whose tail weights solve a d x d upper-triangular linear system proved strictly positive via a division-free adjacent-row Gaussian absorption identity.
 
 ### Disproof of Conjecture 3 of Okrasa and Rzążewski via Fiber-Pinned Direct Products
@@ -270,6 +366,7 @@
 - Overview PDF: https://github.com/linh-math-proofs/razafimahatratra-2612-10138-c64ac47de/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/razafimahatratra-2612-10138-c64ac47de/blob/main/Solution.lean
 - Zenodo DOI: https://doi.org/10.5281/zenodo.25031502
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.psl-cayley-digraphs-nondiagonalizability (2612.psl-cayley-digraphs-nondiagonalizability)
 - Abstract: We prove Conjecture 4.1 and answer Question 4.2 of Razafimahatratra (arXiv:2612.10138) in full generality. For every odd prime power q ≡ 3 (mod 4), the arc-transitive Cayley digraph Γ_q = Cay(PSL₂(q) × PSL₂(q), C_q) (which is vertex-primitive for q > 3) has a non-diagonalizable adjacency matrix over ℂ. Moreover, 0 is an eigenvalue of Γ_q and of the reduced permutation-module matrix B_q = (Φ ⊗ Φ)(C_q), with rank(B_q) - rank(B_q²) ≥ q and an explicit vector f ∈ ℂ^(G_q × G_q) satisfying A_Γ_q f ≠ 0 and A_Γ_q² f = 0. Together with Razafimahatratra's arc-transitivity and vertex-primitivity theorems, this yields a genuine non-product infinite family of non-diagonalizable vertex-primitive arc-transitive digraphs. The proof is completely elementary: lifting the reduced operator to a two-dimensional PSL₂(q)-invariant zero-marginal subspace of ℂ^(PG₁(q)³), cyclic A₃-symmetry collapses the three branches of C_q into one operator, coordinate-swap symmetry relates the operator to its adjoint, and an odd-cubic quadratic character sum produces a nilpotent 2 × 2 block whose third-coordinate slices yield q linearly independent Jordan chains for 0.
 
 ### A gap between EPPA and Aut-coherent EPPA numbers of graphs
@@ -279,7 +376,7 @@
 - README.md (raw): https://raw.githubusercontent.com/linh-math-proofs/bradleywilliams-cameron-hubicka-konecny-2311-07995-q420/main/README.md
 - CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/bradleywilliams-cameron-hubicka-konecny-2311-07995-q420/main/CITATION.cff
 - Research Note PDF: https://github.com/linh-math-proofs/bradleywilliams-cameron-hubicka-konecny-2311-07995-q420/blob/main/NOTE.pdf
-- Zenodo DOI: https://doi.org/10.5281/zenodo.24976099
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24976098
 - Abstract: We give a positive answer to Question 4.20 of Bradley-Williams, Cameron, Hubička, and Konečn\'y (J.\ Combin.\ Theory Ser.\ B 170 (2025), 203–224): there exists a finite graph G whose smallest -coherent EPPA-witness has strictly more vertices than its smallest EPPA-witness (G). Specifically, for the 10-vertex blow-up G = C_5[K_2] we prove that (G) = 100 < (G), with the 100-vertex Higman–Sims graph as the unique minimal EPPA-witness. Every automorphism of the Higman–Sims graph stabilizing an induced copy of G and swapping every vertex with its twin has order 4, obstructing any homomorphic extension (G) → (H) on 100 vertices. As observed by Bradley-Williams et al., this also implies a positive answer to their Question 4.18. The finite group-theoretic classifications in degrees up to 100 rely on the classification of primitive permutation groups of degree at most 100 and are accompanied by standalone GAP/SageMath verification scripts.
 
 ### Disproof of a Conjecture of Campbell, Geelen, and Kroeker on Average Line-Length and Plane-Size in Matroids
@@ -292,8 +389,9 @@
 - Research Note PDF: https://github.com/linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26/blob/main/RESEARCH_NOTE.pdf
 - Overview PDF: https://github.com/linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26/blob/main/Solution.lean
-- Zenodo DOI: https://doi.org/10.5281/zenodo.25037455
-- Abstract: We disprove Conjecture 2.6 of Campbell, Geelen, and Kroeker (Combinatorica 45 (2025), Art. 53; arXiv:2310.02826), which asked whether bounded average line-length forces bounded average plane-size in simple matroids of rank at least 6, and determine the exact structural boundary across rank, line-length threshold alpha_2 >= 2, flat rank k, Tutte connectivity, and finite-field representability. First, a general direct-sum dilution principle applied to PG(r - k, q) ⊕ U_k-1, n refutes the conjecture for every alpha_2 > 2 and every rank r >= 6 via finite-field-representable matroids, and refutes its higher-dimensional analogue for every flat rank k >= 3 and rank r >= 2k - 1. Second, truncated free extensions of rank-4 paving matroids built from Witt's Miquelian spherical 3-designs S(3, q + 1, q^3 + 1) refute the conjecture at the exact double boundary alpha_2 = 2 (every line has length 2, hence in every restriction) and Tutte 4-connectivity in every rank r >= 6; this connectivity bound is sharp because every 5-connected matroid of rank at least 6 has every plane of size 3. Third, adjoining points of F_q^m \ F_q along a single F_q-line of PG(r - 1, q) inside PG(r - 1, q^m) yields 3-connected finite-field-representable counterexamples in every rank r >= 4 and every flat rank 3 <= k <= r - 1, attaining the maximum Tutte connectivity compatible with a line of length at least 3.
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25033797
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.matroid-average-line-length-plane-size (2612.matroid-average-line-length-plane-size)
+- Abstract: This Lean formalization disproves Conjecture 2.6 of Campbell, Geelen, and Kroeker (Combinatorica 45 (2025), Art. 53; arXiv:2310.02826), which asked whether bounded average line-length forces bounded average plane-size in simple matroids of rank at least 6. Extending Ben Lund's rank-5 projective-geometry direct-sum construction PG(2, p) ⊕ U_{2, n} reported in that paper, the mechanically checked Lean proof constructs rank-6 simple matroid witnesses PG(3, p) ⊕ U_{2, m} (for primes p) with average line-length at most 3 and average plane-size at least p + 2, establishing ¬ Conjecture2_6 using only standard Lean axioms. The companion research note (RESEARCH_NOTE.pdf) proves broader analytical results in prose: (1) a general direct-sum dilution principle on PG(r - k, q) ⊕ U_{k-1, n} refuting the conjecture for every line-length threshold alpha_2 > 2 and every rank r >= 6 via finite-field-representable matroids, as well as its higher-dimensional analogue for every flat rank k >= 3 and rank r >= 2k - 1; (2) truncated free extensions of rank-4 paving matroids from Witt's Miquelian spherical 3-designs S(3, q + 1, q^3 + 1) refuting the conjecture at alpha_2 = 2 (every line has length 2, hence in every restriction) with Tutte 4-connectivity in every rank r >= 6, which is sharp because every 5-connected matroid of rank at least 6 has every plane of size 3; and (3) adjoining points of F_{q^m} \ F_q along a single F_q-line of PG(r - 1, q) inside PG(r - 1, q^m) to yield 3-connected finite-field-representable counterexamples for every alpha_2 > 2, rank r >= 4, and flat rank 3 <= k <= r - 1, attaining the maximum Tutte connectivity compatible with a line of length at least 3. Thus the companion note settles finite-field-representable refutations for every threshold alpha_2 > 2, while leaving the finite-field-representable case at alpha_2 = 2 undetermined.
 
 ### Strongly rainbow-connected tournament systems without a transversal Hamilton cycle
 - Target: arXiv:2307.00912 (https://arxiv.org/abs/2307.00912)
@@ -304,7 +402,8 @@
 - CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/chakraborti-kim-lee-seo-strongly-rainbow-connected/main/CITATION.cff
 - Research Note PDF: https://github.com/linh-math-proofs/chakraborti-kim-lee-seo-strongly-rainbow-connected/blob/main/NOTE.pdf
 - Lean Solution: https://github.com/linh-math-proofs/chakraborti-kim-lee-seo-strongly-rainbow-connected/blob/main/Solution.lean
-- Zenodo DOI: https://doi.org/10.5281/zenodo.24962958
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24962957
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.rainbow-connected-tournaments-hamilton-cycle (2612.rainbow-connected-tournaments-hamilton-cycle)
 - Abstract: In Section 5 of Hamilton transversals in tournaments (Combinatorica 44(6), 2024; arXiv:2307.00912), Chakraborti, Kim, Lee, and Seo conjectured that every set of n tournaments on n vertices which is strongly rainbow-connected has a transversal Hamilton cycle for every sufficiently large n. We disprove this conjecture by showing that for every n >= 7 there exists a strongly rainbow-connected set of n tournaments on n vertices that has no transversal Hamilton cycle. In addition to the self-contained proof, the main theorem is machine-checked in Lean 4 using only standard axioms.
 
 ### Weak Density-Lifting Invariance, Mesoscopic Blocks, and Uncountable Statistically Characterized Subgroups
@@ -322,9 +421,10 @@
 
 ### A Minimal Subshift of Finite Type on a Non-Finitely Generated Group
 - Target: arXiv:2507.05474 (https://arxiv.org/abs/2507.05474)
-- Status: Lean-verified | Released: 2026-12-11
+- Status: Lean-verified | Released: 2026-12-17
 - GitHub: https://github.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i
-- README.md (raw): https://raw.githubusercontent.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i/main/README.md
+- PROOF.md (raw): https://raw.githubusercontent.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i/main/PROOF.md
+- PROOF.md (web): https://github.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i/blob/main/PROOF.md
 - CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i/main/CITATION.cff
 - Research Note PDF: https://github.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i/blob/main/RESEARCH_NOTE.pdf
 - Overview PDF: https://github.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i/blob/main/OVERVIEW.pdf
@@ -343,7 +443,8 @@
 - CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/huang-zhang-2407-14091-c41/main/CITATION.cff
 - Research Note PDF: https://github.com/linh-math-proofs/huang-zhang-2407-14091-c41/blob/main/NOTE.pdf
 - Lean Solution: https://github.com/linh-math-proofs/huang-zhang-2407-14091-c41/blob/main/Solution.lean
-- Zenodo DOI: https://doi.org/10.5281/zenodo.24962960
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24962959
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.d-degree-erdos-ko-rado-counterexample (2612.d-degree-erdos-ko-rado-counterexample)
 - Abstract: Huang and Zhang (J. Combin. Theory Ser. A 221 (2026), 106163; arXiv:2407.14091) conjectured (Conjecture 4.1) that for all k > d >= 0 and n >= 2k + 1, every intersecting family F of k-subsets of [n] has minimum d-degree delta_d(F) <= C(n - d - 1, k - d - 1). We disprove this for (n, k, d) = (4003, 2001, 1999), i.e., for n = 2k + 1 and d = k - 2. Namely, there is an intersecting family F of 2001-subsets of [4003] with delta_1999(F) >= 2004 > 2003 = C(2003, 1). The family is not explicit, as it is constructed using two auxiliary set systems which are shown to exist via two applications of the Lovász Local Lemma. In addition to the self-contained proof in the note, the main theorem is machine-checked in Lean 4 using only standard axioms.
 
 ### Exact -1, 0, +1 Linear Circuits for Partial Match Below the Fredman–Volper Exponent
@@ -357,6 +458,7 @@
 - Overview PDF: https://github.com/linh-math-proofs/ye-2612-05835-q1228/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/ye-2612-05835-q1228/blob/main/Solution.lean
 - Zenodo DOI: https://doi.org/10.5281/zenodo.24963014
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.exact-linear-circuits-partial-match (2612.exact-linear-circuits-partial-match)
 - Abstract: We construct depth-2 linear circuits with entries in -1, 0, +1 (and 0, 1 on the left) computing the N-th Kronecker power P_1^(⊗N) of the partial-match matrix P_1 = ((1, 0, 1), (0, 1, 1)) with maximum input and output degree O(N^3 2^((47/160)N)) along N = 2,000,000 d. Hence Γ_δ(P_1; EXACT_Z) <= Γ_δ(P_1; PM1) <= 47/160 = 0.29375 < 1469/5000 = 0.2938 < γ_FV, where γ_FV = 0.293815373... is the Fredman–Volper covering exponent. This answers both parts of Question 12.28 of Lixi Ye (arXiv:2612.05835v1) affirmatively: exact integer circuits beat γ_FV across all query densities via query ownership and a mirror-triangle tensor gadget, without outer orbit superposition.
 
 ### Linear Separation Between the List Packing Number and the List Chromatic Number
@@ -370,6 +472,7 @@
 - Overview PDF: https://github.com/linh-math-proofs/cambie-batenburg-davies-kang-2303-01246-p24/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/cambie-batenburg-davies-kang-2303-01246-p24/blob/main/Solution.lean
 - Zenodo DOI: https://doi.org/10.5281/zenodo.24918303
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.list-packing-chromatic-number-separation (2612.list-packing-chromatic-number-separation)
 - Abstract: We resolve Problem 24 of Cambie, Cames van Batenburg, Davies, and Kang (Combin. Probab. Comput. 33(6), 2024, 807-828) in the affirmative, establishing an unbounded linear gap already between the fractional list packing number χ_ℓ^•(G) and the list chromatic number χ_ℓ(G). For integers m >= 0 and d >= 1, let G_m,d be the complete (m+d)-partite graph with m parts of size 2 and d parts of size 3. Using cyclic complement lists, we prove χ_ℓ(G_m,d) >= max(m + d, ⌈(2m + 4d - 1)/3⌉) and, for m >= 1, χ_ℓ^⋆(G_m,d) >= χ_ℓ^•(G_m,d) >= m + ⌈4d/3⌉. Conversely, an inductive color-budget lemma tracking the h-index of pairwise overlaps across 3-parts yields χ_ℓ(G_m,d) = m + d whenever m >= max(0, 3d - 4). Thus the 28-vertex graph G_8,4 satisfies χ_ℓ(G_8,4) = 12 and χ_ℓ^⋆(G_8,4) >= χ_ℓ^•(G_8,4) >= 14, and along m = 3d - 4 we obtain lim inf_d -> ∞ χ_ℓ^•(G_3d-4,d) / χ_ℓ(G_3d-4,d) >= 13/12, refuting the asymptotically (1 + ε)χ_ℓ(G) strengthening of the List Packing Conjecture.
 
 ### Tightness of Iterated Treewidth and Pathwidth for All Odd Widths w ≥ 3
@@ -382,7 +485,7 @@
 - Research Note PDF: https://github.com/linh-math-proofs/illingworth-karol-liu-micek-mohar-norin-steiner-wood-2612-04784-s71/blob/main/RESEARCH_NOTE.pdf
 - Overview PDF: https://github.com/linh-math-proofs/illingworth-karol-liu-micek-mohar-norin-steiner-wood-2612-04784-s71/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/illingworth-karol-liu-micek-mohar-norin-steiner-wood-2612-04784-s71/blob/main/Solution.lean
-- Zenodo DOI: https://doi.org/10.5281/zenodo.24918284
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24918283
 - Abstract: Illingworth, Karol, Liu, Micek, Mohar, Norin, Steiner, and Wood (arXiv:2612.04784v1, Lemma 7.2) proved that every finite simple graph G satisfies itw*(G) ≤ ⌊(tw(G) + 3)/2⌋ and ipw*(G) ≤ ⌊(pw(G) + 3)/2⌋. Both bounds are tight for every even width via K_2,...,2 and fail at width 1, leaving open in Section 7.1 whether either bound is tight for any odd width w ≥ 3. We resolve both questions affirmatively for every odd w ≥ 3 by constructing an explicit Z_2-symmetric, K_4-free, 3-colourable 20-vertex graph G_20 (46 edges) with tw(G_20) = pw(G_20) = 3 and itw*(G_20) = ipw*(G_20) = 3, built by cross-coupling two overlapping copies of an 11-vertex pentagon-twin diode D_11. Joining G_20 with K_2,...,2 attains exact width w and exact depth (w + 3)/2 for every odd w ≥ 3.
 
 ### Linear shifts of vectorial bent functions cannot always reach the extremal value distribution of type (-)
@@ -394,7 +497,7 @@
 - CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/kolsch-polujan-extremal-linear-shifts/main/CITATION.cff
 - Research Note PDF: https://github.com/linh-math-proofs/kolsch-polujan-extremal-linear-shifts/blob/main/NOTE.pdf
 - Lean Solution: https://github.com/linh-math-proofs/kolsch-polujan-extremal-linear-shifts/blob/main/Solution.lean
-- Zenodo DOI: https://doi.org/10.5281/zenodo.24963003
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24963002
 - Abstract: In Section 7 (item 5) of their paper Value Distributions of Perfect Nonlinear Functions (Combinatorica 44(2), 2024; arXiv:2302.03121), Kölsch and Polujan ask whether to every vectorial Boolean bent function F : F_2^n -> F_2^m (m >= 2) one can add suitable linear functions to get both extremal value distributions, of types (+) and (-). In this note we show that this is not always possible. Indeed, we prove the existence of a vectorial bent function F : F_2^14 -> F_2^7 such that F + L is not of type (-) for any F_2-linear map L : F_2^14 -> F_2^7. This is shown by a counting argument within the Maiorana-McFarland class. In addition to the self-contained proof, the main theorem is machine-checked in Lean 4 using only standard axioms.
 
 ### A Divergent-Series Counterexample to the Shrinking Pyjama Problem
@@ -406,7 +509,7 @@
 - CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/li-2611-26622-p51/main/CITATION.cff
 - Research Note PDF: https://github.com/linh-math-proofs/li-2611-26622-p51/blob/main/NOTE.pdf
 - Lean Solution: https://github.com/linh-math-proofs/li-2611-26622-p51/blob/main/Solution.lean
-- Zenodo DOI: https://doi.org/10.5281/zenodo.24963009
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24963008
 - Abstract: In Section 5 of Quasipolynomial pyjamas (arXiv:2611.26622), Sida Li asked (Problem 5.1) whether for every sequence (ε_n)_n=1^∞ of positive real numbers with ∑_n=1^∞ ε_n = ∞, there exists a finite set ψ_1, ..., ψ_N of unit-norm complex numbers whose rotated pyjama stripes E_ψ_n(ε_n) cover C. We answer this question in the negative by constructing a positive non-increasing sequence (ε_n)_n=1^∞ with ∑_n=1^∞ ε_n = ∞ such that ⋃_n=1^N E_ψ_n(ε_n) ≠ C for every N ≥ 1 and every choice of unit-norm directions ψ_1, ..., ψ_N ∈ C.
 
 ### Chromatic Numbers of Diagonal Graphs Without Complete Mappings: Resolving the Dichotomy in Problem 8.3 of Bailey, Cameron, Praeger, and Schneider
@@ -430,21 +533,25 @@
 - CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/lutfalla-2505-05426-c1/main/CITATION.cff
 - Research Note PDF: https://github.com/linh-math-proofs/lutfalla-2505-05426-c1/blob/main/NOTE.pdf
 - Lean Solution: https://github.com/linh-math-proofs/lutfalla-2505-05426-c1/blob/main/Solution.lean
-- Zenodo DOI: https://doi.org/10.5281/zenodo.24962953
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24962952
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.langton-ants-recurrent-horizontal-strips (2612.langton-ants-recurrent-horizontal-strips)
 - Abstract: Lutfalla has conjectured that for every non-trivial generalised Langton's ant w and for every initial configuration C, the set Rec(w, C) of cells that are visited infinitely often is empty or equal to Z^2. We exhibit initial configurations for which Rec(w, C) is a horizontal strip: the four rows y = 0, 1, 2, 3 in the case of the ant LLR, and the two rows y = 1, 2 in the case of the original ant LR. In both cases the ant oscillates between two receding frontiers and the proof proceeds by induction on the oscillation period, resting on a finite number of explicit finite calculations. In addition to the self-contained proof in the note, the refutation of the conjecture by the ant LLR (from the stated configuration it never leaves four rows and returns to the cell (0, 0) infinitely often) is machine-checked in Lean 4 using only standard axioms; the determination of the full recurrent set for LLR and the result for LR are proved in the note and are not part of the formalization.
 
-### Non-Bipartite Strongly Common Graphs Beyond Odd Cycles (Behague, Morrison, and Noel Question 8.2)
+### Non-Bipartite Strongly Common Graphs Beyond Odd Cycles
 - Target: arXiv:2307.03788 (https://arxiv.org/abs/2307.03788)
-- Status: Lean-verified | Released: 2026-12-11
+- Status: Lean-verified | Released: 2026-12-17
 - GitHub: https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common
-- README.md (raw): https://raw.githubusercontent.com/linh-math-proofs/behague-morrison-noel-strongly-common/main/README.md
+- PROOF.md (raw): https://raw.githubusercontent.com/linh-math-proofs/behague-morrison-noel-strongly-common/main/PROOF.md
+- PROOF.md (web): https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common/blob/main/PROOF.md
 - CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/behague-morrison-noel-strongly-common/main/CITATION.cff
-- Research Note PDF: https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common/blob/main/NOTE.pdf
+- Research Note PDF: https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common/blob/main/RESEARCH_NOTE.pdf
+- Overview PDF: https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common/blob/main/Solution.lean
-- Zenodo DOI: https://doi.org/10.5281/zenodo.24878076
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24813720
 - Palomar Registry: https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000002&version=1 (PALOMAR-2026-12-05-000002)
 - Hexagon Math: https://hexagonmath.org/2612.00408 (2612.00408)
-- Abstract: Complete, sorry-free Lean 4 / Mathlib formalization resolving Question 8.2 of Behague, Morrison, and Noel ("Off-Diagonal Commonality of Graphs via Entropy", SIAM J. Discrete Math. 38(3), 2024, 2335–2360; arXiv:2307.03788) affirmatively: the disjoint union C_4 ⊔ C_9 (and more generally C_4 ⊔ C_m for odd m >= 9) is a non-bipartite graph with no isolated vertices, not isomorphic to an odd cycle, that is strongly common over uniform step graphons.
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.strongly-common-graphs-odd-cycles (2612.strongly-common-graphs-odd-cycles)
+- Abstract: Behague, Morrison, and Noel (SIAM J. Discrete Math. 38(3), 2024, Question 8.2) asked whether there exists a non-bipartite strongly common graph not isomorphic to an odd cycle. We answer this question affirmatively by characterizing all strongly common disjoint unions of an even cycle and an odd cycle: for every integer k >= 2 and every odd integer m >= 3, the graph C_2k ⊔ C_m is strongly common if and only if 2k < m. Together with Sidorenko's inequality for even cycles and Versteegen's odd-girth theorem, this classifies all strongly common disjoint unions of two cycles, yielding C_4 ⊔ C_5 as the minimal two-cycle witness beyond single odd cycles. We also record a short spectral-interpolation proof of the Kim-Lee odd-cycle inequality used in the argument.
 
 ### Uniqueness of the Odd-Cycle Obstruction for Higher Secant Complexes
 - Target: arXiv:2502.20987 (https://arxiv.org/abs/2502.20987)
@@ -455,8 +562,9 @@
 - Research Note PDF: https://github.com/linh-math-proofs/choe-jung-2502-20987-q71/blob/main/RESEARCH_NOTE.pdf
 - Overview PDF: https://github.com/linh-math-proofs/choe-jung-2502-20987-q71/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/choe-jung-2502-20987-q71/blob/main/Solution.lean
-- Zenodo DOI: https://doi.org/10.5281/zenodo.24877992
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24877991
 - Hexagon Math: https://hexagonmath.org/2612.00738 (2612.00738)
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.odd-cycle-obstruction-higher-secant-complexes (2612.odd-cycle-obstruction-higher-secant-complexes)
 - Abstract: Question 7.1 of Choe and Jung (A Fröberg type theorem for higher secant complexes, arXiv:2502.20987) asks whether for every integer q ≥ 3, every F_q,1-, F_q,2-, and C_2q+3-free finite simple graph is necessarily F_q+1,1-free. We answer this question affirmatively by proving a sharper classification valid for all q ≥ 1: among F_q,1- and F_q,2-free finite simple graphs, the odd cycle C_2q+3 is the unique member of F_q+1,1. Consequently, the lower-secant assumption in Corollary 1.4 of Choe and Jung can be removed unconditionally, so property N_q+1,p of S(σ_q Δ) always implies property N_q+2,p-2 of S(σ_q+1 Δ) for all q ≥ 1 and p ≥ 3. Our proof is completely elementary and avoids the Strong Perfect Graph Theorem: gallery connectivity from F_q,2-freeness locks proper (q+1)-colorings of vertex-deleted complements, forcing |V(G)| = 2q+3, factor-critical connectedness, and a deterministic degree-2 cycle walk yielding G ≅ C_2q+3.
 
 ### A Counterexample to a Conjecture of Kim and Lew on Bounded-Independence Complexes
@@ -469,7 +577,7 @@
 - Research Note PDF: https://github.com/linh-math-proofs/kim-lew-1912-12605-c81/blob/main/RESEARCH_NOTE.pdf
 - Overview PDF: https://github.com/linh-math-proofs/kim-lew-1912-12605-c81/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/kim-lew-1912-12605-c81/blob/main/Solution.lean
-- Zenodo DOI: https://doi.org/10.5281/zenodo.24918282
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24918281
 - Abstract: Let G = (V, E) be a graph, n >= 1 an integer, and I_n(G) the simplicial complex of subsets of V(G) that do not contain an independent set of size n. Kim and Lew (Israel J. Math. 249, 2022; arXiv:1912.12605) conjectured that for every graph G with maximum degree at most Delta and every independent set A subseteq V with |A| = n - 1, the collapsibility number of the link lk(I_n(G), A) is at most floor((n - 1) Delta / 2) (Conjecture 8.1). We present a connected 10-vertex 3-regular graph G and a 3-element independent set A such that lk(I_4(G), A) is homotopy equivalent to S^4 and has collapsibility number 5 > 4 = floor(3 · 3 / 2), refuting Conjecture 8.1 and attaining simultaneous minimality in n, Delta, and |V|. Taking k disjoint copies of G yields 3-regular graphs with n = 3k + 1 for every k >= 1 whose link collapsibility number is 5k, exceeding floor((n - 1) Delta / 2) = floor(9k / 2) by ceil(k / 2).
 
 ### Disconnected Extended Justified Representation Committees on Interval Domains
@@ -496,6 +604,7 @@
 - Overview PDF: https://github.com/linh-math-proofs/marmor-path-intersecting-families/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/marmor-path-intersecting-families/blob/main/Solution.lean
 - Zenodo DOI: https://doi.org/10.5281/zenodo.24878120
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.extremal-intersecting-families (2612.extremal-intersecting-families)
 - Abstract: Marmor proved that a k-uniform family (A₁, …, Aₘ) of distinct subsets of an n-element set in which consecutive members meet in ℓ₁ points and all other pairs meet in ℓ₂ points has m ≤ n. Extremal families (m = n) with ℓ₁ = ℓ₂ are exactly the symmetric designs, and on 5 points there is a sporadic extremal family with (k, ℓ₁, ℓ₂) = (2, 0, 1). Marmor asked (Question 5.1) whether an extremal family with ℓ₁ ≠ ℓ₂ exists for some n ≠ 5. We show that none does: for every n ≥ 3 with n ≠ 5, every extremal k-uniform (ℓ₁, ℓ₂)-intersecting family has ℓ₁ = ℓ₂. The proof uses the first two moments of the point-incidence sums f_w(x) = Σ_i : x ∈ A_i w_i. Put a = k − ℓ₂ and d = ℓ₁ − ℓ₂. When 2|d| > a, integrality of f_w on three explicit test vectors forces n = 5. When 2|d| ≤ a, the tridiagonal path form is positive definite, and two Cauchy–Schwarz estimates trap the integer k² − nℓ₂ strictly between two consecutive integers. The main theorem is formalized in Lean and checked independently using only the standard axioms.
 
 ### The Asymmetric Lift for Chromatic Memory of ω-Regular Objectives
@@ -517,7 +626,7 @@
 - README.md (raw): https://raw.githubusercontent.com/linh-math-proofs/garcia-marco-knauer-generalized-petersen/main/README.md
 - CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/garcia-marco-knauer-generalized-petersen/main/CITATION.cff
 - Research Note PDF: https://github.com/linh-math-proofs/garcia-marco-knauer-generalized-petersen/blob/main/NOTE.pdf
-- Zenodo DOI: https://doi.org/10.5281/zenodo.24878054
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24621297
 - Hexagon Math: https://hexagonmath.org/2612.00890 (2612.00890)
 - Abstract: In Journal of Algebraic Combinatorics 59 (2024), García-Marco and Knauer (arXiv:2202.06785) conjectured that the generalized Petersen graph G(n,k) (0 < k < n/2) is a monoid graph (M,C) with |C| = 2 if and only if (n,k) ∈ \(5,2), (10,3)\, k^2 1 n, or k^2 k n (Conjecture 3.18), and that the image of any endomorphism of a non-bipartite generalized Petersen graph is a retract (Conjecture 4.1). We prove both conjectures in the affirmative: for Conjecture 4.1 we classify all proper endomorphism images of non-bipartite G(n,k) via parity and Chinese remainder walk bounds and construct explicit modular retractions onto each, and for Conjecture 3.18 we unconditionally rule out the remaining open branch Lemma 3.17(e).
 
@@ -533,17 +642,20 @@
 - Zenodo DOI: https://doi.org/10.5281/zenodo.24618805
 - Abstract: In the preprint version (arXiv:2202.07752v2, Section 5, Question 1) of The treewidth and pathwidth of graph unions, Alecu, Lozin, Quiroz, Rabinovich, Razgon, and Zamaraev asked whether every tree and caterpillar on n vertices can be glued to a graph of treewidth at most 2, and in the published journal version (SIAM J. Discrete Math. 38(1), 2024, 261-276, Section 5, Question 1) generalized the question to ask for the least k <= 5 such that every tree and caterpillar glue to a graph of treewidth at most k. We show that while every double star glues with the perfect binary tree T_2(2^h - 1) to treewidth at most 2 for all h <= 12 (n <= 4,095), a signed-subtree sparsity obstruction appears at h = 13 (n = 8,191, smallest unglueable double star C(2,709, 5,480)), and asymptotically 1 - o(1) of double stars fail as h -> infinity. This answers Question 1 of arXiv:2202.07752v2 in the negative and establishes k >= 3 (3 <= k <= 5 open) for Question 1 of SIAM J. Discrete Math. (2024).
 
-### Resolution of Open Questions 2, 3, and 4 on Multithreshold Graphs (Puleo 2020)
+### Pairwise Distinctness of the Multithreshold Graph Classes C_t
 - Target: arXiv:1905.00099 (https://arxiv.org/abs/1905.00099)
-- Status: Lean-verified | Released: 2026-12-11
+- Status: Lean-verified | Released: 2026-12-17
 - GitHub: https://github.com/linh-math-proofs/puleo-multithreshold-graphs
-- README.md (raw): https://raw.githubusercontent.com/linh-math-proofs/puleo-multithreshold-graphs/main/README.md
+- PROOF.md (raw): https://raw.githubusercontent.com/linh-math-proofs/puleo-multithreshold-graphs/main/PROOF.md
+- PROOF.md (web): https://github.com/linh-math-proofs/puleo-multithreshold-graphs/blob/main/PROOF.md
 - CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/puleo-multithreshold-graphs/main/CITATION.cff
-- Research Note PDF: https://github.com/linh-math-proofs/puleo-multithreshold-graphs/blob/main/NOTE.pdf
+- Research Note PDF: https://github.com/linh-math-proofs/puleo-multithreshold-graphs/blob/main/RESEARCH_NOTE.pdf
+- Overview PDF: https://github.com/linh-math-proofs/puleo-multithreshold-graphs/blob/main/OVERVIEW.pdf
 - Lean Solution: https://github.com/linh-math-proofs/puleo-multithreshold-graphs/blob/main/Solution.lean
-- Zenodo DOI: https://doi.org/10.5281/zenodo.24877942
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24614513
 - Palomar Registry: https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000021&version=1 (PALOMAR-2026-12-08-000021)
-- Abstract: Complete, sorry-free Lean 4 / Mathlib formalization resolving Open Questions 2, 3, and 4 from Section 4 of Gregory J. Puleo, "Some results on multithreshold graphs", Graphs and Combinatorics 36(3) (2020), 913–919 (arXiv:1905.00099). Letting C_t (t > 1) denote the class of finite simple (-1, 1, t)-threshold graphs, we prove that C_t ≠ C_t' for all distinct real numbers t, t' > 1 (answering Open Question 3 negatively) and hence that there are uncountably many distinct classes C_t (answering Open Question 2 affirmatively). For Open Question 4, letting G_m be the 2m²-vertex bipartite dominance graph on [m]² ⊔ [m]², we prove that the Cozzens–Leibowitz threshold dimension satisfies t(G_mᶜ) = 2 while the multithreshold number Θ(G_m) grows without bound as m → ∞ (answering Open Question 4 negatively). Two accompanying calibration theorems verify that the infima defining Θ(G) and t(H) are attained on every finite simple graph on Fin n.
+- alphaXiv AI Track: https://www.alphaxiv.org/abs/2612.multithreshold-graph-classes-distinctness (2612.multithreshold-graph-classes-distinctness)
+- Abstract: For each real parameter t > 1, let C_t denote the class of finite simple (-1, 1, t)-threshold graphs. Answering a question of Jamison, Puleo (Graphs Combin. 36(3), 2020, 913-919; arXiv:1905.00099) proved that the classes C_2^k : k >= 3 are pairwise distinct, and asked whether there are uncountably many distinct classes C_t (Open Question 2) and whether distinct parameters t, t' > 1 can satisfy C_t = C_t' (Open Question 3). We resolve both questions completely by proving that C_t != C_t' for all real numbers 1 < t < t', so there are 2^(ℵ_0) distinct classes C_t. The proof combines a strict-perturbation reduction to four open bands, the affine complement involution τ(t) = (t + 3)/(t - 1) fixing t = 3, the exact threshold cutoff 3K_2 ∈ C_t iff t > 3, and a family of Toeplitz split graphs H_a,b (2 <= b <= a - 3) with dense rational cutoffs c = 1 + 2b/a ∈ (1, 3), where rescaling a rational lattice ranking establishes membership on (c, c + 2/a] and a single fixed 5 x 4 cross-adjacency submatrix forces cyclic rank differences along addition by b modulo a + b to telescope to t > c.
 
 ### Every Flat Rectangular Numerical Semigroup Algebra Is Non-Singular and a Complete Intersection
 - Target: arXiv:1808.10616 (https://arxiv.org/abs/1808.10616)
@@ -554,5 +666,5 @@
 - CITATION.cff (raw): https://raw.githubusercontent.com/linh-math-proofs/huang-jafari-semigroup-algebras/main/CITATION.cff
 - Research Note PDF: https://github.com/linh-math-proofs/huang-jafari-semigroup-algebras/blob/main/NOTE.pdf
 - Lean Solution: https://github.com/linh-math-proofs/huang-jafari-semigroup-algebras/blob/main/Solution.lean
-- Zenodo DOI: https://doi.org/10.5281/zenodo.24877936
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24614509
 - Abstract: In J. Pure Appl. Algebra 223(5) (2019), 2258-2272 (arXiv:1808.10616), Huang and Jafari asked in Questions 4.13 whether every flat rectangular numerical semigroup algebra is a complete intersection and whether every rectangle of Apéry monomials of a flat numerical semigroup algebra is non-singular. We resolve both questions affirmatively for every number n >= 0 of minimal monomials over an arbitrary field kappa: a relative cyclic Hajós character-sum argument on the Apéry residue bijection Box(beta) -> Z/dZ produces a simultaneous row and column permutation making log_Y Z lower triangular with determinant prod_i=1^n beta_i = [G(S'):G(S)] >= 2^n, proving non-singularity and the complete-intersection property.
